@@ -1,0 +1,6 @@
+---
+shard_id: "db_ministers_and_officials"
+scope: "ON_DEMAND"
+source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+---
+items: []

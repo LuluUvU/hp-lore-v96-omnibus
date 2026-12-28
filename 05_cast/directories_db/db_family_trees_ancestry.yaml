@@ -1,0 +1,6 @@
+---
+shard_id: "db_family_trees_ancestry"
+scope: "ON_DEMAND"
+source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+---
+items: []

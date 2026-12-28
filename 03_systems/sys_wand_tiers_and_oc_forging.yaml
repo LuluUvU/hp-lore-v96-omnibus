@@ -1,0 +1,6 @@
+---
+shard_id: "sys_wand_tiers_and_oc_forging"
+scope: "ON_DEMAND"
+source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+---
+items: []

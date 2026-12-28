@@ -1,0 +1,6 @@
+---
+shard_id: "db_non_human_individuals"
+scope: "ON_DEMAND"
+source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+---
+items: []
