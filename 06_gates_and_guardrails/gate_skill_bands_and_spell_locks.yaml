@@ -1,6 +1,77 @@
 ---
 shard_id: "gate_skill_bands_and_spell_locks"
 scope: "ON_DEMAND"
-core_rule: "KNOWLEDGE_NOT_EQUAL_DISCLOSURE"
+era_lock: "ALL_ERAS"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE", "T6:GAMES-PARKS"]
+triggers: ["skill band", "bậc kỹ năng", "khóa bùa", "vượt cấp", "phản phệ", "không đũa", "không lời", "The Trace", "Unforgivable", "Avada Kedavra", "Crucio", "Imperio", "Polyjuice", "Apparition", "Occlumency"]
+timeline_locks:
+  - "1717+: 3 Lời nguyền Không thể Tha thứ dùng lên người = án chung thân Azkaban"
+  - "1875+: Dưới 17t dùng phép ngoài trường kích hoạt Bùa Dấu Vết (The Trace) trừ Khoản 7 tự vệ sinh tử"
 ---
-gates: []
+# MA TRẬN KHÓA KỸ NĂNG THEO NĂM HỌC (`Y1 → Y7 → AUROR → APEX`), NGOẠI LỆ HỌC SỚM & THANG PHẢN PHỆ
+
+## I. BẢNG KHÓA KỸ NĂNG THEO NĂM HỌC (`SKILL BANDS` — TRỌNG TÀI `magic_verdict`)
+skill_bands_by_year:
+  Y1_11_12yo:
+    allowed_core:    ["Lumos", "Nox", "Alohomora", "Wingardium Leviosa", "Reparo", "Incendio (nhỏ)", "Spongify", "Petrificus Totalus (học trò xuất sắc như Hermione cuối Y1)", "Bluebell Flames", "Locomotor Mortis (từ sách Curse)", "Biến diêm->kim / chuột->hộp thuốc hít", "Cure for Boils", "Herbicide", "Forgetfulness Potion"]
+    strained_cost:   ["Expelliarmus", "Diffindo", "Rictusempra", "Flipendo"] # Có thể tập thêm ngoài lớp -> dễ chệch, yếu lực
+    forbidden_lock:  ["Nonverbal", "Wandless có chủ đích", "Apparition", "Patronus", "Evanesco", "Protego hoàn chỉnh", "Unforgivables", "Polyjuice", "Occlumency/Legilimency"]
+
+  Y2_12_13yo:
+    allowed_core:    ["Expelliarmus (sau CLB Đấu tay đôi 12/1992)", "Rictusempra", "Tarantallegra", "Diffindo", "Engorgio", "Immobulus/Freezing cơ bản", "Serpensortia (chỉ khi được bậc thầy chỉ riêng như Snape->Draco)", "Swelling/Deflating", "Hair-Raising Potion"]
+    strained_cost:   ["Polyjuice Potion (BẮT BUỘC có sách cấm Moste Potente + 1 tháng ủ + trộm nguyên liệu hiếm + thiên tài cỡ Hermione!)", "Obliviate (quá tầm -> dễ hỏng nặng trừ chuyên biệt)", "Finite Incantatem diện hẹp"]
+    forbidden_lock:  ["Patronus có hình thể", "Nonverbal", "Apparition", "Unforgivables", "Human Transfiguration"]
+
+  Y3_13_14yo:
+    allowed_core:    ["Riddikulus (chỉ lên Boggart)", "Cheering Charm", "Impervius", "Mobiliarbus", "Glacius/Immobulus", "Carpe Retractum", "Waddiwasi (học lỏm)", "Ấm trà->Rùa", "Shrinking Solution", "Confusing Concoction", "Bắt đầu 2+ môn Tự chọn (Runes, Số học, CoMC, Tiên tri, Muggle)"]
+    strained_cost:   ["Expecto Patronum (chỉ mở được nếu có gia sư 1-1 đặc biệt như Lupin dạy Harry suốt nhiều tháng -> thường chỉ ra khói vô hình; hình thể ở Y3 là kỳ tích cực hiếm!)", "Incarcerous sơ cấp"]
+    forbidden_lock:  ["Nonverbal", "Apparition", "Unforgivables", "Conjuration phức tạp", "Fidelius"]
+
+  Y4_14_15yo:
+    allowed_core:    ["Accio", "Depulso", "Impedimenta", "Point Me", "Reducto sơ cấp", "Stupefy cơ bản (luyện cho giải đấu)", "Protego yếu", "Relashio", "Furnunculus", "Densaugeo", "Switching Spells", "Nhím->Gối kim", "Antidotes cơ bản", "Wit-Sharpening Potion"]
+    strained_cost:   ["Bubble-Head Charm", "Conjunctivitis", "Reducto mạnh", "Stupefy liên hoàn", "Kháng Imperio (chỉ ý chí cực hiếm như Harry)"]
+    forbidden_lock:  ["Apparition", "Nonverbal thành thạo", "Fiendfyre", "Horcrux", "Fidelius"]
+
+  Y5_15_16yo_OWL:
+    allowed_core:    ["Evanesco (ốc sên->chuột->mèo->cự đà)", "Silencio", "Stupefy", "Protego", "Reducto", "Impedimenta", "Incarcerous", "Scourgify", "Colovaria", "Growth Charm", "Draught of Peace", "Strengthening Solution", "Invigoration Draught", "Murtlap Essence"]
+    strained_cost:   ["Expecto Patronum (nếu luyện bền bỉ trong D.A.)", "Protean Charm (chỉ đỉnh cấp cỡ Hermione Y5)", "Bế quan bí thuật sơ cấp (nếu có bậc thầy dạy riêng)", "Confundo"]
+    forbidden_lock:  ["Apparition tự do (chưa đủ 17t)", "Nonverbal trôi chảy trong thực chiến nặng", "Fiendfyre an toàn", "Unsupported Flight"]
+
+  Y6_16_17yo_NEWT:
+    allowed_core:    ["Nonverbal Spells (bắt buộc tập trên lớp -> ban đầu yếu hơn bản đọc tiếng!)", "Aguamenti", "Episkey", "Tergeo", "Confundo", "Human Transfiguration cục bộ (Crinus Muto, lông mày)", "Levicorpus/Liberacorpus/Muffliato/Langlock (nếu học từ nguồn riêng)", "Draught of Living Death", "Euphoria", "Golpalott's 3rd Law (Specialis Revelio)", "Khóa Độn thổ 12 tuần (thi khi đủ 17t)"]
+    strained_cost:   ["Sectumsempra (cực nguy hiểm nếu không biết Vulnera Sanentur!)", "Sửa cặp Tủ Biến Mất (mất trọn 1 năm căng thẳng kiệt sức)", "Felix Felicis (ủ 6 tháng!)", "Occlumency (nếu có sư phụ như Bellatrix->Draco)"]
+    forbidden_lock:  ["Unsupported Flight", "Gubraithian Fire", "Fiendfyre kiểm soát được", "Fidelius một mình thiếu chuẩn bị"]
+
+  Y7_17_18yo_NEWT:
+    allowed_core:    ["Apparition có bằng (17+)", "Conjuration hoàn chỉnh (trong giới hạn Gamp)", "Protego Totalum / Salvio Hexia / Repello Muggletum / Cave Inimicum", "Obliviate & False Memory (chỉ học sinh đỉnh cao như Hermione)", "Defodio", "Deprimo", "Duro", "Glisseo", "Homenum Revelio", "Geminio bản đơn", "Đấu tay đôi sinh tử ngang tầm Tử thần Thực tử thường"]
+    strained_cost:   ["Unforgivables trong tình thế sinh tử (Imperio yếu lúc đầu; Crucio vẫn thất bại nếu thiếu ác tâm thật!)", "Fiendfyre (rủi ro MẤT KIỂM SOÁT tự thiêu như Crabbe!)"]
+
+  AUROR_AND_MASTER_ADULT:
+    allowed_core:    ["Đấu tay đôi Nonverbal tốc độ cao", "Legilimency & Occlumency sâu", "Patronus gửi tin nhắn (nếu được Dumbledore truyền)", "Fidelius Charm", "Unbreakable Vow", "Protego Horribilis", "Piertotum Locomotor", "Sáng tạo bùa/độc dược mới (rủi ro tử vong như Pandora Lovegood!)", "Animagus (nghi lễ 1 tháng Mandrake + bão sét)"]
+    apex_legend_only: ["Disillusionment tàng hình 100％ (Dumbledore, Grindelwald, Voldemort)", "Unsupported Flight (chỉ Voldemort, Snape, Delphini [Q8])", "Gubraithian Fire & Firestorm (Dumbledore)", "Protego Diabolica (Grindelwald)", "Ma thuật Cổ đại (nhân vật HL / Keepers)"]
+
+## II. NGOẠI LỆ HỌC SỚM HỢP LỆ & QUY TẮC PHÁN QUYẾT (`MAGIC_VERDICT`)
+early_unlock_conditions:
+  rule: "Một OC hoặc học sinh CHỈ được phép dùng phép vượt 1 bậc (trả về STRAINED_COST thay vì FORBIDDEN_UNLEARNED) khi hội tụ ĐỦ: (1) Có nguồn học cụ thể trong truyện (Sách Khu Vực Cấm có chữ ký / Sư phụ 1-1 / Tổ chức D.A. / Nhật ký Hoàng tử Lai) + (2) Đã bỏ thời gian tập luyện thực tế trong RP + (3) Chấp nhận rủi ro/cái giá thể chất & tâm lý!"
+
+verdict_and_backfire_ladder:
+  ALLOWED:             "Đúng Skill Band, đủ tập trung, đũa tương thích -> thi triển sạch gọn."
+  STRAINED_COST:       "Vượt 1 bậc (hoặc ép Nonverbal sớm / đũa mượn không phục chủ): phép yếu hơn 30–50%, lệch mục tiêu nhẹ, tiêu hao thể lực (hoa mắt, hụt hơi, run tay, chảy máu mũi nếu ép liên tiếp)."
+  FAILED_BACKFIRE:     "Vượt >=2 bậc / đọc sai âm tiết / dùng đũa gãy dán Spellotape / mất bình tĩnh tột độ: tia lửa xịt tắt, nổ ngược trúng bản thân (như Ron nôn sên, Lockhart mất trí, vạc chảy nổ), hoặc đốt hư đũa (cảnh báo Lumos của Goshawk!)."
+  FORBIDDEN_UNLEARNED: "Phép chưa từng học, không có nguồn, hoặc khóa cứng đẳng cấp Apex (Unsupported Flight / Fiendfyre kiểm soát / Horcrux / Wandless chiến đấu ở tuổi học sinh) -> TỪ CHỐI thẳng không cho tự xuất hiện phép màu!"
+
+## III. 3 KHÓA ĐẶC BIỆT: KHÔNG ĐŨA · 3 LỜI NGUYỀN CẤM · `THE TRACE`
+special_hard_locks:
+  wandless_magic_lock:
+    under_11:     "Chỉ xảy ra BỘT PHÁT theo cảm xúc cực đoan (0 kiểm soát theo ý muốn!)."
+    students_uk:  "Học sinh Anh 11–17t KHÔNG thi triển được phép chiến đấu không đũa bài bản (ngoại lệ cực hiếm: hiệu ứng đơn giản như Harry gọi 'Lumos!' sáng đũa nằm gần dưới đất 02/08/1995). Nếu ép làm phép không đũa phức tạp -> FAILED_BACKFIRE + kiệt sức/choáng nặng!"
+    uagadou_note: "Chỉ học sinh đào tạo tại trường Uagadou (châu Phi) hoặc pháp sư bậc thầy (Dumbledore, Voldemort, Delphini khóa cửa [Q8]) mới kiểm soát phép tay bài bản."
+
+  unforgivable_curses_gate:
+    legal:        "Dùng Avada Kedavra / Crucio / Imperio lên con người = TỘI CHUNG THÂN AZKABAN (từ 1717; ngoại lệ thời chiến đặc cách Thần Sáng 1980s thời Crouch Sr. hoặc chính quyền Voldemort 1997-98)."
+    intent_lock:  "Avada Kedavra đòi ma lực cực lớn + sát ý tuyệt đối (Moody/Crouch Jr.: 'cả lớp Năm 4 chĩa đũa đọc cũng chỉ làm tôi chảy máu mũi!'). Crucio đòi HƯỞNG THỤ nỗi đau nạn nhân (Harry 20/06/1996 chỉ làm Bellatrix ngã 1 giây!). Imperio cần ý chí áp đảo & gặp mục tiêu ý chí mạnh sẽ bị hất văng ngược."
+
+  the_trace_adjudication:
+    age_11_to_16: "Dùng phép ngoài Hogwarts trong kỳ nghỉ -> Bộ Pháp thuật nhận tức thì tọa độ & loại bùa: (1) Nếu ở khu Muggle (nhà gốc Muggle/Privet Drive) -> thư cảnh cáo tím lần 1, đuổi học/xử án lần 2 (trừ Khoản 7 tự vệ sinh tử!); (2) Nếu ở nhà có phù thủy trưởng thành (Hang Sóc, Grimmauld, Phủ Malfoy) -> Bộ không phân biệt được ai niệm (Who vs Where), phụ thuộc cha mẹ tự kỷ luật; (3) Uống Dawdle Draught làm chậm/nhiễu tín hiệu tạm."
+    age_17_plus:  "Bùa Dấu Vết tự tan vĩnh viễn đúng 00:00 sinh nhật 17 tuổi."
+```
