@@ -28,3 +28,4 @@ original_forty_1991:
   Slytherin:     "Millicent Bulstrode | Vincent Crabbe | Tracey Davis | Gregory Goyle | Daphne Greengrass [gốc: Queenie Greengrass] | Draco Malfoy [gạch bỏ: Spungen -> Spinks] | Theodore Nott | Pansy Parkinson | Blaise Zabini."
   Cut_or_Moved:  "Lily Moon [nguồn cảm hứng đầu tiên cho cô gái mơ mộng Luna Lovegood, đặt trước cả khi đặt tên Lily Evans!] | Oliver Rivers [gợi nguồn Oliver Wood?] | [Quirrel — gạch bỏ chuyển làm giáo sư]."
   other_ghosts:  "Mafalda (em họ Slytherin láu cá nhà Weasley bị cắt ở Q4 -> chuyển vai moi tin sang Rita Skeeter) | Tuyến tìm cha phù thủy bị Tử thần Thực tử giết của Dean Thomas (cắt bớt để dành đất cho Neville)."
+```
