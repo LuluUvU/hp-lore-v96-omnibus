@@ -23,8 +23,8 @@ triggers: ["nhân vật", "NPC", "profile", "xưng hô", "ngày sinh", "Thẻ S�
 | Đường dẫn tệp | Nhóm nhân vật |
 | :--- | :--- |
 | `05_cast/secondaries/c_sec_hogwarts_staff.md` | **22/22 FULL (`5 trục`):** Toàn bộ Ban Giảng Huấn & Nhân sự Hogwarts `1990s` + Dippet. |
-| `05_cast/secondaries/c_sec_students_1990s.md` | Toàn bộ *Original Forty 1991* (kèm tên nháp JKR), Viktor Krum, Fleur Delacour, Lavender, Parvati/Padma, Dean, Seamus, Lee Jordan, Pansy, Blaise, Theo Nott, Marcus Flint, Marietta... |
-| `05_cast/secondaries/c_sec_order_of_phoenix.md` | Moody, Tonks, Kingsley, Arthur & Molly, Bill, Charlie, Percy, Aberforth, Mundungus, Elphias Doge, Emmeline Vance, Dedalus Diggle, Sturgis Podmore, Hội đời 1 (*Prewett, Longbottom, McKinnon, Bones*...). |
+| `05_cast/secondaries/c_sec_students_1990s.md` | **45+ FULL (`5 trục`):** 4 Nhà 1990s + Original Forty + Krum & Fleur. |
+| `05_cast/secondaries/c_sec_order_of_phoenix.md` | **24+ FULL (`5 trục`):** Toàn bộ Hội Phượng hoàng Đời 1 & Đời 2 + nhà Weasley. |
 | `05_cast/secondaries/c_sec_death_eaters_dark.md` | Bellatrix, Lucius, Narcissa, Barty Crouch Jr., Dolohov, Rowle, Yaxley, Macnair, Rookwood, Greyback, anh em Carrow, Avery, Mulciber, Travers, Snatchers... |
 | `05_cast/secondaries/c_sec_hogwarts_legacy_1890.md` | Dàn 1890s: Phineas Nigellus Black, Matilda Weasley, Eleazar Fig, Aesop Sharp, Mirabel Garlick, Dinah Hecat, Sebastian Sallow, Ominis Gaunt, Poppy Sweeting, Natsai Onai, Ranrok, Victor Rookwood. |
 | `05_cast/secondaries/c_sec_hogwarts_mystery_1980.md` | Dàn 1984–1991: Penny Haywood, Merula Snyde, Barnaby Lee, Talbott Winger, Chiara Lobosca, Tulip Karasu, Badeea Ali, Patricia Rakepick, Olivia Green. |
