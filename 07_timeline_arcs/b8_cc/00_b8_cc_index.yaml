@@ -1,0 +1,10 @@
+---
+shard_id: "b8_cc_00_b8_cc_index"
+scope: "ON_DEMAND"
+format: "PLAYSCRIPT_BRANCH_INDEX"
+era_lock: "2017-2021 (+ 1981/1994/1995 Time-Turner Incursions)"
+source_layers: ["T3:PREQUEL-STAGE"]
+canon_policy: "ENABLED_FULL_CANON (Dual Time-Travel Rules isolated to ERA_2020+)"
+---
+timeline_branches: ["TL0_PRIME", "TL1_ALT_RON_PADMA", "TL2_ALT_VOLDEMORT_WINS", "1981_INCURSION"]
+acts: []
