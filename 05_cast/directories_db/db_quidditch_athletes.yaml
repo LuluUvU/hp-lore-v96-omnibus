@@ -1,6 +1,57 @@
 ---
 shard_id: "db_quidditch_athletes"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "1300s - 2014+"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE"]
+triggers: ["cầu thủ Quidditch", "đội hình", "World Cup 1994", "World Cup 2014", "Viktor Krum", "Oliver Wood", "Gwenog Jones", "Aidan Lynch", "Hassan Mostafa", "Chudley Cannons", "Đội tuyển"]
+contains: "Đội hình 4 Nhà Hogwarts (1991-97) · Đội tuyển Ireland & Bulgaria 1994 · Cầu thủ QWC 1998/2002/2014 · Huyền thoại 13 CLB Anh-Ireland & Trọng tài"
 ---
-items: []
+# CƠ SỞ DỮ LIỆU CẦU THỦ, THỦ QUÂN, HLV & TRỌNG TÀI QUIDDITCH (HOGWARTS · GIẢI ANH-IRELAND · WORLD CUP)
+
+world_cup_1994_final_rosters: # 25/08/1994: Ireland 170 - Bulgaria 160 · Trọng tài: Hassan Mostafa (Ai Cập)
+  Ireland:
+    Chasers: ["Troy", "Mullet", "Moran"]
+    Beaters: ["Connolly", "Quigley"]
+    Keeper:  "Barry Ryan"
+    Seeker:  "Aidan Lynch (2 lần bị Wronski Feint của Krum đâm sầm xuống cỏ!)"
+  Bulgaria:
+    Chasers: ["Dimitrov", "Clara Ivanova", "Levski"]
+    Beaters: ["Volkov", "Vulchanov"]
+    Keeper:  "Zograf"
+    Seeker:  "Viktor Krum (18t, học sinh Durmstrang — bắt Snitch ở tỷ số 170-160!)"
+
+world_cup_2002_and_2014_stars:
+  QWC_2002: "Egypt 450 - Bulgaria 300 | Tầm thủ Ai Cập: Rawya Zaghloul (thắng Viktor Krum -> Krum tạm giải nghệ)."
+  QWC_2014_Patagonia: # 11/07/2014: Bulgaria 170 - Brazil 60
+    Bulgaria: "Viktor Krum (38t, tái xuất cưỡi Firebolt Supreme vô địch lần đầu!), Bogomil Levski, Nikola Vassileva, Vasily Dimitrov."
+    Brazil:   "HLV José Barboza (cãi đánh Gwenog Jones!), Tầm thủ Tony Silva, Truy thủ Gonçalo Flores / Fernando Diaz / Alejandra Alonso, Thủ quân Raul Almeida, Tấn thủ Rafael Santos & Clodoaldo."
+    Others:   "Wales HLV Gwenog Jones | USA Tầm thủ Darius Smackhammer | Haiti Tấn thủ Jean-Baptiste Bloncourt (phạm luật Snitchnip bị loại!)."
+
+hogwarts_house_teams_1991_1997:
+  Gryffindor:
+    1970s_1980s: "James Potter (Truy thủ) | Charlie Weasley (Tầm thủ huyền thoại trước 1991)."
+    1991_1997:   "Oliver Wood (Thủ quân/Đội trưởng 91-94 -> Puddlemere United) | Harry Potter (Tầm thủ 91-97, Đội trưởng Y6) | Angelina Johnson (Truy thủ, Đội trưởng Y5) | Katie Bell & Alicia Spinnet (Truy thủ) | Fred & George Weasley (Tấn thủ 91-95) | Ron Weasley (Thủ quân Y5-6) | Ginny Weasley (Tầm thủ Y5, Truy thủ Y6 -> Holyhead Harpies!) | Dự bị/Thay thế Y5-6: Andrew Kirke, Jack Sloper, Cormac McLaggen, Demelza Robins, Jimmy Peakes, Ritchie Coote, Dean Thomas."
+  Slytherin:
+    1991_1997:   "Marcus Flint (Truy thủ/Đội trưởng 91-94) | Terence Higgs (Tầm thủ Y1) -> Draco Malfoy (Tầm thủ Y2-6) | Miles Bletchley (Thủ quân) | Graham Montague (Truy thủ/Đội trưởng Y5) | Adrian Pucey, Cassius Warrington (Truy thủ) | Peregrine Derrick & Lucian Bole (Tấn thủ) -> Vincent Crabbe & Gregory Goyle (Tấn thủ Y5) | Urquhart (Đội trưởng Y6), Vaisey, Harper (Tầm thủ dự bị Y6)."
+  Ravenclaw:
+    1991_1997:   "Roger Davies (Truy thủ/Đội trưởng) | Cho Chang (Tầm thủ) | Jeremy Stretton, Randolph Burrow, Grant Page, Duncan Inglebee, Jason Samuels, Bradley, Chambers."
+  Hufflepuff:
+    1991_1997:   "Cedric Diggory (Tầm thủ/Đội trưởng -> mất 1995) | Summerby (Tầm thủ Y5) | Zacharias Smith & Cadwallader (Truy thủ) | Tamsin Applebee, Heidi Macavoy, Malcolm Preece, Maxine O'Flaherty, Anthony Rickett, Herbert Fleet."
+
+uk_ireland_league_legends_and_officials:
+  legends:
+    - { name: "Gwenog Jones", team: "Holyhead Harpies", note: "Đội trưởng khét tiếng (Slug Club), HLV tuyển Wales QWC 2014." }
+    - { name: "Catriona & Meaghan McCormack", team: "Pride of Portree", note: "Mẹ (Truy thủ 36 trận tuyển Scotland) & con gái (Thủ quân); con trai là Kirley Duke (Weird Sisters)." }
+    - { name: "Darren O'Hare", team: "Kenmare Kestrels", note: "Thủ quân 1947-60, sáng tạo Hawkshead Attacking Formation." }
+    - { name: "Eunice Murray & Hamish MacFarlan", team: "Montrose Magpies", note: "Tầm thủ đòi Snitch nhanh hơn (mất 1942) & Đội trưởng 1957-68 (sau làm Trưởng Sở Thể thao)." }
+    - { name: "Kevin & Karl Broadmoor", team: "Falmouth Falcons", note: "Cặp Tấn thủ bạo lực 1958-69 bị treo giò 14 lần." }
+    - { name: "'Dangerous' Dai Llewellyn", team: "Caerphilly Catapults", note: "Bị Chimaera ăn thịt -> đặt tên khoa St. Mungo." }
+    - { name: "Roderick Plumpton", team: "Tutshill Tornados", note: "Kỷ lục bắt Snitch 3.5 giây (1921) & cú Plumpton Pass." }
+    - { name: "Joscelind Wadcock", team: "Puddlemere United", note: "Truy thủ giữ kỷ lục ghi bàn TK 20." }
+    - { name: "Dragomir Gorgovitch", team: "Chudley Cannons", note: "Truy thủ giữ kỷ lục hài hước làm RƠI QUAFFLE nhiều nhất 1 mùa giải!" }
+    - { name: "Ludo Bagman", team: "Wimbourne Wasps", note: "Cựu Tấn thủ đội tuyển Anh -> Trưởng Sở Thể thao 1994." }
+    - { name: "Josef Wronski", team: "Grodzisk Goblins (Ba Lan)", note: "Tầm thủ sáng tạo kỹ thuật Wronski Defensive Feint." }
+    - { name: "João Coelho", team: "Tarapoto Tree-Skimmers (Peru)", note: "Đội trưởng nổi tiếng, cựu học sinh Castelobruxo." }
+    - { name: "Galvin Gudgeon, Joey Jenkins, Ragmar Dorkins", team: "Chudley Cannons", note: "Các cầu thủ được Ron dán áp phích trên tường phòng." }
+  referees_and_commentators:
+    - "Madam Rolanda Hooch (Hogwarts) | Hassan Mostafa (Ai Cập, CK 1994) | Leopoldina Smethwyck (nữ trọng tài Anh đầu tiên) | Cyprian Youdle (bị nguyền chết trên sân 1357) | Nugent Potts (trúng mũi tên fan Appleby năm 1894!) | Bình luận viên Hogwarts: Lee Jordan (91-96), Zacharias Smith (96), Luna Lovegood (97 — 'Loser's Lurgy'!)."
