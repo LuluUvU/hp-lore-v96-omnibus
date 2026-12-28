@@ -25,9 +25,9 @@ triggers: ["nhân vật", "NPC", "profile", "xưng hô", "ngày sinh", "Thẻ S�
 | `05_cast/secondaries/c_sec_hogwarts_staff.md` | **22/22 FULL (`5 trục`):** Toàn bộ Ban Giảng Huấn & Nhân sự Hogwarts `1990s` + Dippet. |
 | `05_cast/secondaries/c_sec_students_1990s.md` | **45+ FULL (`5 trục`):** 4 Nhà 1990s + Original Forty + Krum & Fleur. |
 | `05_cast/secondaries/c_sec_order_of_phoenix.md` | **24+ FULL (`5 trục`):** Toàn bộ Hội Phượng hoàng Đời 1 & Đời 2 + nhà Weasley. |
-| `05_cast/secondaries/c_sec_death_eaters_dark.md` | Bellatrix, Lucius, Narcissa, Barty Crouch Jr., Dolohov, Rowle, Yaxley, Macnair, Rookwood, Greyback, anh em Carrow, Avery, Mulciber, Travers, Snatchers... |
-| `05_cast/secondaries/c_sec_hogwarts_legacy_1890.md` | Dàn 1890s: Phineas Nigellus Black, Matilda Weasley, Eleazar Fig, Aesop Sharp, Mirabel Garlick, Dinah Hecat, Sebastian Sallow, Ominis Gaunt, Poppy Sweeting, Natsai Onai, Ranrok, Victor Rookwood. |
-| `05_cast/secondaries/c_sec_hogwarts_mystery_1980.md` | Dàn 1984–1991: Penny Haywood, Merula Snyde, Barnaby Lee, Talbott Winger, Chiara Lobosca, Tulip Karasu, Badeea Ali, Patricia Rakepick, Olivia Green. |
+| `05_cast/secondaries/c_sec_death_eaters_dark.md` | **24 FULL (`5 trục`):** Tử thần Thực tử, Snatchers & Liên minh Grindelwald. |
+| `05_cast/secondaries/c_sec_hogwarts_legacy_1890.md` | **21 FULL (`5 trục`):** Toàn bộ dàn nhân vật `Hogwarts Legacy` (`1890–91`). |
+| `05_cast/secondaries/c_sec_hogwarts_mystery_1980.md` | **22 FULL (`5 trục`):** Toàn bộ dàn `Hogwarts Mystery` (`1984–91`) & `Magic Awakened` (`2008–12`). |
 
 ## III. TIER 3 · MASTER DIRECTORY DATABASE — Dense YAML (`05_cast/directories_db/` — 7 tệp)
 * `05_cast/directories_db/db_chocolate_frog_cards.yaml` — Toàn bộ 101+ phù thủy & danh nhân trên Thẻ Sô-cô-la Nhái (cổ đại → hiện đại).
