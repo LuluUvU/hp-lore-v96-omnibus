@@ -1,6 +1,67 @@
 ---
 shard_id: "db_ministers_and_officials"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "1707-2021+"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE"]
+triggers: ["Bộ trưởng", "Minister for Magic", "quan chức", "Wizengamot", "Fudge", "Scrimgeour", "Kingsley", "MACUSA", "Umbridge", "Crouch", "Bagman", "Bones", "Rita Skeeter"]
 ---
-items: []
+# BỘ TRƯỞNG BỘ PHÁP THUẬT ANH (1707 -> 2021+), QUAN CHỨC & GIỚI CHỨC QUỐC TẾ
+
+british_ministers_for_magic:
+  - { term: "1707-1718", name: "Ulick Gamp", note: "Bộ trưởng đầu tiên; lập DMLE; bảo vệ Cái Vạc Lủng; chân dung treo tại Số 10 Phố Downing." }
+  - { term: "1718-1726", name: "Damocles Rowle", note: "Độc tài bài Muggle; biến pháo đài Azkaban thành nhà tù trung ương (1718)." }
+  - { term: "1726-1733", name: "Perseus Parkinson", note: "Bảo thủ; cố thông qua luật cấm kết hôn với Muggle nhưng thất bại." }
+  - { term: "1733-1747", name: "Eldritch Diggory", note: "Tiến bộ; lập chương trình tuyển Thần Sáng; đòi bỏ Giám ngục Azkaban nhưng mất sớm vì Đậu rồng." }
+  - { term: "1747-1752", name: "Albert Boot", note: "Từ chức vì xử lý kém cuộc nổi loạn Yêu tinh 1752." }
+  - { term: "1752 (2 tháng)", name: "Basil Flack", note: "Nhiệm kỳ ngắn nhất lịch sử — từ chức khi Yêu tinh liên minh Người sói." }
+  - { term: "1752-1770", name: "Hesphaestus Gore", note: "Cựu Thần Sáng quân phiệt; đàn áp đẫm máu nổi loạn 1752; bác bỏ cải tạo Người sói." }
+  - { term: "1770-1781", name: "Maximilian Crowdy", note: "Chống nhóm thuần chủng cực đoan, qua đời bí ẩn khi đương chức." }
+  - { term: "1781-1789", name: "Porteus Knatchbull", note: "Bí mật chữa bệnh cho Vua Muggle George III." }
+  - { term: "1789-1798", name: "Unctuous Osbert", note: "Thỏa hiệp lệ thuộc giới thuần chủng giàu có." }
+  - { term: "1798-1811", name: "Artemisia Lufkin", note: "Nữ Bộ trưởng đầu tiên; lập Sở Hợp tác Quốc tế; vận động tổ chức World Cup tại Anh." }
+  - { term: "1811-1819", name: "Grogan Stump", note: "Cải cách xuất sắc: phân định 3 phân bộ Being/Beast/Spirit (1811), hoàn thiện Sở Thể thao." }
+  - { term: "1819-1827", name: "Josephina Flint", note: "Bảo thủ bài xích công nghệ Muggle (như điện báo)." }
+  - { term: "1827-1835", name: "Ottaline Gambol", note: "Cải cách táo bạo: đưa Tàu tốc hành Hogwarts Express hoạt động." }
+  - { term: "1835-1841", name: "Rodolphus Lestrange", note: "Phản động; cố đóng cửa Sở Bí Mật nhưng bị Bất khả ngôn phớt lờ." }
+  - { term: "1865-1903", name: "Faris Spavin", note: "Nhiệm kỳ dài nhất (38 năm); từng bị nhân mã đá; bị cách chức năm 147t vì mặc đồ lòe loẹt dự đám tang Muggle." }
+  - { term: "1912-1923", name: "Archer Evermonde", note: "Cấm phù thủy Anh hỗ trợ Muggle trong Thế chiến I (bị cụ cố Henry Potter chỉ trích)." }
+  - { term: "1925-1939", name: "Hector Fawley", note: "Bị mất chức vì không đủ cứng rắn trước mối đe dọa Grindelwald." }
+  - { term: "1980-1990", name: "Millicent Bagnold", note: "Bộ trưởng giai đoạn kết thúc Chiến tranh 1 (1981)." }
+  - { term: "1990-1996", name: "Cornelius Oswald Fudge", note: "Nhát gan, bám ghế; phủ nhận Voldemort trở lại 1995-96; từ chức sau trận Sở Bí Mật." }
+  - { term: "1996-1997", name: "Rufus Scrimgeour", note: "Cựu Cục trưởng Thần Sáng dáng sư tử; bị Voldemort tra tấn giết 01/08/1997 nhưng kiên quyết không khai chỗ Harry." }
+  - { term: "1997-1998", name: "Pius Thicknesse", note: "Trưởng DMLE bị Yaxley ếm Imperius làm Bộ trưởng bù nhìn của Voldemort." }
+  - { term: "1998-2019", name: "Kingsley Shacklebolt", note: "Cải cách bình đẳng hậu chiến, rút Giám ngục Azkaban, đặc cách tuyển Thần Sáng cho cựu chiến binh Hogwarts." }
+  - { term: "2019+ [T3:Q8]", name: "Hermione Granger", note: "Bộ trưởng đương nhiệm thời đại Cursed Child (2020-2021)." }
+
+ministry_officials_healers_and_civilians:
+  - { name: "Bartemius Crouch Sr.", role: "Cựu Trưởng DMLE -> Trưởng Sở Hợp tác Quốc tế (1994); nói 200+ thứ tiếng; bị con trai giết 1995." }
+  - { name: "Ludo Bagman", role: "Trưởng Sở Thể thao (1994); cựu Tấn thủ Wimbourne Wasps; nghiện cờ bạc nợ Yêu tinh -> trốn mất." }
+  - { name: "Amelia Susan Bones", role: "Trưởng DMLE đeo kính một tròng, công tâm, cực mạnh; bị đích thân Voldemort giết hè 1996." }
+  - { name: "Dolores Jane Umbridge", role: "Thứ trưởng Cao cấp; Thanh tra Tối cao (1995-96); Chủ tịch Ủy ban Đăng ký Gốc Muggle (1997-98); án chung thân Azkaban." }
+  - { name: "Bertha Jorkins", role: "Nhân viên hay buôn chuyện bị Crouch Sr. xóa ký ức quá tay -> bị Voldemort tra khảo & giết ở Albania 1994." }
+  - { name: "Mafalda Hopkirk", role: "Văn phòng Dùng sai Pháp thuật (gửi thư cảnh cáo The Trace 1992 & 1995; Hermione giả dạng 1997)." }
+  - { name: "Perkins", role: "Pháp sư già tốt bụng ở phòng Chế tác Muggle cùng Arthur Weasley (cho mượn lều Cúp Thế giới 1994)." }
+  - { name: "Cuthbert Mockridge", role: "Trưởng Văn phòng Liên lạc Yêu tinh." }
+  - { name: "Gilbert Wimple", role: "Ủy ban Bùa chú Thử nghiệm (bị mọc sừng trên đầu suốt thời gian dài)." }
+  - { name: "Arnold Peasegood", role: "Chuyên viên Xóa ký ức (Obliviator) làm việc tại Cúp Quidditch Thế giới 1994." }
+  - { name: "Broderick Bode", role: "Bất khả ngôn Sở Bí Mật bị Imperius chạm Quả cầu Tiên tri -> bị sát hại bằng Devil's Snare tại St. Mungo 01/1996." }
+  - { name: "Saul Croaker", role: "Bất khả ngôn Sở Bí Mật, chuyên gia hàng đầu về Thời gian." }
+  - { name: "Hippocrates Smethwyck & Augustus Pye", role: "Lương y trưởng & Thực tập sinh Khoa Dai Llewellyn (St. Mungo) chữa vết Nagini cho Arthur Weasley." }
+  - { name: "Miriam Strout", role: "Lương y Khoa Janus Thickey (Tầng 4 St. Mungo), nhầm Devil's Snare với Flitterbloom dẫn tới cái chết của Bode." }
+  - { name: "Wilkie Twycross", role: "Giảng viên Độn thổ Bộ Pháp thuật dạy tại Hogwarts 1997 (nguyên tắc 3D)." }
+  - { name: "Griselda Marchbanks & Tiberius Ogden", role: "Chủ tịch Cơ quan Khảo thí (chấm N.E.W.T. Dumbledore 1899) & Ủy viên Wizengamot từ chức phản đối Umbridge." }
+  - { name: "Gawain Robards", role: "Cục trưởng Thần Sáng kế nhiệm Scrimgeour (1996-2007), sáng chế kỹ thuật Aeration nấu độc dược." }
+  - { name: "Urquhart Rackharrow", role: "1612-1697; y sĩ sáng chế Lời nguyền Lồi ruột (Entrail-Expelling Curse), treo tranh tại St. Mungo." }
+  - { name: "Barnabas Cuffe & Rita Skeeter", role: "Tổng biên tập (cựu học trò Slughorn) & nữ phóng viên Animagus bọ hung vô đạo đức của Nhật báo Tiên tri." }
+  - { name: "Florean Fortescue & Madam Malkin", role: "Chủ tiệm kem Hẻm Xéo (bị giết hè 1996) & Chủ tiệm Áo chùng mọi dịp." }
+  - { name: "Ambrosius Flume & Ciceron Harkiss", role: "Chủ tiệm kẹo Công tước Mật (Hogsmeade) & người nâng đỡ việc đầu đời của Flume." }
+  - { name: "Inigo Imago & Wilbert Slinkhard", role: "Tác giả 'The Dream Oracle' & 'Defensive Magical Theory'." }
+  - { name: "Gwenog Jones", role: "Đội trưởng khét tiếng của CLB nữ Holyhead Harpies (cựu thành viên Slug Club)." }
+  - { name: "Rosalind Antigone Bungs & Rupert Axebanger Brookstanton", role: "Hai nhân vật lịch sử trùng tên viết tắt R.A.B. mà Hermione tra nhầm." }
+
+international_officials_prequels:
+  - { name: "Seraphina Picquery", region: "Mỹ (1920-1928)", role: "Chủ tịch MACUSA; từng được cả 4 nhà Ilvermorny chọn (chọn Horned Serpent)." }
+  - { name: "Percival Graves", region: "Mỹ (1926)", role: "Giám đốc An ninh Pháp thuật MACUSA (bị Grindelwald giả dạng)." }
+  - { name: "Abernathy", region: "Mỹ (1926-1927)", role: "Cấp trên cũ của Tina -> phản bội theo Grindelwald, bị cắt lưỡi và thay bằng lưỡi rắn." }
+  - { name: "Heinrich Eberstadt & Momolu Wotorson", region: "Đức/Thụy Sĩ & Châu Phi (1926)", role: "Đại diện ICW tại phiên họp khẩn ở MACUSA New York." }
+  - { name: "Anton Vogel & Liu Tao", region: "Đức & Trung Quốc (1932)", role: "Bộ trưởng Đức kiêm Supreme Mugwump thân Grindelwald; Bộ trưởng Trung Quốc ứng cử ICW." }
