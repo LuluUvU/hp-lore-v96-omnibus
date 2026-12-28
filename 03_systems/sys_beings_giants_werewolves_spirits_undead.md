@@ -45,3 +45,4 @@ non_beings_amortal:
 living_dead_constructs:
   Inferi:        "Âm binh: xác người do phù thủy Hắc ám điều khiển (hồ hang Horcrux), vô hồn không đau, mắt trắng đục -> điểm yếu chí mạng: Lửa & Ánh sáng nhiệt cao (Firestorm, Incendio)."
   Mummies_Zomb:  "Xác ướp Ai Cập yểm bùa giữ lăng mộ (Phá nguyền Gringotts xử lý) & Zombie phương Nam do tà thuật cấp thấp."
+```
