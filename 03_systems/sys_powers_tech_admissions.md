@@ -1,3 +1,4 @@
+```markdown
 ---
 shard_id: "sys_powers_tech_admissions"
 scope: "ON_DEMAND"
@@ -55,3 +56,4 @@ magic_vs_muggle_tech:
 hogwarts_admissions_and_hatstall:
   quill_and_book:  "Bút Lông ngỗng Chấp nhận (nhạy bén) & Sổ Ghi danh (khắt khe, hay đóng sập cho tới khi bằng chứng phép rõ ràng — VD Neville tới lúc ông cậu Algie đánh rơi từ cửa sổ nảy tưng trên lối đi; McGonagall gọi đồ/khiển mèo/kèn túi từ vài giờ tuổi). Tự ghi mọi trẻ phép thuật Anh & Ireland; 11t gửi thư cú (gốc Muggle cử giáo sư đến nhà giải thích)."
   hatstall_5min:   "Nón Phân loại đắn đo >5 phút (~50 năm/1 ca): Minerva McGonagall (5.5p Rav/Gryf -> Gryf) & Peter Pettigrew (Gryf/Sly -> Gryf). Cận Hatstall: Filius Flitwick (Gryf/Rav -> Rav), Hermione Granger (~4p Rav/Gryf), Neville Longbottom (xin Hufflepuff -> vẫn vào Gryf)."
+```
