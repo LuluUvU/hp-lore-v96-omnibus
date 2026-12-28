@@ -1,6 +1,41 @@
 ---
 shard_id: "db_authors_and_scholars"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "382 BC - 2021+"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE", "T6:GAMES-PARKS"]
+triggers: ["tác giả", "học giả", "dược sư", "nhà thảo dược", "nghệ nhân đũa", "nghệ nhân chổi", "sáng chế", "Miranda Goshawk", "Libatius Borage", "Phyllida Spore", "Zygmunt Budge", "Kennilworthy Whisp"]
+contains: "Danh bạ tổng hợp 100+ tác giả sách giáo khoa/tham khảo · Dược sư & nhà giả kim · Nhà thảo dược/sinh vật học · Nhà sáng chế bùa · Nghệ nhân đũa & chổi bay"
 ---
-items: []
+# CƠ SỞ DỮ LIỆU TÁC GIẢ SÁCH, HỌC GIẢ, DƯỢC SƯ, NHÀ SÁNG CHẾ & NGHỆ NHÂN TOÀN CẦU
+
+textbook_and_major_authors:
+  - { name: "Miranda Goshawk", works: "The Standard Book of Spells (Grade 1-7), Book of Spells, Goshawk's Guide to Herbology; sáng chế Bat-Bogey Hex." }
+  - { name: "Emeric Switch", works: "A Beginner's Guide to Transfiguration (SGK Năm 1-2)." }
+  - { name: "Arsenius Jigger", works: "Magical Drafts and Potions (Năm 1-5), Potion Opuscule, The Essential Defence Against the Dark Arts." }
+  - { name: "Libatius Borage", works: "Advanced Potion-Making (1946, 9G, cựu HS Castelobruxo), Have Yourself a Fiesta in a Bottle!, Asiatic Anti-Venoms (?)." }
+  - { name: "Phyllida Spore", works: "One Thousand Magical Herbs and Fungi, Healing at Home with Herbs, The Spore Scrolls; Hiệu trưởng Hogwarts TK 15." }
+  - { name: "Bathilda Bagshot", works: "A History of Magic (Little Red Books, 1947); sử gia tại Godric's Hollow, dì của Grindelwald." }
+  - { name: "Adalbert Waffling", works: "Magical Theory (1899-1981); Định luật Cơ bản Phép thuật." }
+  - { name: "Quentin Trimble", works: "The Dark Forces: A Guide to Self-Protection (SGK DADA Năm 1)." }
+  - { name: "Gilderoy Lockhart", works: "7 cuốn du ký cướp công (Banshee, Ghouls, Hags, Trolls, Vampires, Werewolves, Yeti), tự truyện Magical Me, Guide to Household Pests." }
+  - { name: "Wilbert Slinkhard", works: "Defensive Magical Theory (SGK DADA Năm 5 thời Umbridge)." }
+  - { name: "Newt Scamander", works: "Fantastic Beasts and Where to Find Them (Obscurus Books, đặt 1918, xuất bản 1927 — 52+ lần tái bản); tác giả Luật Cấm Phối giống 1965." }
+  - { name: "Edwardus Lima", works: "The Monster Book of Monsters (SGK CoMC Năm 3)." }
+  - { name: "Cassandra Vablatsky & Inigo Imago", works: "Unfogging the Future (Y3) & The Dream Oracle (Y5)." }
+  - { name: "Kennilworthy Whisp", works: "Quidditch Through the Ages (WhizzHard Books, 1952), He Flew Like a Madman, The Wonder of Wigtown Wanderers." }
+  - { name: "Wilhelm Wigworthy & Mordicus Egg & Blenheim Stalk", works: "Home Life and Social Habits of British Muggles (1987) | The Philosophy of the Mundane (1963) | Muggles Who Notice." }
+  - { name: "Phineas Bourne · Owle Bullock · Godelot", works: "3 cuốn Khu Vực Cấm: Moste Potente Potions | Secrets of the Darkest Art | Magick Moste Evile." }
+  - { name: "Vindictus Viridian · Catullus Spangle · Violeta Stitch", works: "Curses and Counter-Curses | Charms of Defence and Deterrence & bài Spell Energy | Extreme Incantations." }
+  - { name: "Selina Sapworthy · Arthur Osborn · Greta Catchlove · Ragnok", works: "Winogrand's Wondrous Water Plants | Shrubs & Trees | Charm Your Own Cheese | Little People, Big Plans." }
+  - { name: "Chadwick Boot · Beedle · Beatrix Bloxam · Cantankerus Nott", works: "Chadwick's Charms I-VII (Ilvermorny) | The Tales of Beedle the Bard (TK 15) | Toadstool Tales | Pure-Blood Directory (1930s)." }
+  - { name: "Bertrand de Pensées-Profondes · Rita Skeeter · Daisy Hookum · Angus Buchanan", works: "Khảo luận bất khả hồi sinh | The Life and Lies of Albus Dumbledore & Dumbledore's Army (2014) | My Life as a Muggle | My Life as a Squib." }
+  - { name: "Zacharias Mumps · Malecrit · Ingolf the Iambic", works: "Luật Quidditch 1398 | Kịch Pháp TK 15 | Thơ Na Uy TK 15." }
+
+potioneers_alchemists_herbologists:
+  alchemists_potioneers: "Nicolas Flamel (Hòn đá Phù thủy) | Paracelsus | Zygmunt Budge (Book of Potions, Felix Felicis, Beautification, Laughing, Doxycide) | Linfred of Stinchcombe (TK 12) | Glover Hipworth (Pepperup) | Fleamont Potter (Sleekeazy 1926) | Damocles Belby (Wolfsbane) | Gunhilda de Gorsemoor (Đậu rồng) | Hector Dagworth-Granger (Most Extraordinary Society) | Laverne de Montmorency | Sacharissa Tugwood | Hesper Starkey | Quintia McQuoid (mất 1407) | Gregory the Smarmy | Rubens Winikus (Skele-Gro) | Tilden Toots (Rejuicer/Regerminator) | Erica Stainwright (Everklena?) | Regulus Moonshine (Hags) | Gethsemane Prickle | Bilius Finbok | Parry/J. Pippin (1753) | Mulpepper (1106) | Skower | Madame Glossy | Aesop Sharp | Swoopstikes | Astrid Cole [MA] | Dai Ryusaki [HM] | Winifred Haywood | Leana [HL] | Bella Navarro, Priya Treadwell, Dorothy Sprottle, Fatimah Lawang, Jalal Sehmi [HL] | Xiana Bakri (Singing Potion 1920s) | Zenith Xeep [HM] | Ivor Dillonsby (tranh chấp 12 công dụng máu rồng với Dumbledore!)."
+  herbologists_zoologists: "Elladora Ketteridge (1656-1729, Gillyweed #1) | Beaumont Marjoribanks (1742-1845) | Gulliver Pokeby (ngôn ngữ chim 1824) | Havelock Sweeting (Kỳ lân) | Lord Stoddard Withers (Ngựa bay) | Quong Po (Rồng TQ) | Winogrand | Eunon Blackwood, Alfred Lawley, Fungulus Munk, Clifford Cromwell, Marmaduke Dale, Blossom Degrasse, Yubert Thorne, Hadrian Whittle."
+
+spell_inventors_and_craft_makers:
+  spell_and_device_inventors: "Balfour Blane (<1629, Ủy ban Thử nghiệm) | Elizabeth Smudgling (1379, Expelliarmus) | Hannah Cockleford (1484, Protego) | Jarleth Hobart (1544, Wingardium Leviosa) | Mnemone Radford (1562-1649, Obliviate) | Daisy Pennifold (1711, Arresto Momentum) | Orabella Nuttley (<=1754, Reparo) | Levina Monkstanley (1772, Lumos/Nox) | Elliot Smethwyck (1820, Cushioning) | Felix Summerbee (Cheering) | Urquhart Rackharrow (Entrail-Expelling) | Severus Snape (Sectumsempra, Levicorpus, Muffliato, Langlock) | Ignatia Wildsmith (Floo Powder) | Bowman Wright (Snitch Vàng) | Bridget Wenlock (Số 7) | Edgar Stroulger (Sneakoscope) | Perpetua Fancourt (Lunascope) | Gaspard Shingleton (Vạc tự khuấy) | Bertie Bott (Kẹo đậu 1935) | Abraham Peasegood (Quodpot) | Fred & George Weasley (WWW)."
+  wandmakers: "Nhà Ollivander (382 TCN: Geraint, Gerbold, Gervaise, Garrick) | Mykew Gregorovitch (Âu) | Cosme Acajor (Paris 1614) | Arturo Cephalopos | Isolt Sayre & James Steward | Tứ đại nghệ nhân Mỹ (Shikoba Wolfe, Johannes Jonker, Thiago Quintana, Violetta Beauvais)."
+  broommakers: "Elias Grimstone (Oakshaft 79, 1879) | Gladys Boothby (Moontrimmer, 1901) | Leonard Jewkes (Silver Arrow) | Bob, Bill & Barnaby Ollerton (Cleansweep 1926) | Basil Horton & Randolph Keitch (Comet 1929) | Ellerby & Spudmore (Tinderblast 1940, Swiftstick 1952) | Universal Brooms (Shooting Star 1955) | Devlin Whitehorn (Nimbus 1967) | Flyte & Barker (Twigger 90) | Randolph Spudmore (Firebolt 1993) | Arkie Alderton (Kwik-Repair)."
