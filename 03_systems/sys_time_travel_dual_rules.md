@@ -1,47 +1,36 @@
 ---
-shard_id: "sys_beings_giants_werewolves_spirits_undead"
+shard_id: "sys_time_travel_dual_rules"
 scope: "ON_DEMAND"
-era_lock: "ALL_ERAS"
-source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE", "T6:GAMES-PARKS"]
-triggers: ["Người khổng lồ", "Giant", "Gurg", "Người sói", "Werewolf", "Greyback", "Ma cà rồng", "Hag", "Bóng ma", "Hội Kỵ sĩ Không đầu", "Giám ngục", "Dementor", "Ông Kẹ", "Peeves", "Banshee", "Inferi"]
+era_lock: "ALL_ERAS (Tách cứng Framework A [1890-2016] vs Framework B [2020-2021 Q8])"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE"]
+triggers: ["Time-Turner", "Bộ Xoay Thời Gian", "du hành thời gian", "Eloise Mintumble", "Saul Croaker", "Hour-Reversal", "Theodore Nott", "dòng thời gian rẽ nhánh", "Tiên tri", "Prophecy"]
 timeline_locks:
-  - "1492-10-31: Ngài Nicholas bị hành hình 45 nhát rìu cùn -> ma Tháp Gryffindor"
-  - "1752: Bộ trưởng Hesphaestus Gore bác bỏ chương trình phục hồi Người sói"
-  - "1811: Thành lập Spirit Division riêng biệt | 1876: Hiệp ước Eupraxia Mole với Peeves"
-  - "1993: Đạo luật chống Người sói của Dolores Umbridge | 1998-05+: Loại bỏ Giám ngục khỏi Azkaban"
+  - "1899: Tai nạn Eloise Mintumble (1402) -> Bộ đóng băng thí nghiệm du hành thời gian dài"
+  - "1993-1994: Hermione dùng Time-Turner (giới hạn giờ) theo cấp phép Bộ; cứu Sirius & Buckbeak"
+  - "1996-06-20: Toàn bộ Time-Turner dự trữ của Bộ bị đập vỡ tại Sở Bí Mật"
+  - "2020-2021 [T3:Q8]: Kích hoạt 2 True Time-Turners bất hợp pháp tạo nhánh TL1 & TL2"
 ---
 
-# NGƯỜI KHỔNG LỒ · NGƯỜI SÓI · MA CÀ RỒNG · PHÂN BỘ LINH HỒN · PHI SINH THỂ & XÁC SỐNG
+# QUY LUẬT KÉP DU HÀNH THỜI GIAN (`DUAL CANON`) & HỆ THỐNG TIÊN TRI
 
 ```yaml
-giants_and_half_giants:
-  biology:       "Cao 6–7,5m+ (Grawp lùn bất thường ~4,9m); thể lực cực mạnh; da kháng bùa đơn lẻ (phải nhiều phù thủy cùng Stupefy; điểm yếu ở mắt -> Conjunctivitis Curse như Olympe Maxime 1995)."
-  gurg_tragedy:  "Bản tính ưa sống đơn độc nhưng bị phù thủy dồn co cụm lên núi đá cằn -> tàn sát nội bộ quanh thủ lĩnh Gurg (Karkus -> Golgomath) dẫn tới bờ vực tuyệt chủng -> căm hận phù thủy, nhiều bộ lạc theo Voldemort cả 2 cuộc chiến."
-  half_giants:   "Bị kỳ thị nặng (Hagrid mẹ là Fridwulfa; Olympe Maxime giấu huyết thống nói 'xương to' tránh bị phụ huynh tẩy chay)."
+framework_A_core_and_pottermore: # [T1:PoA + T2:Saul Croaker] — MẶC ĐỊNH 1890–2016
+  mechanism:     "Bùa Hour-Reversal Charm (cực bất ổn) phong ấn trong đồng hồ cát Time-Turner: 1 vòng xoay = lùi 1 giờ."
+  safe_cap:      "~5 GIỜ tối đa. Vượt quá gây nghịch lý & tổn thương thời-không nghiêm trọng."
+  causal_model:  "Vòng lặp khép kín (Closed Loop) — mọi việc đã xảy ra vốn luôn nằm trong dòng chính. CẤM để bản thể quá khứ nhìn thấy mình (dễ hóa điên/tự tấn công)."
+  mintumble_1899:
+    actor:       "Eloise Mintumble (Bất khả ngôn Sở Bí Mật, mất 1899)."
+    incident:    "Kẹt 5 ngày ở năm 1402 -> kéo về 1899, cơ thể LÃO HÓA 5 THẾ KỶ -> chết tại St. Mungo."
+    fallout:     "Ít nhất 25 hậu duệ người bà gặp năm 1402 biến mất ('un-born' — chưa từng sinh ra). Thứ Ba sau đó kéo dài 60 giờ (2.5 ngày), Thứ Năm chỉ trôi trong 4 giờ -> đình chỉ vĩnh viễn nghiên cứu thời gian xa."
+  destruction:   "20/06/1996: Tủ Time-Turner Sở Bí Mật vỡ sạch."
 
-werewolves:
-  dual_status:   "Ngày thường dạng người = Being | Đêm trăng tròn dạng sói = Beast XXXXX (mất sạch lý trí, chủ động săn người). Biến thể/họ hàng Bắc Mỹ: Rougarou (đầm lầy Nam Mỹ) & Michigan Dogman."
-  bite_rules_2:  "(1) Cắn dạng Sói (trăng tròn): truyền Lycanthropy vĩnh viễn -> sơ cứu giữ mạng duy nhất bằng Hỗn hợp Bột Bạc + Bạch tiên (đạn bạc KHÔNG giết được người sói!). (2) Cắn dạng Người (Greyback cắn Bill 1997): không hóa sói, nhưng sẹo tà không xóa được & thích thịt bò tái sống."
-  social_split:  "Bị cô lập việc làm (1752 Gore bác cải tạo; 1993 luật chống người sói của Umbridge). Cực đoan: Fenrir Greyback (phục kích cắn trẻ em trả thù xã hội). Nhân tính: Remus Lupin (Cây Liễu Roi + Lều Hét + thuốc Bả Sói Wolfsbane của Damocles Belby giữ lý trí khi trăng tròn — CẤM bỏ đường kẻo hỏng!)."
+framework_B_cursed_child_2020: # [T3:Q8] — CHỈ KÍCH HOẠT Ở ERA_2020+ HOẶC KHI BẬT Q8
+  maker:         "Theodore Nott chế tạo bí mật theo đơn đặt hàng của Lucius Malfoy."
+  prototype:     "Bị Bộ tịch thu, cất tại văn phòng Bộ trưởng Hermione (Thư viện Vũ khí hóa): nhảy lùi hàng chục năm (1994/1995/1981) NHƯNG GIỚI HẠN CỨNG 5 PHÚT rồi tự giật văng về hiện tại."
+  true_version:  "Draco Malfoy giữ làm di vật bí mật tại Phủ Malfoy: KHÔNG giới hạn 5 phút, chủ động quay về hiện tại bất cứ lúc nào."
+  causal_model:  "ĐA DÒNG THỜI GIAN RẼ NHÁNH (Alternate Timelines) — đổi biến cố lớn ghi đè hiện tại: TL0_PRIME | TL1_ALT_RON_PADMA (sửa Vòng 1 1994) | TL2_ALT_VOLDEMORT_WINS (sửa Vòng 2 1995 -> Cedric hóa Tử thần giết Neville, Harry tử trận, Umbridge Hiệu trưởng, Snape còn sống) | 1981_INCURSION."
 
-vampires_hags_disputed:
-  Vampires:      "Being · Hút máu, tái nhợt (Transylvania/Romania; CK World Cup 1473 đội Transylvania thả 100 dơi hút máu). Được bảo vệ cấm săn bừa bởi Hội Khoan dung Ma cà rồng (STV); cá thể: Sanguini."
-  Hags:          "Being · Sần sùi mụn cóc, phép thô sơ, thèm ăn thịt trẻ em. Honoria Nutcombe lập Hội Cải tổ Hags; dược sư Regulus Moonshine mất nhiều bộ phận khi tự thử thuốc ức chế cơn thèm thịt người."
-  Disputed:      "Ogre (quỷ ăn thịt trí tuệ thấp) & Gorgon (tóc rắn mắt hóa đá trực diện) — vùng xám giữa Being & Beast."
-
-spirit_division_ghosts:
-  rules:         "Tách riêng năm 1811. Chỉ phù thủy sợ chết mới thành ma; đi xuyên lạnh buốt; nếm vị từ thức ăn thối rữa."
-  hogwarts_cast:
-    Nick:        "Sir Nicholas de Mimsy-Porpington (Gryffindor): hành hình 31/10/1492 bằng rìu cùn 45 nhát còn dính nửa phân da/gân -> bị Sir Patrick Delaney-Podmore từ chối vào Hội Kỵ sĩ Không đầu (Headless Hunt)."
-    BloodyBaron: "Slytherin: vấy máu bạc, mang xiềng sám hối vì giết Helena Ravenclaw rồi tự sát — duy nhất khiến Peeves sợ tuân lệnh."
-    Others:      "Helena Ravenclaw (Bà Xám - Ravenclaw) | Fat Friar (Cha Mập - Hufflepuff) | GS Cuthbert Binns (chết quên xác trước lò sưởi) | Myrtle Khóc nhè (nữ sinh gốc Muggle chết vì mắt Basilisk 1943 tại WC nữ Tầng 2, từng ám Olive Hornby tới mức Bộ can thiệp)."
-
-non_beings_amortal:
-  Dementors:     "Giám ngục Azkaban: trùm áo rách không mắt, chỉ có miệng hút hồn (Dementor's Kiss), tay xám thối vảy, đóng băng khí & hút sạch niềm vui (bật ký ức tệ nhất). Vô hình trước Muggle nhưng Muggle/Squib vẫn cảm lạnh & tuyệt vọng. Không giết được -> đẩy lùi bằng Expecto Patronum, hồi sức bằng sô-cô-la đen. Bị rút khỏi Azkaban sau 05/1998."
-  Boggarts:      "Ông Kẹ: ẩn góc tối kín, không ai biết dạng gốc; hóa nỗi sợ lớn nhất người đối diện (rối loạn khi gặp nhóm đông); khắc chế bằng tiếng cười + Riddikulus."
-  Poltergeists:  "Peeves (Hogwarts): cầm nắm vật lý thật (ném đồ, bẫy nước). Hiệp ước Eupraxia Mole 1876: tắm bồn cầu nam tầng trệt 1 lần/tuần, lấy bánh mì bếp ném, mũ mới hiệu Madame Bonhabille (Paris)."
-  Others:        "Banshee (thét gây kinh hoàng/tử vong -> khắc chế bằng Độc dược Gây Cười) | Gytrash & The Grim (chó ma điềm báo tử) | Genie (tinh linh Trung Đông gắn vật chứa)."
-
-living_dead_constructs:
-  Inferi:        "Âm binh: xác người do phù thủy Hắc ám điều khiển (hồ hang Horcrux), vô hồn không đau, mắt trắng đục -> điểm yếu chí mạng: Lửa & Ánh sáng nhiệt cao (Firestorm, Incendio)."
-  Mummies_Zomb:  "Xác ướp Ai Cập yểm bùa giữ lăng mộ (Phá nguyền Gringotts xử lý) & Zombie phương Nam do tà thuật cấp thấp."
+divination_and_prophecy_mechanics:
+  true_prophecy: "Bật ra vô thức ở Seer thật (Trelawney chỉ có 2 lần thật: 1980 về Voldemort-Harry/Neville & 06/1994 về Đuôi Trùn); xong quên sạch. Quả cầu tại Sảnh Tiên tri chỉ cho phép người được nhắc trực tiếp chạm vào (kẻ khác hóa điên)."
+  branches_all:  "Tessomancy (lá trà), Palmistry (chỉ tay), Crystal-gazing (cầu pha lê), Astrology (chiêm tinh), Dream Interpretation (giải mộng), Cartomancy (bài), Fire-omens (lửa), Centaur Mallowsweet smoke (nhân mã), + 6 nhánh phụ: Ichthyomancy (cá) | Lithomancy (đá) | Myomancy (chuột) | Numerology (con số) | Ornithomancy (chim — Gulliver Pokeby) | Xylomancy (cành khô)."
+```
