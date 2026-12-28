@@ -1,44 +1,32 @@
 ---
-shard_id: "sys_wand_character_registry"
+shard_id: "sys_wand_tiers_and_oc_forging"
 scope: "ON_DEMAND"
-era_lock: "1000s-2021+"
-source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE", "T4:WB-FILMS"]
-triggers: ["đũa của", "thông số đũa", "inch", "Ollivander", "đũa song sinh", "tước đũa"]
+era_lock: "ALL_ERAS"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE"]
+triggers: ["tạo đũa", "rèn đũa", "độ hiếm gỗ", "độ hiếm lõi", "OC", "Ollivander", "/lulu"]
 ---
-# BẢNG TRA CỨU THÔNG SỐ ĐŨA PHÉP CỦA 36+ NHÂN VẬT CHUẨN CANON
-# (Tách rõ thông số từ Sách [T1] vs Pottermore [T2] vs Đạo cụ Phim [T4])
+# BẢNG PHÂN HẠNG 5 BẬC ĐỘ HIẾM GẮN XUẤT XỨ XƯỞNG (`MAKER ORIGIN`) & LUẬT CHỐNG MARY-SUE CHO OC
 
-character_wands:
-  - { owner: "Harry Potter", wood: "Holly (Nhựa ruồi)", core: "Phoenix feather (Fawkes)", len: "11\"", flex: "Nice and supple", maker: "Ollivander", note: "Song sinh đũa Voldemort; gãy tại Godric's Hollow (12/1997); sửa lại bằng Elder Wand (05/1998)." }
-  - { owner: "Lord Voldemort", wood: "Yew (Thanh tùng)", core: "Phoenix feather (Fawkes)", len: "13½\"", flex: "Chưa rõ", maker: "Ollivander", note: "Song sinh đũa Harry; tạo Priori Incantatem (24/06/1995)." }
-  - { owner: "Hermione Granger", wood: "Vine (Nho)", core: "Dragon heartstring", len: "10¾\" [T2/T4]", flex: "Chưa rõ", maker: "Ollivander", note: "Sách gốc không nêu chiều dài; bị tịch thu tại Phủ Malfoy (03/1998) -> dùng miễn cưỡng đũa Bellatrix." }
-  - { owner: "Ron Weasley (#1)", wood: "Ash (Tần bì) [T2]", core: "Unicorn hair", len: "12\" [T2]", flex: "Chưa rõ", maker: "Ollivander", note: "Đũa cũ của Charlie -> gãy nát vào Cây Liễu Roi (01/09/1992), dán Spellotape phản phệ cả Năm 2." }
-  - { owner: "Ron Weasley (#2)", wood: "Willow (Liễu)", core: "Unicorn hair", len: "14\"", flex: "Chưa rõ", maker: "Ollivander", note: "Mua bằng giải 700G hè 1993; bị bọn Snatchers tịch thu (03/1998)." }
-  - { owner: "Ron Weasley (#3) / Peter Pettigrew (#2)", wood: "Chestnut (Hạt dẻ)", core: "Dragon heartstring", len: "9¼\"", flex: "Brittle (giòn)", maker: "Ollivander (bị ép 1996)", note: "Ron tước đoạt từ Pettigrew tại Phủ Malfoy (03/1998) & dùng suốt trận cuối." }
-  - { owner: "Draco Malfoy", wood: "Hawthorn (Táo gai)", core: "Unicorn hair", len: "10\"", flex: "Reasonably springy", maker: "Ollivander", note: "Harry giật tay không tại Phủ Malfoy (03/1998) -> đổi lòng trung thành sang Harry (kèm quyền Đũa Cơm nguội!)." }
-  - { owner: "Albus Dumbledore (Elder Wand)", wood: "Elder (Cơm nguội)", core: "Thestral tail hair", len: "15\" [T2]", flex: "Unyielding", maker: "Antioch Peverell / Thần Chết", note: "Đoạt từ Grindelwald 1945 -> Draco 30/06/1997 -> Harry 03/1998 -> trả về mộ Dumbledore [T1]." }
-  - { owner: "Minerva McGonagall", wood: "Fir (Linh sam)", core: "Dragon heartstring", len: "9½\" [T2]", flex: "Stiff", maker: "Ollivander (~1947)", note: "Xuất sắc cho Biến hình." }
-  - { owner: "Rubeus Hagrid", wood: "Oak (Sồi)", core: "Chưa công bố", len: "16\"", flex: "Rather bendy", maker: "Ollivander", note: "Bị bẻ đôi khi đuổi học 1943 -> giấu các mảnh trong chiếc ô hồng." }
-  - { owner: "James Potter", wood: "Mahogany (Dái ngựa)", core: "Chưa công bố", len: "11\"", flex: "Pliable", maker: "Ollivander", note: "Xuất sắc cho Biến hình." }
-  - { owner: "Lily Potter (Evans)", wood: "Willow (Liễu)", core: "Chưa công bố", len: "10¼\"", flex: "Swishy", maker: "Ollivander", note: "Tuyệt vời cho môn Bùa chú." }
-  - { owner: "Bellatrix Lestrange", wood: "Walnut (Óc chó)", core: "Dragon heartstring", len: "12¾\"", flex: "Unyielding", maker: "Ollivander", note: "Bị cướp tại Phủ Malfoy 1998; Hermione dùng bị kháng cự nặng." }
-  - { owner: "Lucius Malfoy", wood: "Elm (Cây Du)", core: "Dragon heartstring", len: "18\" [T4]", flex: "Unyielding [T4]", maker: "Ollivander", note: "Giấu trong gậy đầu rắn; Voldemort mượn -> bị đũa Harry tự phóng lửa vàng phá nát (27/07/1997)." }
-  - { owner: "Neville Longbottom (#1 & #2)", wood: "#1: Đũa cha Frank | #2: Cherry (Anh đào)", core: "#2: Unicorn hair", len: "#2: 13\" [T2/T4]", flex: "Chưa rõ", maker: "Ollivander", note: "#1 gãy tại Sở Bí Mật (20/06/1996); #2 là 1 trong những cây cuối Ollivander bán trước khi bị bắt cóc." }
-  - { owner: "Cedric Diggory", wood: "Ash (Tần bì)", core: "Unicorn hair", len: "12¼\"", flex: "Pleasantly springy", maker: "Ollivander", note: "Kiểm tra tại lễ Cân Đũa phép 11/1994." }
-  - { owner: "Fleur Delacour", wood: "Rosewood (Cẩm lai)", core: "Veela hair (bà ngoại)", len: "9½\"", flex: "Inflexible / Rigid", maker: "Nghệ nhân Pháp", note: "Kiểm tra phun bó rượu vang tại lễ Cân Đũa 11/1994." }
-  - { owner: "Viktor Krum", wood: "Hornbeam (Gỗ Trăn)", core: "Dragon heartstring", len: "10¼\"", flex: "Quite rigid (dày hơn thường)", maker: "Mykew Gregorovitch", note: "Phun bầy chim tại lễ Cân Đũa 11/1994." }
-  - { owner: "Remus Lupin", wood: "Cypress (Trắc bách diệp)", core: "Unicorn hair", len: "10¼\" [T2]", flex: "Pliable [T2]", maker: "Ollivander", note: "Gỗ Bách gắn định mệnh hy sinh anh dũng." }
-  - { owner: "Horace Slughorn", wood: "Cedar (Tuyết tùng)", core: "Dragon heartstring", len: "10¼\" [T2]", flex: "Fairly flexible [T2]", maker: "Ollivander", note: "Tinh tường & khó bị lừa." }
-  - { owner: "Quirinus Quirrell", wood: "Alder (Sơn dương)", core: "Unicorn hair", len: "9\" [T2]", flex: "Bendy [T2]", maker: "Ollivander", note: "Gỗ Sơn dương thích người hiền lành (trước khi gặp Voldemort)." }
-  - { owner: "Gilderoy Lockhart", wood: "Cherry (Anh đào)", core: "Dragon heartstring", len: "9\" [T2]", flex: "Slightly bendy [T2]", maker: "Ollivander", note: "Lỡ cướp đũa gãy của Ron bắn Obliviate -> tự xóa sạch trí nhớ 1993." }
-  - { owner: "Dolores Umbridge", wood: "Birch (Bạch dương)", core: "Dragon heartstring", len: "8\" (cực ngắn)", flex: "Chưa rõ", maker: "Ollivander", note: "Biểu thị khuyết thiếu chiều sâu đạo đức; bị móng Nhân mã giẫm gãy 1996." }
-  - { owner: "Mary Cattermole", wood: "Cherry (Anh đào)", core: "Unicorn hair", len: "8¾\"", flex: "Chưa rõ", maker: "Ollivander", note: "Bị Ủy ban Đăng ký Gốc Muggle tịch thu 09/1997." }
-  - { owner: "Ginny Weasley", wood: "Yew (Thanh tùng) [T2]", core: "Chưa công bố", len: "Chưa công bố", flex: "Chưa rõ", maker: "Ollivander", note: "Nổi tiếng mạnh với Bat-Bogey Hex & Reducto." }
-  - { owner: "Garrick Ollivander", wood: "Hornbeam (Gỗ Trăn) [T2]", core: "Dragon heartstring [T2]", len: "12¾\" [T2]", flex: "Slightly bendy [T2]", maker: "Tự chế", note: "Gỗ của người mang 1 đam mê duy nhất (Wandlore)." }
-  - { owner: "Silvanus Kettleburn", wood: "Chestnut (Hạt dẻ)", core: "Phoenix feather", len: "11½\" [T2]", flex: "Whippy [T2]", maker: "Ollivander", note: "Cựu GS Chăm sóc Sinh vật Huyền bí." }
-  - { owner: "Celestina Warbeck", wood: "Larch (Thông rụng lá)", core: "Phoenix feather", len: "10½\" [T2]", flex: "Flexible [T2]", maker: "Ollivander", note: "Nữ danh ca Giọng Ca Vàng." }
-  - { owner: "Sir Cadogan", wood: "Blackthorn (Sơn tra) [T2]", core: "Troll whisker [T2]", len: "9\" [T2]", flex: "Combustible", maker: "Cổ", note: "Hiệp sĩ Bàn tròn; lõi cổ râu Troll." }
-  - { owner: "Salazar Slytherin", wood: "Snakewood (Gỗ Rắn)", core: "Basilisk horn", len: "Chưa công bố", flex: "Chưa rõ", maker: "Tự chế", note: "Truyền sang Isolt Sayre -> bị Gormlaith lệnh ngủ đông 1635 -> chôn tại Ilvermorny mọc thành cây dược liệu." }
-  - { owner: "Merlin", wood: "English Oak (tương truyền)", core: "Chưa công bố", len: "Chưa công bố", flex: "Chưa rõ", maker: "Cổ", note: "Chưa từng tìm thấy mộ để kiểm chứng." }
-  - { owner: "Severus Snape · Sirius Black · Luna Lovegood (#2)", wood: "Chưa công bố trong sách gốc", core: "Chưa công bố", len: "Chưa công bố", flex: "Chưa rõ", maker: "Ollivander", note: "Ollivander chế đũa #2 tặng Luna tại Shell Cottage (1998); Snape/Sirius chỉ có thiết kế ngoại hình bản phim [T4]." }
-  - { owner: "Blackthorn Wand (Harry dùng tạm 1998)", wood: "Blackthorn (Sơn tra)", core: "Chưa rõ", len: "10\"", flex: "Chưa rõ", maker: "Chưa rõ", note: "Ron cướp từ tên Snatcher đưa Harry -> kháng cự yếu vì không phục chủ." }
+maker_origin_fence:
+  rule: "Giữ chuẩn canon khi tạo OC: Nếu mua tại tiệm Ollivander (Hẻm Xéo, Anh) -> BẮT BUỘC dùng 1 trong 3 Lõi Tối Cao (Phượng hoàng / Sợi tim Rồng / Lông Kỳ lân). Các lõi bản địa khác CHỈ hợp lệ nếu OC có gốc gác, du học hoặc đặt xưởng nước ngoài tương ứng!"
+
+rarity_tiers_5:
+  Tier_1_Unique_Rarest:
+    cores: "Basilisk Horn [Độc bản - Slytherin, CẤM cho OC thường] | Phoenix Feather [Ollivander - cực hiếm, tự chủ cao]."
+    woods: "Elder [Cơm nguội - hiếm nhất, dễ mất lòng trung thành nếu thua] | Snakewood [Độc bản Slytherin]."
+  Tier_2_Ultra_Rare:
+    cores: "Thestral Tail Hair [Chỉ cho nhân vật từng đối diện & thấu hiểu cái chết] | Horned Serpent Horn [Xưởng Bắc Mỹ] | African Mermaid Hair [Xưởng Châu Phi]."
+    woods: "Poplar | Yew | Holly | Cherry [Chuộng tại Nhật/Mahoutokoro] | Apple."
+  Tier_3_Rare:
+    cores: "Dragon Heartstring [Ollivander/Gregorovitch] | Thunderbird Tail [Shikoba Wolfe, Mỹ] | Wampus Hair [Jonker, Mỹ] | White River Spine [Quintana, Mỹ - thất truyền] | Rougarou Hair [Beauvais, Mỹ] | Veela Hair [Châu Âu - đỏng đảnh] | Curupira Hair [Nam Mỹ] | Snallygaster Heartstring / Jackalope Antler [Mỹ TK 17]."
+    woods: "Acacia | Blackthorn | Black Walnut | Silver Lime | Redwood | Rosewood | Sugar Maple | Tamarack."
+  Tier_4_Uncommon:
+    cores: "Unicorn Hair [Ollivander - phổ biến nhất 3 lõi tối cao] | Râu Kneazle / Râu Troll / Tóc Kelpie / Cánh tiên / Vỏ sò / San hô [Lõi cổ/phụ kém ổn định]."
+    woods: "Willow | Cedar | Aspen | Hornbeam | Hawthorn | Walnut | Birch | Fir | Reed | Dogwood | Mahogany | Spruce | Cypress | Pine | Pear | Beech | Larch."
+  Tier_5_Common:
+    cores: "Dittany Stalk [Rất thô sơ/lỗi thời]."
+    woods: "Sycamore (#1) | Laurel (#2) | Alder (#3) | Hazel (#4) | Vine (#5) | Maple (#8) | Rowan (#9) | Ash | Elm | English Oak | Chestnut | Red Oak."
+
+oc_wand_forging_guidelines:
+  price_baseline: "7 Galleon tại Ollivander (Hẻm Xéo); đũa đặt xưởng ngoại hoặc cổ vật gia truyền đắt hơn hoặc mang rủi ro không hợp chủ (như Ron dùng đũa Tần bì cũ của Charlie bị giảm sức mạnh)."
+  anti_mary_sue:  "Đũa hiếm (Yew/Holly/Elder/Phoenix/Thestral) LUÔN đi kèm nhược điểm cơ học thực tế: Phoenix chậm lộ tiềm năng & tự ý hành động; Black Walnut mất phép khi tự dối lòng; Hawthorn dễ phản phệ nếu vụng; Sycamore cháy nếu làm việc nhàm; Ash mất lực khi mượn/truyền tay."
