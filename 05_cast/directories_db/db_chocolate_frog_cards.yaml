@@ -1,6 +1,101 @@
 ---
 shard_id: "db_chocolate_frog_cards"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "ANCIENT - 2000s"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T6:GAMES-PARKS"]
+triggers: ["Thẻ Sô-cô-la Nhái", "Chocolate Frog", "danh nhân", "lịch sử phù thủy", "Merlin", "Morgana", "Herpo", "Flamel", "Quái Tỷ Muội", "Weird Sisters"]
 ---
-items: []
+# CƠ SỞ DỮ LIỆU 98+ PHÙ THỦY LỊCH SỬ & THẺ SÔ-CÔ-LA NHÁI (DENSE YAML)
+founders_and_ancient_legend:
+  - { name: "Godric Gryffindor", era: "TK 10-11", note: "Sáng lập Gryffindor; chủ Gươm Yêu tinh & Nón Phân loại; quê Godric's Hollow." }
+  - { name: "Helga Hufflepuff", era: "TK 10-11", note: "Sáng lập Hufflepuff; công thức tiệc Hogwarts; chủ Chiếc Cúp vàng." }
+  - { name: "Rowena Ravenclaw", era: "TK 10-11", note: "Sáng lập Ravenclaw; chủ Vương miện trí tuệ; mẹ Helena Ravenclaw." }
+  - { name: "Salazar Slytherin", era: "TK 10-11", note: "Sáng lập Slytherin; Xà khẩu; xây Phòng chứa Bí mật & nuôi Tử xà; đũa Snakewood/Basilisk." }
+  - { name: "Merlin", era: "Trung cổ (Vua Arthur)", note: "Nhà Slytherin; pháp sư vĩ đại nhất; lập Huynh đệ Merlin bênh Muggle; tên đặt cho Huân chương Merlin." }
+  - { name: "Morgan le Fay (Morgana)", era: "Trung cổ", note: "Nữ phù thủy Hắc ám kình địch Merlin, Animagus hóa chim, giỏi chữa trị." }
+  - { name: "Herpo the Foul", era: "Hy Lạp cổ", note: "Phù thủy Hắc ám Xà khẩu đầu tiên ấp ra Tử xà Basilisk & chế tạo Trường sinh linh giá (Horcrux)." }
+  - { name: "Circe", era: "Hy Lạp cổ", note: "Nữ phù thủy đảo Aeaea chuyên biến thủy thủ lạc đường thành lợn." }
+  - { name: "Mopsus", era: "Hy Lạp cổ", note: "Nhà tiên tri cổ đại thắng Calchas; tên đặt cho Mopsus Potion." }
+  - { name: "Cliodna", era: "Trung cổ Ireland", note: "Nữ tư tế Druid có 3 chú chim hót chữa lành; phát hiện công dụng sương trăng (Moondew)." }
+  - { name: "Queen Maeve", era: "Trung cổ Ireland", note: "Nữ vương phù thủy huấn luyện học trò tại Ireland trước khi có Hogwarts." }
+  - { name: "Nicolas Flamel", era: "TK 14 - 1992 (665t)", note: "Nhà giả kim Pháp chế Hòn đá Phù thủy & Linh dược Trường sinh; cưới Perenelle (658t); bạn Dumbledore." }
+  - { name: "Paracelsus", era: "1493-1541", note: "Nhà giả kim & y học Phục hưng; công trình độc tính thảo dược & Xà ngữ." }
+  - { name: "Cornelius Agrippa", era: "1486-1535", note: "Triết gia/học giả Đức bị Muggle bỏ tù vì sách 'quỷ ám'; thẻ siêu hiếm của Ron." }
+  - { name: "Ptolemy", era: "Cổ đại", note: "Nhà thiên văn/chiêm tinh cổ; thẻ siêu hiếm thứ 2 của Ron." }
+  - { name: "Bathilda Bagshot", era: "TK 19 - 1997", note: "Sử gia tác giả 'Một Lịch Sử Pháp Thuật', dì của Grindelwald, sống tại Godric's Hollow." }
+  - { name: "Adalbert Waffling", era: "1899-1981", note: "Học giả viết 'Magical Theory' & Định luật Cơ bản Phép thuật." }
+
+elder_wand_bloody_chain:
+  - "Antioch Peverell (chủ gốc, bị cắt cổ) -> Emeric the Evil (khét tiếng Nam Anh) -> Egbert the Egregious (giết Emeric) -> Godelot (viết Magick Moste Evile) -> Hereward (bỏ đói cha chết trong hầm) -> Barnabas Deverill -> Loxias (giết Deverill) -> Arcus hoặc Livius -> Gregorovitch -> Gellert Grindelwald (trộm) -> Albus Dumbledore (1945) -> Draco Malfoy (30/06/1997) -> Harry Potter (03/1998)."
+
+cards_scholars_inventors_and_healers:
+  - { name: "Ignatia Wildsmith", era: "1227-1320", note: "Phát minh Bột Floo (Floo Powder)." }
+  - { name: "Bridget Wenlock", era: "1202-1285", note: "Nhà Số học đầu tiên chứng minh tính chất ma thuật của số 7." }
+  - { name: "Bowman Wright", era: "1492-1560", note: "Thợ rèn Godric's Hollow chế trái Snitch Vàng thay chim Snidget." }
+  - { name: "Chauncey Oldridge", era: "1342-1379", note: "Nạn nhân tử vong đầu tiên được ghi nhận của bệnh Đậu rồng." }
+  - { name: "Daisy Dodderidge", era: "1467-1555", note: "Xây quán Cái Vạc Lủng làm cổng nối Muggle - Hẻm Xéo." }
+  - { name: "Balfour Blane", era: "1566-1629", note: "Sáng lập Ủy ban Bùa chú Thử nghiệm (Committee on Experimental Charms)." }
+  - { name: "Gunhilda de Gorsemoor", era: "1556-1639", note: "Nữ lương y chột mắt tìm ra thuốc chữa bệnh Đậu rồng." }
+  - { name: "Mungo Bonham", era: "1560-1659", note: "Sáng lập Bệnh viện Thánh Mungo." }
+  - { name: "Elladora Ketteridge", era: "1656-1729", note: "Người đầu tiên phát hiện tác dụng mọc mang cá của Gillyweed." }
+  - { name: "Beaumont Marjoribanks", era: "1742-1845", note: "Nhà thảo dược tiên phong, được ghi công rộng rãi về Gillyweed." }
+  - { name: "Glover Hipworth", era: "1742-1805", note: "Hoàn thiện công thức Pepperup Potion trị cảm cúm." }
+  - { name: "Felix Summerbee", era: "1447-1508", note: "Sáng chế Bùa Vui Vẻ (Cheering Charm)." }
+  - { name: "Gaspard Shingleton", era: "1959+", note: "Phát minh Vạc Tự khuấy (Self-Stirring Cauldron)." }
+  - { name: "Gregory the Smarmy", era: "Trung cổ", note: "Sáng chế Gregory's Unctuous Unction (dược nịnh bợ); tượng ở Tầng 2 Hogwarts giấu mật đạo." }
+  - { name: "Laverne de Montmorency", era: "1823-1893", note: "Nhà phát minh hàng loạt Tình dược." }
+  - { name: "Sacharissa Tugwood", era: "1874-1966", note: "Phát hiện mủ Bubotuber pha loãng trị mụn -> dòng mỹ phẩm làm đẹp." }
+  - { name: "Hesper Starkey", era: "1881-1973", note: "Nghiên cứu ảnh hưởng pha Mặt Trăng lên bào chế độc dược." }
+  - { name: "Perpetua Fancourt", era: "1900-1991", note: "Phát minh Kính Nguyệt Quang (Lunascope)." }
+  - { name: "Edgar Stroulger", era: "1703-1798", note: "Phát minh Kính Dò Gian (Sneakoscope)." }
+  - { name: "Gulliver Pokeby", era: "1750-1839", note: "Chuyên gia ngôn ngữ chim; chứng minh tiếng chim Augurey chỉ báo mưa chứ không báo tử." }
+  - { name: "Havelock Sweeting", era: "1634-1710", note: "Chuyên gia Kỳ lân, lập nhiều khu bảo tồn Kỳ lân tại Anh." }
+  - { name: "Lord Stoddard Withers", era: "1672-1769", note: "Nhà nhân giống Ngựa có cánh; thất bại khi thử chế môn Quidditch cưỡi ngựa bay." }
+  - { name: "Quong Po", era: "1443-1539", note: "Học giả Trung Hoa nghiên cứu Rồng Cầu Lửa Trung Hoa & công dụng bột trứng." }
+  - { name: "Blenheim Stalk", era: "1920+", note: "Chuyên gia Muggle, tác giả 'Muggles Who Notice'." }
+  - { name: "Cassandra Vablatsky", era: "1894-1997", note: "Nhà tiên tri, tác giả SGK 'Unfogging the Future'." }
+  - { name: "Greta Catchlove", era: "1960+", note: "Tác giả sách độc dược/biến đổi phô mai 'Charm Your Own Cheese'." }
+  - { name: "Beatrix Bloxam", era: "1794-1910", note: "Viết bản kiểm duyệt 'Toadstool Tales' gây buồn nôn cho trẻ phù thủy." }
+  - { name: "Devlin Whitehorn", era: "1945+", note: "Sáng lập Công ty Chổi Đua Nimbus (1967)." }
+
+cards_politics_law_and_heroes:
+  - { name: "Hengist of Woodcroft", era: "Trung cổ", note: "Sáng lập làng Hogsmeade (làng 100％ phù thủy duy nhất tại Anh)." }
+  - { name: "Burdock Muldoon", era: "1429-1490", note: "Thủ lĩnh Hội đồng Pháp sư lập tiêu chí 'Being = 2 chân' gây vỡ trận." }
+  - { name: "Elfrida Clagg", era: "1612-1687", note: "Thủ lĩnh Hội đồng Pháp sư cấm săn Snidget Vàng & lập khu bảo tồn Modesty Rabnott." }
+  - { name: "Justus Pilliwickle", era: "1862-1953", note: "Cựu Trưởng Sở Thi hành Luật Pháp thuật (DMLE)." }
+  - { name: "Oswald Beamish", era: "1850-1932", note: "Người tiên phong đấu tranh quyền lợi cho Gia tinh." }
+  - { name: "Honoria Nutcombe", era: "1665-1743", note: "Sáng lập Hội Cải tổ các Mụ phù thủy Hắc ám (Hags)." }
+  - { name: "Dorcas Wellbeloved", era: "1812-1904", note: "Sáng lập Hội hỗ trợ phù thủy nghèo & đau khổ (Society for Distressed Witches)." }
+  - { name: "Almeric Sawbridge", era: "1602-1699", note: "Hạ quỷ sông Troll khổng lồ nặng 1 tấn tại sông Wye." }
+  - { name: "Gifford Ollerton", era: "1390-1441", note: "Thợ săn khét tiếng tiêu diệt Người khổng lồ Hengist of Upper Barnton." }
+  - { name: "Glanmore Peakes", era: "1677-1761", note: "Tiêu diệt Hải xà vùng Cromer." }
+  - { name: "Norvel Twonk", era: "1888-1957", note: "Hy sinh cứu 1 đứa trẻ Muggle khỏi quái thú Manticore chạy rông." }
+  - { name: "Flavius Belby", era: "1715-1791", note: "Phù thủy duy nhất sống sót sau vụ tấn công của Tấm Vải Liệm Sống (Lethifold) nhờ Patronus." }
+  - { name: "Merwyn the Malicious", era: "Trung cổ", note: "Phù thủy Hắc ám sáng chế nhiều bùa ác & lời nguyền." }
+
+cards_eccentrics_and_cautionary_tales:
+  - { name: "Uric the Oddball", era: "Trung cổ", note: "Ngủ cùng 50 thú nuôi, nghe chim Fwooper 3 tháng rồi đội con lửng chết họp Hội đồng." }
+  - { name: "Wendelin the Weird", era: "TK 14", note: "Cố tình cải trang để bị Muggle thiêu 47 lần vì thích cảm giác nhột của Flame-Freezing Charm." }
+  - { name: "Archibald Alderton", era: "1568-1623", note: "Thổi bay cả ngôi làng Little Dropping khi cố đánh bánh sinh nhật bằng phép." }
+  - { name: "Crispin Cronk", era: "1795-1872", note: "Vào Azkaban vì lỳ lợm nuôi Nhân sư (Sphinx) sau vườn dù bị Bộ cảnh cáo." }
+  - { name: "Derwent Shimpling", era: "1912+", note: "Cá cược ăn trọn 1 cây Venomous Tentacula và sống sót (nhưng da tím suốt đời)." }
+  - { name: "Dymphna Furmage", era: "1612-1698", note: "Bị bầy Pixies bắt cóc ở Cornwall -> cả đời đòi Bộ tiêu diệt Pixies (bị từ chối)." }
+  - { name: "Ethelred the Ever-Ready", era: "Trung cổ", note: "Nóng nảy, hay bắn nguyền người vô tội -> chết trong tù." }
+  - { name: "Fulbert the Fearful", era: "1014-1097", note: "Nhát gan đến mức không bao giờ ra khỏi nhà -> chết do Bùa Phòng vệ làm sập trần đè." }
+  - { name: "Gondoline Oliphant", era: "1720-1799", note: "Nghiên cứu Troll ở Cotswolds, bị đập chết khi đang vẽ ký họa." }
+  - { name: "Mirabella Plunkett", era: "1839-?", note: "Yêu người cá hồ Loch Lomond, bị gia đình cấm -> tự hóa cá tuyết biến mất." }
+  - { name: "Thaddeus Thurkell", era: "1632-1692", note: "Biến cả 7 con trai thành nhím vì tức giận." }
+  - { name: "Xavier Rastrick", era: "1750-1836", note: "Nghệ sĩ múa thiết hài phù thủy biến mất đột ngột trước 300 khán giả tại Painswick." }
+
+cards_sports_and_entertainment:
+  - { name: "Jocunda Sykes", era: "1915+", note: "Phù thủy đầu tiên bay chổi (Oakshaft 79) vượt Đại Tây Dương (1935)." }
+  - { name: "Cyprian Youdle", era: "1312-1357", note: "Trọng tài Quidditch duy nhất bị nguyền chết ngay trên sân (trận Norfolk)." }
+  - { name: "Leopoldina Smethwyck", era: "1829-1910", note: "Nữ trọng tài Quidditch người Anh đầu tiên." }
+  - { name: "Dunbar Oglethorpe", era: "1968+", note: "Chủ tịch Liên đoàn Quidditch (Q.U.A.B.B.L.E.)." }
+  - { name: "Joscelind Wadcock", era: "1911+", note: "Truy thủ (Chaser) đội Puddlemere United giữ kỷ lục ghi điểm thế kỷ 20." }
+  - { name: "Roderick Plumpton", era: "1889-1987", note: "Tầm thủ đội Anh lập kỷ lục bắt Snitch 3.5 giây & sáng tạo cú Plumpton Pass." }
+  - { name: "Roland Kegg", era: "1903+", note: "Chủ tịch đội tuyển Bắn bi Gobstones nước Anh." }
+  - { name: "Celestina Warbeck", era: "1917+", note: "Danh ca 'Nữ phù thủy Giọng Ca Vàng', mẹ của fan Molly Weasley." }
+  - { name: "Glenda Chittock", era: "1964+", note: "Người dẫn chương trình nổi tiếng 'Witching Hour' trên đài WWN." }
+  - { name: "Musidora Barkwith", era: "1520-1666", note: "Nhạc sĩ viết giao hưởng 'Wizarding Suite' có kèn tuba nổ tung mái hội trường năm 1902 -> bị cấm diễn." }
+  - { name: "The Weird Sisters (8 thành viên)", era: "1990s+", note: "Myron Wagtail (hát chính), Kirley Duke (guitar chính), Heathcote Barbary (guitar đệm), Donaghan Tremlett (bass), Merton Graves (cello), Orsino Thruston (trống), Herman Wintringham (đàn lute), Gideon Crumb (kèn túi bagpipes)." }
