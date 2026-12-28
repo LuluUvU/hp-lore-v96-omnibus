@@ -1,6 +1,56 @@
 ---
 shard_id: "db_family_trees_ancestry"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "1066 - 2021+"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE"]
+triggers: ["cây gia phả", "tổ tiên", "thảm nhà Black", "Phineas Nigellus", "Elladora", "Cedrella", "Marius", "Alphard", "Armand Malfoy", "Lucius Malfoy I", "Ralston Potter", "Bilius", "Peverell"]
+contains: "Thảm gia phả đầy đủ 5 thế hệ nhà Black (đủ 7 người bị đốt lỗ đen) · Cây phả hệ Malfoy (1066-2021), Potter (TK 12-2021), Weasley-Prewett, Gaunt-Riddle, Lestrange & Dumbledore"
 ---
-items: []
+# CƠ SỞ DỮ LIỆU PHẢ HỆ & TỔ TIÊN CÁC ĐẠI GIA TỘC PHÙ THỦY
+
+house_of_black_tapestry_5_gens: # Bản viết tay gốc JKR (2006) — Số 12 Quảng trường Grimmauld ('Toujours Pur')
+  blasted_off_7_total:
+    - { name: "Isla Black (1856-?)", reason: "Kết hôn Muggle Bob Hitchens." }
+    - { name: "Phineas Black", reason: "Con trai Phineas Nigellus — ủng hộ quyền bình đẳng Muggle!" }
+    - { name: "Marius Black", reason: "Con trai Cygnus II & Violetta Bulstrode — sinh ra là Á phù thủy (Squib)!" }
+    - { name: "Cedrella Black", reason: "Cưới 'kẻ phản bội dòng máu' Septimus Weasley -> ông bà nội của Arthur -> Ron/Fred/George/Ginny!" }
+    - { name: "Alphard Black", reason: "Để lại gia tài vàng cho cháu trai bỏ nhà Sirius Black." }
+    - { name: "Andromeda Black (1953-)", reason: "Cưới gốc Muggle Ted Tonks -> sinh Nymphadora Tonks." }
+    - { name: "Sirius Black III (1959-1996)", reason: "Bỏ nhà năm 16t sang sống cùng gia đình Potter." }
+  gen_1_siblings:
+    - "Sirius Black I (1845-1853, mất năm 8t) | Phineas Nigellus Black (1847-1925, HT Hogwarts) x Ursula Flint | Elladora Black (1850-1931 — người khởi xướng tục chặt đầu gia tinh già treo tường!) | Isla Black [ĐỐT]."
+  gen_2_children_of_phineas_nigellus:
+    - "Sirius Black II (1877-1952) x Hesper Gamp | Phineas Black [ĐỐT] | Cygnus Black II (1889-1943) x Violetta Bulstrode | Belvina Black (1886-1962) x Herbert Burke | Arcturus Black II (1884-1959) x Lysandra Yaxley."
+  gen_3_cousins:
+    - "Nhánh Sirius II: Arcturus III (1901-1991) x Melania Macmillan | Lycoris (1904-1965) | Regulus I (1906-1959)."
+    - "Nhánh Cygnus II: Pollux (1912-1990) x Irma Crabbe | Cassiopeia (1915-1992, độc thân) | Marius [ĐỐT - Squib] | Dorea (1920-1977) x Charlus Potter (có 1 con trai — JKR xác nhận KHÔNG phải James Potter!)."
+    - "Nhánh Arcturus II: Callidora (1915-) x Harfang Longbottom | Cedrella [ĐỐT] x Septimus Weasley | Charis (1919-1973) x Caspar Crouch."
+  gen_4_parents_era:
+    - "Orion Black (1929-1979) x Walburga Black (1925-1985 — anh em họ đời 2!) | Lucretia (1925-1992) x Ignatius Prewett | Alphard [ĐỐT] | Cygnus III (1938-1992) x Druella Rosier."
+  gen_5_and_6:
+    - "Con Orion x Walburga: Sirius III (1959-1996 [ĐỐT]) & Regulus Arcturus II (1961-1979) -> TUYỆT TỰ DÒNG NAM!"
+    - "Con Cygnus III x Druella: Bellatrix (1951-1998) x Rodolphus Lestrange (-> Delphini Riddle ~03/1998 [Q8]) | Andromeda [ĐỐT] x Ted Tonks (-> Nymphadora x Remus -> Teddy Lupin) | Narcissa (1955-) x Lucius Malfoy (-> Draco x Astoria -> Scorpius)."
+
+malfoy_ancestry_1066_to_2021:
+  - { gen: 1, name: "Armand Malfoy (TK 11)", note: "Theo Vua William Kẻ Chinh Phạt (1066) sang Anh; đổi phép thuật bí mật lấy đất phong Wiltshire." }
+  - { gen: 2, name: "Nicholas Malfoy (TK 14)", note: "Bị nghi trừ khử nhiều tá điền Muggle dưới vỏ bọc dịch Cái Chết Đen." }
+  - { gen: 3, name: "Lucius Malfoy I (TK 16)", note: "Từng cầu hôn Nữ hoàng Muggle Elizabeth I bất thành (đồn từng ếm bùa khiến bà sống độc thân!)." }
+  - { gen: 4, name: "Brutus Malfoy (TK 17)", note: "1675 biên tập tờ 'Warlock at War' bài Muggle cực đoan." }
+  - { gen: 5, name: "Septimus Malfoy (cuối TK 18)", note: "Cố vấn quyền lực ngầm thao túng Bộ trưởng Unctuous Osbert." }
+  - { gen: 6, name: "Abraxas Malfoy (TK 20)", note: "Bị nghi dính líu hạ bệ Bộ trưởng gốc Muggle đầu tiên Nobby Leach (1968); mất vì Đậu rồng." }
+  - { gen: 7_9, name: "Lucius II (1954-) x Narcissa Black -> Draco (1980-) x Astoria Greengrass (mất 08/2019) -> Scorpius Hyperion Malfoy (2006-)." }
+
+potter_and_peverell_ancestry:
+  peverell_13th_c: "Antioch Peverell (Đũa Cơm nguội) | Cadmus Peverell (Đá Phục sinh -> truyền nhà Gaunt) | Ignotus Peverell (Áo Tàng hình -> cháu nội Iolanthe Peverell cưới Hardwin Potter!)."
+  potter_line:
+    - "Linfred of Stinchcombe (TK 12 — 'The Potterer', sáng chế nền Skele-Gro & Pepperup) -> con cả Hardwin x Iolanthe Peverell."
+    - "Ralston Potter (Wizengamot 1612-1652, ủng hộ Đạo luật Bảo mật) | Abraham Potter (nhánh Mỹ, 1/12 Thần Sáng đầu tiên MACUSA 1693)."
+    - "Henry Potter (Wizengamot 1913-1921, phản đối Bộ trưởng Evermonde cấm giúp Muggle WW1) -> Fleamont Potter (chế Sleekeazy 1926) x Euphemia (mất vì Đậu rồng 1979)."
+    - "James Potter (27/03/1960 - 31/10/1981) x Lily Evans (30/01/1960 - 31/10/1981) -> Harry (31/07/1980) x Ginny Weasley -> James Sirius (2004), Albus Severus (2006), Lily Luna (2008)."
+
+weasley_prewett_gaunt_dumbledore_lestrange:
+  Weasley_Prewett: "Septimus Weasley x Cedrella Black -> Arthur (06/02/1950) & em/anh trai Bilius (thấy Con Grim chết sau 24 giờ!) + 1 anh họ Muggle kế toán không bao giờ nhắc tới. Molly Prewett (30/10/1949) & 2 anh Gideon, Fabian Prewett + Bà dì Muriel + chú Ignatius Prewett x Lucretia Black. 7 con: Bill (x Fleur -> Victoire, Dominique, Louis), Charlie, Percy (x Audrey -> Molly II, Lucy), Fred (mất 1998), George (x Angelina -> Fred II, Roxanne), Ron (x Hermione -> Rose, Hugo), Ginny (x Harry)."
+  Gaunt_Slytherin: "Salazar Slytherin -> ... -> Gormlaith Gaunt (1635) & chị Rionach Sayre (mẹ Isolt Sayre!) -> Corvinus Gaunt (TK 18) -> Ominis & Noctua Gaunt (1890s [HL]) -> Marvolo -> Morfin (chết Azkaban) & Merope (x Tom Riddle Sr.) -> Tom Marvolo Riddle (31/12/1926 - 02/05/1998) -> Delphini Riddle (~03/1998 [Q8])."
+  Dumbledore:      "Percival (chết Azkaban) x Kendra (mất hè 1899) + cô dì Honoria -> Albus (1881-1997), Aberforth (1884- -> con trai Credence/Aurelius [FB3]), Ariana (1885-1899)."
+  Lestrange:       "Nhánh Pháp [FB2]: Corvus IV (x Laurena Kama -> Leta Lestrange; x Clarisse Tremblay -> Corvus V chết đuối). Nhánh Anh: Bộ trưởng Rodolphus (1835-41) -> Rodolphus (x Bellatrix) & Rabastan Lestrange."
+  Scamander_Lovegood: "Newt (1897-) x Porpentina Goldstein (và anh trai Theseus x Leta) -> cháu nội Rolf Scamander x Luna Lovegood (con Xenophilius & Pandora) -> song sinh Lorcan & Lysander Scamander."
