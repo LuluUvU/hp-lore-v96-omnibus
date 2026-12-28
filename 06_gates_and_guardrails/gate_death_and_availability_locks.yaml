@@ -87,4 +87,3 @@ availability_locks:
   - { npc: "Luna Lovegood", window: "12/1997 -> 03/1998", status: "Bị bắt cóc giam trong hầm Phủ Malfoy." }
   - { npc: "Harry, Ron & Hermione", window: "01/09/1997 -> 01/05/1998", status: "Bỏ học Năm 7 đi săn Horcrux (Hermione quay lại học bù Năm 7 năm 1998-99!)." }
   - { npc: "Delphini Riddle [T3:Q8]", window: "Sau 2021+", status: "Giam chung thân tại Azkaban." }
-```
