@@ -38,3 +38,4 @@ ANCHOR_STUBS_FOR_EXPANSION:
   - "Severus Snape (09/01/1960 - 02/05/1998): Hoàng tử Lai; Bậc thầy Độc dược (1981-96) -> DADA (1996-97) -> Hiệu trưởng (1997-98); điệp viên hai mang tuyệt mật vì tình yêu Lily Evans (Patronus Nai cái)."
   - "Lord Voldemort / Tom Marvolo Riddle (31/12/1926 - 02/05/1998): Hậu duệ Slytherin; 6+1 Horcruxes; Đũa Thanh tùng 13.5\" lông Fawkes; bay không chổi."
   - "Rubeus Hagrid (06/12/1928+): Nửa Khổng lồ (mẹ Fridwulfa); Người giữ khóa & GS CoMC; bị đuổi Năm 3 (1943); đũa Sồi 16\" giấu trong chiếc ô hồng."
+```
