@@ -1,6 +1,79 @@
 ---
 shard_id: "cul_shops_food_objects"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "1990s - 2021+ (Zonko đóng 1996 · WWW mở hè 1996)"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T6:GAMES-PARKS"]
+triggers: ["Weasleys' Wizard Wheezes", "WWW", "Skiving Snackbox", "WonderWitch", "Pygmy Puff", "Extendable Ears", "Shield Hat", "Zonko", "Honeydukes", "Bertie Bott", "Bia bơ", "Butterbeer", "Firewhisky", "rượu mật ong", "ẩm thực", "/inv"]
+timeline_locks:
+  - "1994: Fred & George bán lẻ Canary Creams (7S) & Ton-Tongue Toffee tại Hogwarts"
+  - "1996-04-22: Song sinh rời Hogwarts -> khai trương #93 Hẻm Xéo hè 1996; Zonko đóng cửa 1996"
+  - "2000+: Ron Weasley đồng điều hành WWW cùng George"
 ---
-items: []
+# DANH MỤC SẢN PHẨM `WEASLEYS' WIZARD WHEEZES` · `ZONKO'S` · `HONEYDUKES` & ẨM THỰC PHÙ THỦY
+
+weasleys_wizard_wheezes_93_diagon_alley: # Vốn mở tiệm: 1.000G giải Triwizard của Harry
+  skiving_snackboxes: # Kẹo trốn học 2 đầu mã màu: đầu gây bệnh <-> đầu giải
+    - { name: "Fainting Fancy", effect: "Ngất xỉu ngay (thử nghiệm HS Y1 cần bạn đút đầu giải!)." }
+    - { name: "Fever Fudge", effect: "Sốt cao tức thì (từng gây mụn mông -> sửa bằng vài giọt Murtlap Essence!)." }
+    - { name: "Nosebleed Nougat", effect: "Chảy máu cam xối xả (Hermione đưa giả trang lấy tóc Runcorn 09/1997; bản nháp Katie Bell ăn nhầm Blood Blisterpod!)." }
+    - { name: "Puking Pastilles", effect: "Nôn ợ dữ dội (đầu cam/tím; Hermione đưa Reg Cattermole 09/1997 để Ron giả dạng!)." }
+    - { name: "Blood Blisterpod", effect: "Nổi bọng máu (nằm chung túi thử -> nhầm gây nhập viện Katie Bell OP14)." }
+    - { name: "Umbridge-itis", note: "Biệt danh dòng trốn tiết của song sinh thời Umbridge." }
+  fireworks_and_chaos:
+    - { name: "Basic Blaze Box", price: "5G", effect: "Hộp pháo hoa Wildfire Whiz-bangs cơ bản (càng ếm Stupefy/Evanesco càng nhân x10 nổ to!)." }
+    - { name: "Deflagration Deluxe", price: "20G", effect: "Bộ pháo hoa rồng lửa & bánh xe phép tối đa." }
+    - { name: "MinaLima_Named [T4]", price: "1G 3S 11K - 1G 11S 26K", note: "Peace Disturbers (1G 3S 11K) | Loonar Loop Luminators (1G 6S 3K) | Spectrum Splasher / Thestral Thrasher (1G 11S 26K)." }
+    - { name: "Portable Swamp", effect: "Đầm lầy di động bốc mùi giữa hành lang (Flitwick cố ý chừa 1 góc nhỏ tưởng niệm song sinh sau OP29!)." }
+  spy_defensive_and_pranks:
+    - { name: "Shield Hats / Cloaks / Gloves", effect: "Dội ngược chú phá/bùa ác nhẹ (KHÔNG đỡ được Unforgivables!). Bộ Pháp thuật đặt mua ngay 500 Shield Hats!" }
+    - { name: "Headless Hat", effect: "Bùa tàng hình cực tinh xảo (Hermione phải nể!) làm biến mất toàn bộ đầu người đội." }
+    - { name: "Extendable Ears", effect: "Dây màu da người luồn qua khe cửa nghe lén (bị Imperturbable Charm chặn đứng!)." }
+    - { name: "Decoy Detonators", effect: "Kèn đen chạy lẩn ra xa rồi nổ to đánh lạc hướng (Harry thả ở Bộ DH13)." }
+    - { name: "Peruvian Instant Darkness Powder", effect: "Nhập Peru; tạo bóng tối đặc kịt kháng hầu hết bùa sáng (trừ Hand of Glory!)." }
+    - { name: "Patented Daydream Charm", effect: "30 phút mơ giữa ban ngày siêu chân thực (tác dụng phụ: đờ đẫn chảy dãi!)." }
+    - { name: "Canary Creams", price: "7S", effect: "Bánh kem biến người ăn thành chim Hoàng yến khổng lồ vài giây rồi rụng lông hoàn nguyên." }
+    - { name: "Ton-Tongue Toffee", effect: "Kẹo làm lưỡi sưng dài ngoằng (Dudley 1994 -> Arthur phải thu gọn)." }
+    - { name: "Punching Telescope", effect: "Ống nhòm bóp vào phun khói đen + đấm tím mắt (Hermione trúng hè 1996!)." }
+    - { name: "Bruise Removal Paste", effect: "Cao vàng xóa vết bầm tím trong 1 giờ (mủ Bubotuber + Lobelia)." }
+    - { name: "Ten-Second Pimple Vanisher", effect: "Kem hồng xóa sạch mụn trong 10 giây." }
+    - { name: "Edible Dark Marks", effect: "Dấu hiệu Hắc ám ăn được ('Làm ai cũng phát ốm!')." }
+    - { name: "Self-Inking / Smart-Answer / Spell-Check Quills", note: "Cấm mang phòng thi; bùa Spell-Check phai sau 8 tháng -> đổi Ron thành 'Roonil Wazlib' (HBP)!" }
+    - { name: "Pygmy Puff", effect: "Bông thoa lùn mini tím/hồng biết kêu chí chít (Arnold của Ginny)." }
+    - { name: "Anti-Gravity Hat | Fake Wands (hóa gà cao su/đồ chơi) | Trick Books | Reusable Hangman | Muggle Magic Tricks", note: "Đồ chơi phụ." }
+  wonderwitch_love_line: "Amortentia thương mại (~24h tùy cân nặng/sức hút; để quá hạn cực mạnh!): Beguiling Bubbles, Calamity Lotion [T4], Cupid Crystals, Heartbreak Teardrops, Kissing Concoction, Love is Blind Eye Serum, Twilight Moonbeams."
+
+zonkos_joke_shop_hogsmeade: # Đóng cửa ván gỗ năm 1996 (song sinh định mua lại)
+  products: "Dungbombs (Bom phân) | Stink Pellets (Viên thối) | Hiccup Sweets (Kẹo nấc cụt) | Frog Spawn Soap (Xà phòng trứng ếch) | Nose-Biting Teacups (Tách trà cắn mũi) | Belch Powder (Bột ợ hơi) | Fanged Frisbee (Đĩa bay nanh sắc) | Ever-Bashing Boomerang."
+  other_toys: "Dr. Filibuster's Fabulous Wet-Start, No-Heat Fireworks | Screaming Yo-yo | Grow-Your-Own-Warts Kit | Metamorph-Medal | Miniature Viktor Krum | Whizzing Worm | Cribbages Wizarding Crackers | Gobstones (bắn bi phun dịch thối khi thua) | Exploding Snap | Self-Shuffling Playing Cards | Wizard Chess (quân cờ đập vỡ nhau thật)."
+
+honeydukes_and_sweets: # Ambrosius Flume & vợ · High Street Hogsmeade
+  bertie_botts_every_flavour_beans:
+    inventor: "Bertie Bott (sinh 1935) — vô tình làm rơi ĐÔI TẤT BẨN vào nồi kẹo thử nghiệm! Khẩu hiệu: 'A Risk With Every Mouthful!'."
+    canon_flavors: "Bình thường: sô-cô-la, bạc hà, mứt cam | Điên rồ: rau chân vịt, gan, lòng bò, rỉ mũi (George), chất nôn (Dumbledore thời trẻ), ráy tai (Dumbledore tưởng kẹo bơ!), cỏ."
+  magical_sweets_catalog:
+    - "Acid Pops (kẹo mút axit đốt thủng lỗ lưỡi — Fred lừa Ron năm 7t!)"
+    - "Blood-flavoured Lollipops (cho Ma cà rồng)"
+    - "Canary Creams | Cauldron Cakes (Bánh vạc trên tàu)"
+    - "Chocoballs (nhân kem dâu & kem đặc)"
+    - "Chocolate Frogs (Ếch Sô-cô-la kèm thẻ danh nhân sưu tầm)"
+    - "Cockroach Clusters (cụm gián giòn)"
+    - "Drooble's Best Blowing Gum (thổi bong bóng xanh chuông không vỡ nhiều ngày)"
+    - "Exploding Bonbons | Fizzing Whizbees (kẹo bi sủi làm bay bổng vài inch — lõi ngòi Billywig!)"
+    - "Fudge Flies | Honeyduke's Chocolate & Fudge | Ice Mice (kẹo chuột kêu chít & đánh răng lập cập!)"
+    - "Jelly Slugs | Licorice Wands (đũa cam thảo)"
+    - "Pepper Imps (kẹo đen tí hon phun lửa/khói qua mũi & miệng)"
+    - "Peppermint Toads (kẹo bạc hà con cóc nhảy thật trong dạ dày)"
+    - "Pink Coconut Ice | Pumpkin Pasties (bánh bí ngô — [T3:Q8] bản Trolley Witch biến thành lựu đạn!)"
+    - "Sherbet Lemons / Lemon Drops (kẹo Muggle cụ Dumbledore mê!)"
+    - "Sugar Quills (bút lông đường ngậm giả vờ suy nghĩ) | Squeaking Sugar Mice | Toothflossing Stringmints (chỉ nha khoa bạc hà Hermione mua tặng cha mẹ nha sĩ!)."
+
+food_and_drinks:
+  great_hall_feasts: "Thức ăn Anh truyền thống do >100 gia tinh nấu dưới bếp chuyển lên bàn bản sao: thịt bò/gà/gà tây quay, sườn cừu, khoai tây chiên/nghiền/nướng, đậu Hà Lan, xúc xích, bánh Yorkshire, sốt gravy, súp hành/bí, bánh mật đường (treacle tart — món tủ Harry!), bánh sô-cô-la, bánh trứng pudding, món Pháp bouillabaisse (đãi Beauxbatons 1994), haggis (đãi McGonagall/Scotland)."
+  drinks_catalog:
+    Butterbeer:          "Bia bơ (2S/cốc; uống nóng ở Ba Cây Chổi hoặc chai lạnh; cồn cực nhẹ với người nhưng LÀM GIA TINH SAY NẶNG như Winky!)."
+    Pumpkin_Juice:       "Nước ép bí ngô (đồ uống mặc định bữa ăn Hogwarts)."
+    Three_Broomsticks:   "Firewhisky (rượu lửa Ogden's Old), Gillywater (nước cỏ mang cá), Mulled Mead (rượu mật ong hâm nóng — Slughorn hay uống loại ủ thùng gỗ sồi!), Red Currant Rum, Cherry syrup & soda with ice and an umbrella (Umbridge/McG gọi đồ nhẹ)."
+    Gamps_Old_Gregarious: "Quán Cái Vạc Lủng: >300 năm chưa ai uống hết 1 pint dù treo giải thưởng 100 Galleon!"
+    Gurdyroot_Infusion:  "Nước tím mùi gớm của nhà Lovegood."
+  non_human_diets:     "Yêu tinh Griphook (DH25): CHỈ ăn thịt sống, rễ cây & nấm (từ chối cơm thịt người thường!) | Ma (Ghosts): thưởng thức thoảng qua đồ ăn thối rữa (bánh thối giòi, cá ươn) | Rồng: cừu/bò/bít-tết tươi | Abraxan: whiskey mạch nha."
+```
