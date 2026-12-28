@@ -1,3 +1,0 @@
-# CHỈ DÁN LINK NÀY VÀO CHAT KHI NGƯỜI CHƠI ĐẠT NGƯỠNG Proof_Lv (KHÔNG ĐỂ TRONG SYSTEM INSTRUCTIONS!)
-# BUILD_VERSION: 2026-12-28_2153 | GIT_REF: main
-https://raw.githubusercontent.com/LuluUvU/hp-lore-v96-omnibus/main/dist_bundles/b14_gm_sealed_ru.md
