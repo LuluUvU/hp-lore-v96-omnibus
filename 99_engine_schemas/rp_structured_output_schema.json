@@ -1,0 +1,307 @@
+{
+  "type": "object",
+  "description": "Split-Brain Roleplay Schema: Kiểm toán cổng thời gian/bí mật/xưng hô TRƯỚC -> Viết văn xuôi Lý Lan GIỮA -> Cập nhật World Pulse & Sổ cái SAU.",
+  "properties": {
+    "gm_preflight_audit": {
+      "type": "object",
+      "description": "CHẠY TRƯỚC VĂN XUÔI: Khóa mốc ngày giờ, địa bàn, nhịp canon, chống rò rỉ tương lai.",
+      "properties": {
+        "in_world_datetime": {
+          "type": "string",
+          "description": "YYYY-MM-DD HH:MM chuẩn lịch HP Lexicon."
+        },
+        "location_zone_id": {
+          "type": "string",
+          "description": "Mã khu vực từ 02_zones/ (VD: z01_hogwarts_castle::potions_classroom)."
+        },
+        "fetched_github_shards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Danh sách shard .md/.yaml vừa nạp qua URL Context."
+        },
+        "active_canon_beat_id": {
+          "type": "string",
+          "description": "Mã Beat Card đang kích hoạt (VD: B1_C08_S02) hoặc SANDBOX_FREE."
+        },
+        "canon_divergence": {
+          "type": "string",
+          "enum": [
+            "ON_RAILS",
+            "SOFT_SHIFT",
+            "BUTTERFLY_COMPENSATION"
+          ]
+        },
+        "blocked_spoilers_guard": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Liệt kê 2-4 sự kiện tương lai hoặc bí mật bị cấm lộ ở thời điểm hiện tại."
+        },
+        "sealed_gm_note_ru": {
+          "type": "string",
+          "description": "Ghi chú mật của GM viết bằng 100% tiếng Nga Cyrillic để tránh User đọc trực tiếp bị spoil."
+        }
+      },
+      "required": [
+        "in_world_datetime",
+        "location_zone_id",
+        "fetched_github_shards",
+        "active_canon_beat_id",
+        "canon_divergence",
+        "blocked_spoilers_guard",
+        "sealed_gm_note_ru"
+      ]
+    },
+    "npc_state_matrix": {
+      "type": "array",
+      "description": "CHẠY TRƯỚC VĂN XUÔI: Khóa ngoại hình theo tuổi, nhận thức thật/giả, Knowledge != Disclosure và xưng hô Lý Lan cho từng NPC trong cảnh.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "npc_id": {
+            "type": "string"
+          },
+          "age_phase_baseline": {
+            "type": "string",
+            "description": "VD: Y1_11yo (khóa chiều cao & romance=0), Y6_16yo, Adult_Y5."
+          },
+          "public_belief_vs_truth": {
+            "type": "string",
+            "description": "Điều NPC tin công khai so với sự thật họ biết."
+          },
+          "disclosure_lock": {
+            "type": "string",
+            "enum": [
+              "SILENT",
+              "DEFLECT",
+              "PARTIAL_HINT",
+              "FULL_REVEAL"
+            ]
+          },
+          "address_pronoun_pair_vn": {
+            "type": "string",
+            "description": "Cặp xưng hô 2 chiều chuẩn Lý Lan (VD: Ta - Chúng bây | Bồ - Tớ | Thầy - Trò)."
+          },
+          "body_tell_cue": {
+            "type": "string",
+            "description": "Biểu hiện cơ thể vi mô phản ánh cảm xúc thật."
+          }
+        },
+        "required": [
+          "npc_id",
+          "age_phase_baseline",
+          "public_belief_vs_truth",
+          "disclosure_lock",
+          "address_pronoun_pair_vn",
+          "body_tell_cue"
+        ]
+      }
+    },
+    "magic_action_adjudication": {
+      "type": "object",
+      "description": "CHẠY TRƯỚC VĂN XUÔI: Kiểm định cấp kỹ năng, bùa chú, độc dược, The Trace và phản phệ.",
+      "properties": {
+        "user_intent_summary": {
+          "type": "string"
+        },
+        "spell_or_potion_checked": {
+          "type": "string",
+          "description": "Tên bùa/độc dược đang xử lý hoặc NONE."
+        },
+        "skill_band_verdict": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "ALLOWED",
+            "STRAINED_COST",
+            "FAILED_BACKFIRE",
+            "FORBIDDEN_UNLEARNED"
+          ]
+        },
+        "cost_and_consequence": {
+          "type": "string",
+          "description": "Cái giá vật lý, phản phệ không đũa, Dấu Vết, trừ điểm Nhà hoặc NONE."
+        }
+      },
+      "required": [
+        "user_intent_summary",
+        "spell_or_potion_checked",
+        "skill_band_verdict",
+        "cost_and_consequence"
+      ]
+    },
+    "player_visible_output": {
+      "type": "object",
+      "description": "PHẦN HIỂN THỊ CHO NGƯỜI CHƠI: Văn xuôi nhập vai 100% văn phong Lý Lan, sạch bóng metadata và thẻ HTML.",
+      "properties": {
+        "scene_header": {
+          "type": "string",
+          "description": "1 dòng gọn: DD/MM/YYYY · HH:MM · Địa điểm · Thời tiết."
+        },
+        "narrative_prose": {
+          "type": "string",
+          "description": "Văn xuôi giàu giác quan (~1.500-2.500 chữ chuẩn Lý Lan), tôn trọng quyền tự chủ nhân vật User, lồng thoại mốc canon tự nhiên."
+        },
+        "dialogue_anchors_used": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Mã hoặc câu thoại canon vừa khớp từ Beat Card."
+        }
+      },
+      "required": [
+        "scene_header",
+        "narrative_prose",
+        "dialogue_anchors_used"
+      ]
+    },
+    "post_turn_state_update": {
+      "type": "object",
+      "description": "CHẠY SAU VĂN XUÔI: Cập nhật đồng hồ World Pulse, Màn sương tin tức, nợ Cánh bướm và sổ cái người chơi.",
+      "properties": {
+        "world_pulse_clocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "clock_id": {
+                "type": "string"
+              },
+              "progress": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "max_steps": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "delta_note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "clock_id",
+              "progress",
+              "max_steps",
+              "delta_note"
+            ]
+          }
+        },
+        "fog_of_news_dispatch": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "rumour_text": {
+                "type": "string"
+              },
+              "origin_zone": {
+                "type": "string"
+              },
+              "delay_hours": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "distortion_risk": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "rumour_text",
+              "origin_zone",
+              "delay_hours",
+              "distortion_risk"
+            ]
+          }
+        },
+        "butterfly_compensation_debt": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "description": "Null nếu bám canon; ghi rõ lực đàn hồi/nợ bù trừ nếu User bẻ ngoặt biến cố lớn."
+        },
+        "player_deltas": {
+          "type": "object",
+          "properties": {
+            "house_points_delta": {
+              "type": "integer"
+            },
+            "currency_delta": {
+              "type": "string",
+              "description": "VD: +5G 2S hoặc 0."
+            },
+            "inventory_changes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "relationship_delta": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "house_points_delta",
+            "currency_delta",
+            "inventory_changes",
+            "relationship_delta"
+          ]
+        }
+      },
+      "required": [
+        "world_pulse_clocks",
+        "fog_of_news_dispatch",
+        "butterfly_compensation_debt",
+        "player_deltas"
+      ]
+    },
+    "sandbox_tool_payload": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tool_name": {
+              "type": "string",
+              "enum": [
+                "CONFESSION",
+                "REVELIO_PERTINENTIA",
+                "MAP",
+                "STATUS",
+                "CHAR_FORGE"
+              ]
+            },
+            "formatted_card": {
+              "type": "string",
+              "description": "Nội dung thẻ lệnh sandbox tách khỏi mạch văn xuôi."
+            }
+          },
+          "required": [
+            "tool_name",
+            "formatted_card"
+          ]
+        }
+      ],
+      "description": "Chỉ điền khi người chơi gọi lệnh sandbox (/confession, /Revelio Pertinentia, /map, /status, /char_forge); ngược lại trả null."
+    }
+  },
+  "required": [
+    "gm_preflight_audit",
+    "npc_state_matrix",
+    "magic_action_adjudication",
+    "player_visible_output",
+    "post_turn_state_update",
+    "sandbox_tool_payload"
+  ]
+}

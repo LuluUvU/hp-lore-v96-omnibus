@@ -1,0 +1,18 @@
+# DÁN KHỐI NÀY VÀO SYSTEM PROMPT RP_ENGINE v9.5_CORE (CHỈ 9 DÒNG MANIFEST)
+base_raw_url: "https://raw.githubusercontent.com/LuluUvU/hp-lore-v96-omnibus/main/"
+routing_protocol:
+  1_Preload: "Đọc '00_core_world.md' tại Step-1 Boot hoặc khi đổi thời đại."
+  2_Index_First: "Mở đúng 1 tệp trong 00_sub_indexes/ -> lấy chính xác URL shard cần cho cảnh hiện tại."
+  3_Token_Budget: "Chỉ nạp 1-3 shard nguyên tử mỗi lượt; khóa cứng theo timeline_locks & Knowledge != Disclosure."
+  4_RU_Seal: "06_gates_and_guardrails/sealed_ru_*.md là GM_SEALED_RU (100% Cyrillic, cấm rò rỉ trước ngưỡng bằng chứng)."
+
+manifest_index:
+  - { id: L_CORE, url: "00_core_world.md",                        scope: PRELOAD_T0, trig: "BOOT, luật nền, tiền tệ, The Trace, SOURCE_LAYER" }
+  - { id: I_ERAS, url: "00_sub_indexes/idx_eras.md",              scope: ON_DEMAND,  trig: "ERA_, đổi thời đại, 1890, 1926, 1970, 1991, 1998+, 2020" }
+  - { id: I_ZONE, url: "00_sub_indexes/idx_zones.md",             scope: ON_DEMAND,  trig: "Hogwarts, London, Hẻm Xéo, Hogsmeade, Bộ, St Mungo, ROUTE-NET, /map" }
+  - { id: I_SYS,  url: "00_sub_indexes/idx_systems.md",           scope: ON_DEMAND,  trig: "bùa chú, độc dược, thảo dược, đũa phép, Runes, sinh vật, Beings, truyền tin" }
+  - { id: I_FAC,  url: "00_sub_indexes/idx_factions_families.md", scope: ON_DEMAND,  trig: "gia tộc, 28 họ, Hội Phượng hoàng, Tử thần Thực tử, Wizengamot, luật pháp" }
+  - { id: I_CAST, url: "00_sub_indexes/idx_cast.md",              scope: ON_DEMAND,  trig: "nhân vật, profile, xưng hô, ngày sinh, Thẻ Sô-cô-la Nhái, /lens, /dev" }
+  - { id: I_GATE, url: "00_sub_indexes/idx_gates_and_sandbox.md", scope: ON_DEMAND,  trig: "spoiler gate, sinh tử, skill band, World Pulse, /confession, /Revelio, RU seal" }
+  - { id: I_CUL,  url: "00_sub_indexes/idx_culture_econ.md",      scope: ON_DEMAND,  trig: "giá cả, nghề nghiệp, bệnh lý, đồng phục, cấm túc, Quidditch, WWW, báo chí" }
+  - { id: I_ARC,  url: "00_sub_indexes/idx_timeline_arcs.md",     scope: ON_DEMAND,  trig: "chương, Beat Card, lời thoại mốc, cánh bướm, Q1-Q8, FB, TV HBO 2026" }

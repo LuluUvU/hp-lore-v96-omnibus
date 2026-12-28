@@ -1,0 +1,6 @@
+---
+shard_id: "gate_death_and_availability_locks"
+scope: "ON_DEMAND"
+core_rule: "KNOWLEDGE_NOT_EQUAL_DISCLOSURE"
+---
+gates: []

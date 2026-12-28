@@ -1,0 +1,6 @@
+---
+shard_id: "gate_skill_bands_and_spell_locks"
+scope: "ON_DEMAND"
+core_rule: "KNOWLEDGE_NOT_EQUAL_DISCLOSURE"
+---
+gates: []
