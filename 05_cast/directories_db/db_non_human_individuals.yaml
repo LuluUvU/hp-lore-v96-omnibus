@@ -1,6 +1,33 @@
 ---
 shard_id: "db_non_human_individuals"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "ALL_ERAS"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE", "T6:GAMES-PARKS"]
+triggers: ["Dobby", "Kreacher", "Winky", "Hokey", "Peeves", "Bà Béo", "Nick Suýt Mất Đầu", "Nam tước Đẫm máu", "Bà Xám", "Myrtle", "Aragog", "Buckbeak", "Fawkes", "Hedwig", "Crookshanks", "Nagini", "Griphook", "Firenze", "Grawp"]
 ---
-items: []
+# CƠ SỞ DỮ LIỆU CÁ THỂ PHI NHÂN, BÓNG MA, CHÂN DUNG & THÚ CƯNG CÓ TÊN RIÊNG
+
+house_elves:
+  - { name: "Dobby", note: "Cựu gia tinh nhà Malfoy; được Harry giải phóng bằng chiếc tất 1993; làm công tại bếp Hogwarts (1G/tuần); đưa Gillyweed (Sách Q4); cứu nhóm Harry khỏi Phủ Malfoy & hy sinh 03/1998 (chôn tại Shell Cottage)." }
+  - { name: "Kreacher", note: "Gia tinh già nhà Black; chứng kiến Regulus uống thuốc trong hang 1979 -> giữ Mề đay; phản bội Sirius 1996 -> kế thừa sang Harry; đổi lòng sau khi nhận Mề đay giả của Regulus, dẫn gia tinh xung trận 02/05/1998." }
+  - { name: "Winky", note: "Gia tinh trung thành nhà Crouch (chăm Barty Crouch Jr. suốt 12 năm); bị sa thải 08/1994 -> nghiện Bia bơ tại bếp Hogwarts." }
+  - { name: "Hokey", note: "Gia tinh già của bà Hepzibah Smith; bị Tom Riddle cấy ký ức giả nhận tội đầu độc bà chủ." }
+  - { name: "Pitts, Gimkey, Wigby", note: "Các gia tinh được ghi nhận trong chính sử & tư liệu mở rộng." }
+
+goblins_centaurs_merpeople_giants:
+  Goblins:    "Griphook (hầm 687/713 1991; dẫn đột nhập Hầm Lestrange lấy Gươm Gryffindor 01/05/1998) | Bogrod (bị Imperio 1998) | Ragnok the Pigeon-Toed | Bodrod Râu Rậm | Urg the Unclean | Gornuk | Gnarlak (Blind Pig NY 1926) | Ranrok (thủ lĩnh nổi dậy 1890 [HL])."
+  Centaurs:   "Firenze (lông palomino, cứu Harry 1992, dạy Tiên tri 1996-98 -> bị đàn trục xuất) | Bane (lông đen, cực kỳ thù người; cảnh báo 'mây đen quanh Albus' 2020 [Q8]) | Ronan (lông đỏ hung) | Magorian (thủ lĩnh đàn Rừng Cấm)."
+  Merpeople:  "Merchieftainess Murcus (thủ lĩnh tộc Selkies Hồ Đen Hogwarts, chấm điểm Vòng 2 Tam Pháp Thuật 1995)."
+  Giants:     "Fridwulfa (mẹ Hagrid & Grawp) | Grawp (em cùng mẹ khác cha của Hagrid, cao ~4.9m, tham chiến 02/05/1998) | Karkus (Gurg thân thiện nhận lửa Gubraithian 1995) | Golgomath (Gurg bạo chúa giết Karkus, theo Voldemort)."
+  Pukwudgie:  "William (bạn đồng hành của Isolt Sayre TK 17, tên đặt cho 1/4 nhà Ilvermorny)."
+
+ghosts_poltergeist_and_portraits:
+  Ghosts:     "Sir Nicholas de Mimsy-Porpington (Gryffindor, 31/10/1492) | Bloody Baron (Slytherin) | Helena Ravenclaw / The Grey Lady (Ravenclaw) | Fat Friar (Hufflepuff) | GS Cuthbert Binns (Lịch sử PT) | Moaning Myrtle (chết 1943 tại WC nữ Tầng 2) | Sir Patrick Delaney-Podmore (thủ lĩnh Hội Kỵ sĩ Không đầu)."
+  Poltergeist: "Peeves (Hogwarts — thỏa thuận 1876 với Eupraxia Mole; chỉ sợ Bloody Baron; giúp ném Snargaluff pods vào Tử thần Thực tử 1998)."
+  Portraits:  "Bà Béo / The Fat Lady (cửa Tháp Gryffindor) | Hiệp sĩ Cadogan (thay tạm 1993-94) | Phineas Nigellus Black (Hogwarts <-> Grimmauld) | Walburga Black (dán vĩnh viễn tại Grimmauld) | Dilys Derwent (Hogwarts <-> St. Mungo) | Everard (Hogwarts <-> Bộ) | Ariana Dumbledore (Quán Đầu Heo <-> Phòng Yêu Cầu 1998) | Ulick Gamp (Số 10 Phố Downing)."
+
+named_pets_and_beasts:
+  Owls:       "Hedwig (cú tuyết của Harry, hy sinh 27/07/1997) | Errol (cú Đại Xám già nhà Weasley) | Hermes (cú nâu của Percy) | Pigwidgeon / Pig (cú nhỏ Sirius tặng Ron 1994) | Cú Đại Bàng của Draco."
+  Beasts_HP:  "Fawkes (Phượng hoàng của Dumbledore; cho 2 sợi lông lõi đũa Harry & Voldemort) | Buckbeak / Witherwings (Bằng mã) | Fluffy (Chó 3 đầu Hy Lạp gác cửa sập 1991) | Norbert/Norberta (Rồng Lưng gai Na Uy) | Aragog (Vua nhện Acromantula, mất 04/1997) & vợ Mosag | Nagini (Maledictus rắn Horcrux, Neville chém 02/05/1998) | Sparky (Phượng hoàng linh vật đội Moutohora Macaws)."
+  Pets_HP:    "Bà Norris (mèo của Filch) | Crookshanks (mèo lai Kneazle của Hermione) | Fang (chó săn Boarhound nhát gan của Hagrid) | Ripper (chó Bun của cô Marge) | Trevor (cóc hay đi lạc của Neville) | Scabbers (lốt chuột 12 năm của Pettigrew) | Arnold (Pygmy Puff tím của Ginny) | Tibbles, Snowy, Mr. Paws, Tufty (mèo lai của bà Figg)."
+  Beasts_FB:  "Pickett (Bowtruckle dính áo Newt) | Teddy (Niffler trộm đồ) | Dougal (Demiguise tàng hình) | Frank (Thunderbird cứu từ Ai Cập) | Hoppy, Milly & Mauler (3 mèo Kneazle lúc Newt nghỉ hưu tại Dorset)."
