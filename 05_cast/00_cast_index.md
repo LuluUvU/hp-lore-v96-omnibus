@@ -118,7 +118,8 @@ contains: "Bảng tăng trưởng thể chất Y1-Người lớn · Ma trận ch
 | `leads_12axes/c_leads_hogwarts_masters.md` | **T1 (`0–8`)** | **Minerva McGonagall · Albus Dumbledore · Severus Snape · Lord Voldemort · Rubeus Hagrid** *(5/5 FULL)* |
 | `leads_12axes/c_leads_trio_and_peers.md` | **T1 (`0–8`)** | **Harry Potter · Ron Weasley · Hermione Granger · Draco Malfoy** *(4/10 — sắp bổ sung Neville, Ginny, Luna, Cedric, Cho, Fred & George)* |
 | `leads_12axes/c_leads_era_1970s_marauders.md` | **T1 (`0–8`)** | **6/6 FULL:** James Potter · Lily Evans · Sirius Black (70s+90s) · Remus Lupin (70s+90s) · Peter Pettigrew (70s+90s) · Regulus Black (`R.A.B.`) |
-| `leads_12axes/c_leads_era_1920s_prequels.md` | **T1 (`0–8`)** | **7/7 FULL:** Newt Scamander · Tina Goldstein · Queenie Goldstein · Jacob Kowalski · Leta Lestrange · Credence Barebone (`Aurelius`) · Gellert Grindelwald |
+| `leads_12axes/c_leads_era_2020s_nextgen.md` | **T1 (`0–8`)** | **4/4 FULL:** Albus Severus Potter · Scorpius Hyperion Malfoy · Rose Granger-Weasley · Delphini Riddle (`The Augurey`) + 5 cầu nối người lớn 2020 |
 | `leads_12axes/c_leads_era_2020s_nextgen.md` | **T1 (`0–8`)** | *(Chờ đổ)* |
-| `secondaries/` (`6` tệp) | **T2 (`4–5`)** | *(Chờ đổ: Staff, Students 90s, Order, Death Eaters, HL 1890, HM 1980)* |
+| `secondaries/c_sec_hogwarts_staff.md` | **T2 (`5 trục`)** | **22/22 FULL:** Flitwick, Sprout, Slughorn, Trelawney, Firenze, Quirrell, Lockhart, Umbridge, Pomfrey, Pince, Filch, Hooch, Binns, Sinistra, Vector, Babbling, Kettleburn, Grubbly-Plank, Charity Burbage, Amycus & Alecto Carrow, Armando Dippet |
+| `secondaries/` (`5` tệp còn lại) | **T2 (`5 trục`)** | *(Chờ đổ: Students 90s, Order, Death Eaters, HL 1890, HM 1980)* |
 | `directories_db/` (`7/7` tệp FULL!) | **T3 (`DB`)** | **~500+ cá thể** (`98+` Thẻ Sô-cô-la Nhái · `57+` Bộ trưởng/Quan chức · Phả hệ Black/Malfoy/Potter/Weasley/Gaunt/Dumbledore/Lestrange · Đội hình Quidditch `1991–2014` · `100+` Tác giả/Dược sư/Nghệ nhân · Toàn bộ Muggle/Squib · Toàn bộ Gia tinh/Yêu tinh/Nhân mã/Bóng ma/Thú cưng). |
