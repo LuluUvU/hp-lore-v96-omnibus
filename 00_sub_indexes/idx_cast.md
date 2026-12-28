@@ -17,12 +17,12 @@ triggers: ["nhân vật", "NPC", "profile", "xưng hô", "ngày sinh", "Thẻ S�
 | `05_cast/leads_12axes/c_leads_hogwarts_masters.md` | Albus Dumbledore, Severus Snape, Minerva McGonagall (kèm trọn tiểu sử JKR), Voldemort, Hagrid. |
 | `05_cast/leads_12axes/c_leads_era_1970s_marauders.md` | **6/6 FULL (`0–8`):** James, Lily, Sirius (70s+90s), Lupin (70s+90s), Pettigrew (70s+90s), Regulus Black. |
 | `05_cast/leads_12axes/c_leads_era_1920s_prequels.md` | **7/7 FULL (`0–8`):** Newt, Tina, Queenie, Jacob, Leta, Credence (`Aurelius`), Grindelwald (1926–1945). |
-| `05_cast/leads_12axes/c_leads_era_2020s_nextgen.md` | Albus Severus Potter, Scorpius Malfoy, Rose Granger-Weasley, Delphini Riddle & dàn người lớn hậu chiến (2017–2021). |
+| `05_cast/leads_12axes/c_leads_era_2020s_nextgen.md` | **4/4 FULL (`0–8`):** Albus Severus, Scorpius, Rose, Delphini + 5 người lớn 2020 (`2017–2021`). |
 
 ## II. TIER 2 · SECONDARY CAST — Hồ Sơ 4–5 Trục (`05_cast/secondaries/` — 6 tệp)
 | Đường dẫn tệp | Nhóm nhân vật |
 | :--- | :--- |
-| `05_cast/secondaries/c_sec_hogwarts_staff.md` | Flitwick, Sprout, Trelawney, Firenze, Slughorn, Quirrell, Lockhart, Umbridge, Pomfrey, Pince, Filch, Hooch, Binns, Sinistra, Vector, Babbling, Kettleburn, Grubbly-Plank, Dippet... |
+| `05_cast/secondaries/c_sec_hogwarts_staff.md` | **22/22 FULL (`5 trục`):** Toàn bộ Ban Giảng Huấn & Nhân sự Hogwarts `1990s` + Dippet. |
 | `05_cast/secondaries/c_sec_students_1990s.md` | Toàn bộ *Original Forty 1991* (kèm tên nháp JKR), Viktor Krum, Fleur Delacour, Lavender, Parvati/Padma, Dean, Seamus, Lee Jordan, Pansy, Blaise, Theo Nott, Marcus Flint, Marietta... |
 | `05_cast/secondaries/c_sec_order_of_phoenix.md` | Moody, Tonks, Kingsley, Arthur & Molly, Bill, Charlie, Percy, Aberforth, Mundungus, Elphias Doge, Emmeline Vance, Dedalus Diggle, Sturgis Podmore, Hội đời 1 (*Prewett, Longbottom, McKinnon, Bones*...). |
 | `05_cast/secondaries/c_sec_death_eaters_dark.md` | Bellatrix, Lucius, Narcissa, Barty Crouch Jr., Dolohov, Rowle, Yaxley, Macnair, Rookwood, Greyback, anh em Carrow, Avery, Mulciber, Travers, Snatchers... |
