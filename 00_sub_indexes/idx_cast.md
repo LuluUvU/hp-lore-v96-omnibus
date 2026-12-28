@@ -16,7 +16,7 @@ triggers: ["nhân vật", "NPC", "profile", "xưng hô", "ngày sinh", "Thẻ S�
 | `05_cast/leads_12axes/c_leads_trio_and_peers.md` | Harry, Ron, Hermione, Draco, Neville, Ginny, Luna, Cedric, Cho, Fred & George (1991–1998). |
 | `05_cast/leads_12axes/c_leads_hogwarts_masters.md` | Albus Dumbledore, Severus Snape, Minerva McGonagall (kèm trọn tiểu sử JKR), Voldemort, Hagrid. |
 | `05_cast/leads_12axes/c_leads_era_1970s_marauders.md` | **6/6 FULL (`0–8`):** James, Lily, Sirius (70s+90s), Lupin (70s+90s), Pettigrew (70s+90s), Regulus Black. |
-| `05_cast/leads_12axes/c_leads_era_1920s_prequels.md` | Newt Scamander, Tina & Queenie Goldstein, Jacob Kowalski, Theseus, Leta Lestrange, Credence, Grindelwald, Tom Riddle trẻ (1926–1945). |
+| `05_cast/leads_12axes/c_leads_era_1920s_prequels.md` | **7/7 FULL (`0–8`):** Newt, Tina, Queenie, Jacob, Leta, Credence (`Aurelius`), Grindelwald (1926–1945). |
 | `05_cast/leads_12axes/c_leads_era_2020s_nextgen.md` | Albus Severus Potter, Scorpius Malfoy, Rose Granger-Weasley, Delphini Riddle & dàn người lớn hậu chiến (2017–2021). |
 
 ## II. TIER 2 · SECONDARY CAST — Hồ Sơ 4–5 Trục (`05_cast/secondaries/` — 6 tệp)
