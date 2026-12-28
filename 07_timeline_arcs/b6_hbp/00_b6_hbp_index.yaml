@@ -1,7 +1,39 @@
 ---
-shard_id: "b6_hbp_00_b6_hbp_index"
+shard_id: "b6_hbp_00_index"
 scope: "ON_DEMAND"
-format: "BOOK_DAY_BY_DAY_INDEX"
-source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES"]
+era_lock: "1996-07 -> 1997-07 (Year 6 · Harry Potter and the Half-Blood Prince)"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS"]
+triggers: ["Q6", "Hoàng tử Lai", "Half-Blood Prince", "1996", "1997", "Slughorn", "Horcrux", "Tủ Biến Mất", "Sectumsempra", "Tháp Thiên văn"]
+contains: "Chỉ mục ngày-theo-ngày trọn bộ 30 chương Quyển 6 (chuẩn HP Lexicon) + khóa cổng bí mật từng chương"
 ---
-chapters: []
+chapters_30:
+  - { ch: "ch01.md", title: "The Other Minister (Ông Bộ trưởng kia)", date: "Đầu 07/1996", zone: "Số 10 Phố Downing", gate: "Chiến tranh công khai, Scrimgeour nhậm chức" }
+  - { ch: "ch02.md", title: "Spinner's End (Bàn xoay)", date: "Đầu 07/1996", zone: "Cokeworth", gate: "G_Y6_02 (Khế ước Bất khả bội)" }
+  - { ch: "ch03.md", title: "Will and Won't (Muốn và không muốn)", date: "09–12/07/1996 (23:00)", zone: "Số 4 Privet Drive", gate: "Harry kế thừa Grimmauld & Kreacher" }
+  - { ch: "ch04.md", title: "Horace Slughorn", date: "12–13/07/1996 (~00:00)", zone: "Budleigh Babberton -> Hang Sóc", gate: "G_Y6_01_S1 (tay đen Dumbledore)" }
+  - { ch: "ch05.md", title: "An Excess of Phlegm (Quá nhiều đờm)", date: "13/07 -> 31/07/1996", zone: "Hang Sóc", gate: "Kết quả O.W.L. (13/07); sinh nhật 16t (31/07)" }
+  - { ch: "ch06.md", title: "Draco's Detour (Đường vòng của Draco)", date: "03/08/1996", zone: "Hẻm Xéo & Hẻm Xoay", gate: "Borgin & Burkes (Tủ Biến Mất)" }
+  - { ch: "ch07.md", title: "The Slug Club (Câu lạc bộ Sên)", date: "01/09/1996", zone: "Sân ga 9¾ & Hogwarts Express", gate: "Draco giẫm gãy mũi Harry" }
+  - { ch: "ch08.md", title: "Snape Victorious (Snape đắc thắng)", date: "Đêm 01/09/1996", zone: "Hogwarts", gate: "Snape lên dạy DADA" }
+  - { ch: "ch09.md", title: "The Half-Blood Prince (Hoàng tử Lai)", date: "02/09/1996", zone: "Phòng 3C & Hầm Độc dược", gate: "G_Y6_03 (Nhận sách Hoàng tử Lai + Felix)" }
+  - { ch: "ch10.md", title: "The House of Gaunt (Nhà Gaunt)", date: "07/09/1996", zone: "VP Hiệu trưởng (Pensieve #1)", gate: "Ký ức Bob Ogden & Nhẫn Gaunt" }
+  - { ch: "ch11.md", title: "Hermione's Helping Hand (Bàn tay giúp đỡ)", date: "13–14/09 -> cuối 09/1996", zone: "Sân Quidditch & Chòi Hagrid", gate: "Mẹ Hannah chết; Stan bị bắt; Confundo McLaggen" }
+  - { ch: "ch12.md", title: "Silver and Opals (Bạc và Ngọc mắt mèo)", date: "12 hoặc 19/10/1996", zone: "Hogsmeade", gate: "Katie Bell trúng Opal Necklace; Mundungus trộm đồ" }
+  - { ch: "ch13.md", title: "The Secret Riddle (Bí mật về Riddle)", date: "Cuối 10/1996", zone: "VP Hiệu trưởng (Pensieve #2)", gate: "Ký ức Cô nhi viện Wool's 1938" }
+  - { ch: "ch14.md", title: "Felix Felicis (Phúc Lạc Dược)", date: "~11/1996", zone: "Nhà kính 3 & Sân Quidditch", gate: "Giả đổ Felix; Ron–Lavender; Avis+Oppugno" }
+  - { ch: "ch15.md", title: "The Unbreakable Vow (Lời thề bất khả bội)", date: "19–20/12/1996", zone: "VP Slughorn (Tiệc Noel)", gate: "Nghe lén Snape–Draco; hộp sô-cô-la Romilda" }
+  - { ch: "ch16.md", title: "A Very Frosty Christmas (Giáng sinh băng giá)", date: "25/12/1996", zone: "Hang Sóc", gate: "Scrimgeour gặp Harry ('Người của Dumbledore!')" }
+  - { ch: "ch17.md", title: "A Sluggish Memory (Ký ức ì ạch)", date: "06/01/1997", zone: "VP Hiệu trưởng (Pensieve #3-4)", gate: "G_Y6_01_S2 (Ký ức Morfin & ký ức giả Slughorn!)" }
+  - { ch: "ch18.md", title: "Birthday Surprises (Bất ngờ sinh nhật)", date: "01/03/1997", zone: "Hogwarts & VP Slughorn", gate: "Ron dính Tình dược + rượu mật ong độc -> Bezoar!" }
+  - { ch: "ch19.md", title: "Elf Tails (Đuôi gia tinh)", date: "03/1997", zone: "Sân Quidditch & Bệnh thất", gate: "McLaggen đập vỡ sọ Harry; Dobby & Kreacher theo Draco" }
+  - { ch: "ch20.md", title: "Lord Voldemort's Request (Lời đề nghị của Voldemort)", date: "~03/1997", zone: "VP Hiệu trưởng (Pensieve #5-6)", gate: "Ký ức Hepzibah Smith (Cúp & Mề đay) & xin dạy DADA" }
+  - { ch: "ch21.md", title: "The Unknowable Room (Căn phòng bất khả tri)", date: "04/1997", zone: "Hành lang Tầng 7 & Phòng Yêu Cầu", gate: "Lộ Draco dùng Phòng Yêu Cầu + Crabbe/Goyle hóa bé gái" }
+  - { ch: "ch22.md", title: "After the Burial (Sau đám tang)", date: "20–21/04/1997", zone: "Chòi Hagrid & Rừng Cấm", gate: "G_Y6_01_S3 (Đám tang Aragog + Felix -> ký ức thật!)" }
+  - { ch: "ch23.md", title: "Horcruxes (Trường sinh linh giá)", date: "Đêm 21/04/1997", zone: "VP Hiệu trưởng", gate: "Xác định 6 Horcrux & chiến lược săn tìm" }
+  - { ch: "ch24.md", title: "Sectumsempra", date: "08/05 & 22/05/1997", zone: "WC nam Tầng 6 & Phòng Yêu Cầu", gate: "Chém Draco; giấu sách cạnh Vương miện; hôn Ginny!" }
+  - { ch: "ch25.md", title: "The Seer Overheard (Nhà tiên tri nghe lỏm)", date: "30/06/1997", zone: "Hành lang & VP Hiệu trưởng", gate: "Lộ Snape là người nghe lỏm Lời Tiên tri 1980!" }
+  - { ch: "ch26.md", title: "The Cave (Hang động)", date: "Đêm 30/06/1997", zone: "Hang động ven biển", gate: "Drink of Despair, Inferi, Firestorm -> lấy Mề đay giả" }
+  - { ch: "ch27.md", title: "The Lightning-Struck Tower (Tòa tháp bị sét đánh)", date: "Đêm 30/06/1997", zone: "Đỉnh Tháp Thiên văn", gate: "Draco giải giới Dumbledore; Snape giết Dumbledore!" }
+  - { ch: "ch28.md", title: "Flight of the Prince (Chuyến bay của Hoàng tử)", date: "Đêm 30/06/1997", zone: "Khuôn viên Hogwarts", gate: "G_Y6_03 (Lộ Snape = Hoàng tử Lai!), Bill bị cào, R.A.B." }
+  - { ch: "ch29.md", title: "The Phoenix Lament (Khúc ai oán Phượng hoàng)", date: "01/07/1997", zone: "Bệnh thất & VP HT", gate: "Fawkes hát tiễn; Fleur bảo vệ Bill; Lupin–Tonks" }
+  - { ch: "ch30.md", title: "The White Tomb (Ngôi mộ trắng)", date: "Đầu 07/1997", zone: "Bờ Nam Hồ Đen", gate: "G_Y6_01_S4 (Tang lễ; Harry chia tay Ginny & quyết săn Horcrux)" }
