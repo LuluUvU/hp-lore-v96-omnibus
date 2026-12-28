@@ -1,6 +1,36 @@
 ---
 shard_id: "db_muggles_and_squibs"
 scope: "ON_DEMAND"
-source_lock: "DEFAULT=[T1:CORE-BOOKS+T2:JKR-ARCHIVE]"
+era_lock: "ALL_ERAS"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T3:PREQUEL-STAGE", "T6:GAMES-PARKS"]
+triggers: ["Muggle", "No-Maj", "Squib", "Á phù thủy", "Dursley", "Riddle", "Granger", "Jacob Kowalski", "Barebone", "Arabella Figg", "Argus Filch", "Beedle"]
 ---
-items: []
+# CƠ SỞ DỮ LIỆU NGƯỜI THƯỜNG (MUGGLE / NO-MAJ), Á PHÙ THỦY (SQUIBS) & NHÂN VẬT CỔ TÍCH BEEDLE
+
+british_muggles:
+  - { name: "Vernon Dursley", role: "Dượng Harry; Giám đốc hãng khoan Grunnings (tầng 9); cục cằn, thù phép thuật." }
+  - { name: "Petunia Dursley (Evans)", role: "Dì Harry, chị Lily Evans; từng viết thư xin Dumbledore vào Hogwarts bị từ chối -> sinh ganh tị cay độc; giữ bùa Bond of Blood." }
+  - { name: "Dudley Dursley", role: "Anh họ Harry; học St. Grogory -> Smeltings; vô địch quyền Anh trẻ 1995; hòa giải nhẹ với Harry 1997 ('Mình không nghĩ bồ là đồ bỏ đi')." }
+  - { name: "Marjorie 'Marge' Dursley", role: "Chị Vernon, nuôi chó Bun (Ripper); bị Harry vô tình thổi phồng bay lên trời hè 1993 -> Đội Đảo ngược chích xì hơi xóa ký ức." }
+  - { name: "Frank Bryce", role: "Cựu binh chân thọt làm vườn nhà Riddle; bị dân làng nghi oan vụ 1943 -> bị Voldemort giết tháng 8/1994." }
+  - { name: "Thomas, Mary & Tom Riddle Sr.", role: "Gia đình Muggle địa chủ hợm hĩnh tại Little Hangleton; Tom Sr. bị Merope bỏ Tình dược; cả 3 bị Tom Riddle Jr. sát hại tháng 8/1943." }
+  - { name: "Ông bà Granger", role: "Nha sĩ Muggle, cha mẹ Hermione; năm 1997 bị Hermione sửa ký ức thành Wendell & Monica Wilkins sang Úc trốn Tử thần Thực tử (giải bùa hè 1998)." }
+  - { name: "Ông Roberts & gia đình", role: "Chủ bãi cắm trại Cúp Thế giới 1994; liên tục bị Obliviate; bị Tử thần Thực tử treo ngược đêm bạo loạn." }
+  - { name: "Thủ tướng Muggle Anh & Herbert Chorley", role: "Thủ tướng tại Số 10 Phố Downing (người Muggle duy nhất không có thân nhân phù thủy biết về Bộ); Thứ trưởng Chorley bị Imperius lỗi hóa vịt nằm St. Mungo." }
+  - { name: "Mục sư Robert McGonagall & Dougal McGregor", role: "Cha Muggle chính trực của Minerva (mục sư Tin Lành Caithness) & mối tình đầu thời trẻ năm 18t (con nông dân Scotland)." }
+
+north_american_nomajs_1620s_and_1926:
+  - { name: "James Steward", era: "TK 17", role: "Chồng No-Maj của Isolt Sayre; đồng sáng lập trường Ilvermorny (đặt tên Nhà Pukwudgie)." }
+  - { name: "Jacob Kowalski", era: "1926-1932", role: "Cựu binh Thế chiến I, thợ bánh Lower East Side New York; yêu Queenie Goldstein, đồng hành cùng Newt (từng được Dumbledore đưa đũa gỗ rắn không lõi năm 1932)." }
+  - { name: "Mary Lou, Chastity & Modesty Barebone", era: "1926", role: "Thủ lĩnh cuồng tín Hội Salem Đệ Nhị chuyên săn phù thủy (bạo hành con nuôi Credence -> bị Obscurus giết) cùng 2 con gái nuôi." }
+  - { name: "Henry Shaw Sr., Henry Shaw Jr. & Langdon Shaw", era: "1926", role: "Ông trùm báo chí NY & 2 con trai (Thượng nghị sĩ Shaw Jr. bị Obscurus của Credence giết tại buổi gây quỹ)." }
+
+known_squibs:
+  - { name: "Arabella Doreen Figg", note: "Hàng xóm đường Wisteria Walk; mê mèo lai Kneazle (buôn bán mèo lai); thành viên mạng lưới Dumbledore; nhân chứng cứu Harry tại Wizengamot 1995." }
+  - { name: "Argus Filch", note: "Giám thị Hogwarts từ ~1973; ghét học sinh, lén học khóa hàm thụ Kwikspell; chủ mèo Bà Norris." }
+  - { name: "Martha Steward", note: "Con gái ruột của Isolt Sayre & James Steward (sinh đôi với Rionach); lấy người đàn ông bộ tộc Pocomtuc sống như No-Maj." }
+  - { name: "Suchrita [T6:HL]", note: "Chị/em gái Giáo sư Thiên văn Satyavati Shah (1890s); cải trang nam vào Đại học Cambridge học Thiên văn." }
+  - { name: "Angus Buchanan [T2]", note: "1870s; viết sách 'My Life as a Squib', nổi tiếng trong giới bóng bầu dục Muggle Scotland." }
+
+beedle_the_bard_cast:
+  - "Babbitty Rabbitty (Thỏ Lách chách - Animagus giặt đồ) | Ông Vua Ngốc & Gã thầy pháp láu cá | Lữ đoàn Thợ săn Phù thủy | Vị Chiến tướng Trái Tim Lông Xù & Nàng thiếu nữ | Ba phù thủy Asha, Altheda, Amata & Hiệp sĩ Muggle Ngài Bất Hạnh (Sir Luckless) | Ba anh em Peverell & Thần Chết."
