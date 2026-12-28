@@ -117,7 +117,7 @@ contains: "Bảng tăng trưởng thể chất Y1-Người lớn · Ma trận ch
 | :--- | :---: | :--- |
 | `leads_12axes/c_leads_hogwarts_masters.md` | **T1 (`0–8`)** | **Minerva McGonagall · Albus Dumbledore · Severus Snape · Lord Voldemort · Rubeus Hagrid** *(5/5 FULL)* |
 | `leads_12axes/c_leads_trio_and_peers.md` | **T1 (`0–8`)** | **Harry Potter · Ron Weasley · Hermione Granger · Draco Malfoy** *(4/10 — sắp bổ sung Neville, Ginny, Luna, Cedric, Cho, Fred & George)* |
-| `leads_12axes/c_leads_era_1970s_marauders.md` | **T1 (`0–8`)** | *(Chờ đổ)* |
+| `leads_12axes/c_leads_era_1970s_marauders.md` | **T1 (`0–8`)** | **6/6 FULL:** James Potter · Lily Evans · Sirius Black (70s+90s) · Remus Lupin (70s+90s) · Peter Pettigrew (70s+90s) · Regulus Black (`R.A.B.`) |
 | `leads_12axes/c_leads_era_1920s_prequels.md` | **T1 (`0–8`)** | *(Chờ đổ)* |
 | `leads_12axes/c_leads_era_2020s_nextgen.md` | **T1 (`0–8`)** | *(Chờ đổ)* |
 | `secondaries/` (`6` tệp) | **T2 (`4–5`)** | *(Chờ đổ: Staff, Students 90s, Order, Death Eaters, HL 1890, HM 1980)* |
