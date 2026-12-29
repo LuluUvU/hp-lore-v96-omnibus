@@ -423,3 +423,115 @@ chapters:
     key_beats: "Ông bà Diggory tha thứ cảm ơn Harry & từ chối 1.000G; Tiệc Chia tay treo ruy-băng đen (diễn văn 'điều đúng đắn vs điều dễ dàng'); Fleur tính làm Gringotts London, Krum xin chữ ký cho Ron; Hermione nhốt bọ hung Hóa thú sư Rita Skeeter trong lọ thủy tinh (im lặng 1 năm!); bộ 5 đánh gục Malfoy trên tàu; Bagman trốn nợ Yêu tinh; Harry tặng 1.000G cho Fred & George mở tiệm WWW."
     knowledge_gate: "KG_GOF37_01 (Rita Skeeter là Hóa thú sư bọ hung, kết cục Bagman, vốn 1.000G mở WWW, mở màn Chiến tranh II)"
     t4_diff: "Cắt ông bà Diggory, lọ bọ hung Rita, Bagman, 5 đũa trên tàu & màn trao 1.000G tại ga King's Cross."
+
+b4_ch01_02_lylan_lexicon_highlights:
+  - { en: "The Scar", lylan: "Vết thẹo", note: "Bản dịch Lý Lan giữ nhất quán phương ngữ Nam Bộ 'thẹo' xuyên suốt thay vì 'sẹo', tạo dấu ấn ngôn ngữ riêng rất dễ nhận diện." }
+  - { en: "Little Hangleton / Great Hangleton", lylan: "Hangleton Nhỏ / Hangleton Lớn", note: "Cặp địa danh đối lập quê nội của Tom Riddle (tái xuất ở Q4 Ch.32 và Q6 Ch.10/17)." }
+  - { en: "The Hanged Man", lylan: "Quán rượu Người Treo Cổ", note: "Gợi biểu tượng oan khiên và vật hy sinh của cựu binh Frank Bryce." }
+  - { en: "Curse scars", lylan: "Vết thẹo lời nguyền", note: "Thuật ngữ mở đầu cho tuyến nghiên cứu mối liên kết tâm trí Harry–Voldemort." }
+  - { en: "Milked from Nagini", lylan: "Vắt nọc con Nagini", note: "Chi tiết sinh học rợn người cho thấy hình hài sơ khai yếu ớt của Voldemort trước nghi thức hồi sinh Ch.32." }
+b4_ch03_04_lylan_lexicon_highlights:
+  - { en: "Daily Mail", lylan: "Tin thư Nhật báo", note: "Báo Muggle đặc trưng gắn liền hình ảnh dượng Vernon." }
+  - { en: "Rabbit food", lylan: "Đồ ăn thỏ", note: "Cách nói mỉa mai của Vernon trước chế độ ăn kiêng rau củ của Dudley." }
+  - { en: "Eclectic fire (Arthur's slip)", lylan: "Phát âm lệch chữ 'điện' / lò sưởi điện", note: "Tạo nét hài đặc trưng của Arthur (lặp lại ở Q5 với chữ 'escaper / eckeltricity')." }
+  - { en: "Ton-Tongue Toffee", lylan: "Kẹo Phình Lưỡi", note: "Sản phẩm thử nghiệm đầu tiên của đế chế Weasleys' Wizard Wheezes." }
+  - { en: "Muggle-baiting", lylan: "Bắt nạt / Chọc phá Muggle", note: "Tội danh trọng tâm của Sở Arthur làm việc, đặt đối chiếu trực tiếp với cảnh bạo loạn Cúp Thế giới ở Ch.09." }
+b4_ch05_06_lylan_lexicon_highlights:
+  - { en: "Weasleys' Wizard Wheezes", lylan: "Mánh phù thủy nhà Weasley", note: "Chữ 'Mánh' mang sắc thái tinh quái bình dân miền Nam, khớp chất khởi nghiệp quậy phá của cặp song sinh." }
+  - { en: "The Portkey", lylan: "Khóa cảng", note: "Ghép gọn 'Khóa' (key) + 'Cảng' (port/porter), trở thành thuật ngữ giao thông cố định toàn bộ tiếng Việt." }
+  - { en: "Splinching", lylan: "Phân thân / Xẻ thân", note: "Tai nạn tách rời bộ phận cơ thể khi Độn thổ thiếu tập trung." }
+  - { en: "Accio", lylan: "Accio (Bùa Triệu tập)", note: "Lần đầu tiên xuất hiện trong toàn bộ 7 quyển khi bà Molly tịch thu kẹo Phình Lưỡi." }
+  - { en: "Cauldron bottom thickness", lylan: "Độ dày đáy vạc", note: "Biểu tượng châm biếm sự quan liêu vụn vặt của Percy và Bộ Pháp thuật." }
+b4_ch07_08_lylan_lexicon_highlights:
+  - { en: "Top Box", lylan: "Khán đài danh dự", note: "Bản dịch Lý Lan giữ trọn tính nghi thức VIP, tương phản trực tiếp lỗi xếp ghế chót trên bản phim T4." }
+  - { en: "Sonorus", lylan: "Sonorus ('Âm vang!')", note: "Lý Lan chèn chú thích nghĩa ngay trong ngoặc đơn ở lần đầu xuất hiện câu chú phóng đại giọng nói." }
+  - { en: "St Mungo's Hospital for Magical Maladies and Injuries", lylan: "Bệnh viện Thánh Mungo chuyên trị Thương tật và Tệ nạn", note: "Lần nhắc đầy đủ đầu tiên tên bệnh viện phù thủy Anh (khám phá sâu ở Q5 Ch.22)." }
+  - { en: "Unspeakables / Department of Mysteries", lylan: "Bất khả ngôn / Sở Bí Mật", note: "Khởi tạo hai chức danh bí ẩn bậc nhất Bộ Pháp thuật qua Bode và Croaker." }
+  - { en: "Omnioculars", lylan: "Ống nhòm Toàn năng", note: "Công cụ ghi hình quay chậm và chú thích chiến thuật ma thuật (giá 10 Galleon)." }
+  - { en: "Wronski Defensive Feint", lylan: "Đòn nhử phòng thủ Wronski / Cú lao giả Wronski", note: "Chiêu thức đặc trưng của Tầm thủ Viktor Krum." }
+b4_ch09_10_lylan_lexicon_highlights:
+  - { en: "The Dark Mark", lylan: "Dấu hiệu đen (bản sau: Dấu hiệu Hắc Ám)", note: "Tựa chương 9 chuẩn bản in Lý Lan NXB Trẻ dùng 'Dấu hiệu đen'." }
+  - { en: "Morsmordre", lylan: "Morsmordre (giữ nguyên gốc)", note: "Từ nguyên Pháp: mort (chết) + mordre (cắn), lần đầu tái xuất sau 13 năm." }
+  - { en: "Stupefy / Ennervate (Rennervate) / Prior Incantato / Deletrius", lylan: "Bùa Choáng / Giải choáng / Kiểm tra phép trước / Xóa ảo ảnh", note: "Ch.09 giới thiệu cùng lúc 4 câu chú thực chiến cốt lõi của Bộ Pháp thuật." }
+  - { en: "Death Eaters", lylan: "Tử thần Thực tử", note: "Thuật ngữ Hán Việt kinh điển của Lý Lan, xuất hiện lần đầu chính thức tại Ch.09." }
+  - { en: "Dress robes", lylan: "Áo lễ phục dạ hội", note: "Đạo cụ gieo mầm cho Dạ vũ Giáng sinh Ch.23 và mặc cảm giàu–nghèo của Ron." }
+  - { en: "Mortal Peril", lylan: "Nguy hiểm tính mạng", note: "Mốc khắc trên chiếc đồng hồ 9 kim của gia đình Weasley." }
+b4_ch11_12_lylan_lexicon_highlights:
+  - { en: "Aboard the Hogwarts Express", lylan: "Trên tàu tốc hành Hogwarts", note: "Đánh dấu điểm chuyển giao rời khỏi không gian gia đình sang trục học đường." }
+  - { en: "The Triwizard Tournament", lylan: "Thi đấu Tam Pháp Thuật", note: "Chuẩn hóa thuật ngữ 'Tam Pháp Thuật' (ba học viện pháp thuật), quen thuộc tuyệt đối với độc giả Việt." }
+  - { en: "Auror", lylan: "Thần Sáng", note: "Thuật ngữ nghề nghiệp đỉnh cao nhất của Lý Lan — gợi cảm giác ánh sáng xua bóng tối Hắc ám." }
+  - { en: "Mad-Eye Moody / Hip flask", lylan: "Moody Mắt Điên / Bình dẹt bỏ túi", note: "Đạo cụ vỏ bọc hoàn hảo cho Thuốc Đa dịch của Barty Crouch Jr." }
+  - { en: "Eternal glory / 1,000 Galleons", lylan: "Vinh quang bất diệt / Một nghìn Galleon", note: "Gieo trực tiếp nguồn vốn khởi nghiệp cho WWW ở Ch.37." }
+b4_ch13_14_lylan_lexicon_highlights:
+  - { en: "Bubotuber pus", lylan: "Mủ cây Bubotuber", note: "Mùi xăng, nguyên chất gây phỏng rộp (mỏ neo Ch.27), pha loãng trị mụn trứng cá." }
+  - { en: "Blast-Ended Skrewts", lylan: "Quái tôm Đuôi nổ", note: "Cách Việt hóa cực giàu hình ảnh và sát bản chất sinh học của sinh vật lai cấm." }
+  - { en: "The Unforgivable Curses", lylan: "Những lời nguyền không thể tha thứ", note: "Hệ thống hóa trọn bộ ba lời nguyền cấm tối cao: Độc đoán (Imperio), Tra tấn (Crucio), Chết chóc (Avada Kedavra)." }
+  - { en: "Constant Vigilance!", lylan: "Luôn luôn cảnh giác!", note: "Khẩu hiệu thương hiệu nhưng trong cả 7 tập chỉ do kẻ giả dạng Barty Crouch Jr. thốt ra." }
+  - { en: "S.P.E.W.", lylan: "Hội Vận động Quyền lợi Gia tinh (giữ âm trêu 'nôn mửa' spew)", note: "Khởi nguồn cuộc vận động cải cách quyền gia tinh của Hermione tới tận Q8." }
+b4_ch15_16_lylan_lexicon_highlights:
+  - { en: "Beauxbatons and Durmstrang", lylan: "Trường Beauxbatons và trường Durmstrang", note: "Ghi chú thư mục học: mục lục bản in cũ gõ sót chữ r thành 'Dumstrang', cần chuẩn hóa chính tả đúng là Durmstrang." }
+  - { en: "Single-malt whiskey / Abraxan", lylan: "Rượu whiskey mạch nha đơn chất / Ngựa có cánh Abraxan", note: "Chi tiết chăm sóc sinh vật đặc thù tạo cầu nối tình cảm Hagrid – Madame Maxime." }
+  - { en: "Bouillabaisse", lylan: "Súp Bouillabaisse (món súp cá hải sản Pháp)", note: "Tạo pha hài ngôn ngữ khi Ron tưởng Hermione hắt hơi liền chúc sức khỏe." }
+  - { en: "Binding magical contract", lylan: "Hợp đồng Ma thuật Ràng buộc", note: "Điều khoản pháp lý ma thuật tối thượng ép Harry buộc phải thi đấu bất chấp tuổi 14." }
+  - { en: "Age Line / Ageing Potion", lylan: "Lằn ranh Tuổi / Thuốc Làm Già", note: "Vòng tròn vàng chặn học sinh dưới 17 tuổi; làm mọc râu trắng cho cặp song sinh, Fawcett và Summers." }
+b4_ch17_18_lylan_lexicon_highlights:
+  - { en: "The Four Champions", lylan: "Bốn nhà vô địch", note: "Tên chương chuẩn bản in Lý Lan NXB Trẻ." }
+  - { en: "The Weighing of the Wands", lylan: "Lễ cân đũa phép", note: "Nghi thức kiểm định cổ truyền trước giải đấu Tam Pháp Thuật." }
+  - { en: "He asked calmly", lylan: "Cụ hỏi điềm tĩnh", note: "Tâm điểm đối chiếu T1 vs T4 nổi tiếng nhất loạt phim." }
+  - { en: "Quick-Quotes Quill", lylan: "Bút lông Tốc ký", note: "Công cụ bóp méo phỏng vấn thương hiệu của Rita Skeeter." }
+  - { en: "Furnunculus / Densaugeo", lylan: "Bùa mọc mụn nhọt / Bùa làm dài răng", note: "Hai lời nguyền học sinh xuất hiện lần đầu trong màn đối đầu trước hầm Độc dược." }
+  - { en: "Mykew Gregorovitch", lylan: "Gregorovitch", note: "Lần nhắc tên đầu tiên trong cả 7 tập (mỏ neo tới Đũa phép Cơm nguội ở Q7)." }
+b4_ch19_20_lylan_lexicon_highlights:
+  - { en: "The Hungarian Horntail", lylan: "Rồng Đuôi Gai Hungary", note: "Tên chuẩn theo mục lục bản dịch Lý Lan; loài hung dữ nhất trong 4 con rồng." }
+  - { en: "The First Task", lylan: "Bài thi đầu tiên", note: "Tên chuẩn mục lục Lý Lan (nhất quán với Bài thi thứ hai, Bài thi thứ ba)." }
+  - { en: "Conjunctivitis Curse", lylan: "Bùa Viêm kết mạc / Lời nguyền đau mắt", note: "Điểm yếu duy nhất của rồng (Sirius định chỉ Harry, Krum đã dùng thành công nhưng làm vỡ trứng thật)." }
+  - { en: "Accio Firebolt", lylan: "Accio Tia Chớp", note: "Lần ứng dụng thực chiến kinh điển nhất của Bùa Triệu tập." }
+  - { en: "Judges' scores (8-9-9-10-4)", lylan: "Tổng 40 điểm (đồng hạng nhất cùng Krum)", note: "Maxime 8, Crouch 9, Dumbledore 9, Bagman 10, Karkaroff 4." }
+
+b4_voiceprint_additions:
+  frank_bryce: { en_tokens: ["stiff leg", "war", "innocent", "face me like a man", "wizard?"], cadence: "cộc lốc ngang tàng kiểu cựu binh già vùng quê Anh, căm ghét kẻ phá phách nhưng cực kỳ quả cảm trước cái chết" }
+  voldemort_weak_gof: { en_tokens: ["Wormtail", "milk Nagini", "Bertha Jorkins", "faithful servant", "fool", "Muggle"], vn_dyad: "ta - ngươi/mi", cadence: "cao, lạnh buốt, kiểm soát thuộc hạ bằng sự khinh bỉ và đe dọa tính mạng thường trực" }
+  arthur_moral_line: { en_tokens: ["eclectic", "plug", "not funny", "Muggle-baiting", "say goodbye"], cadence: "từ háo hức ngây thơ trước công nghệ Muggle chuyển sang nghiêm nghị sắc bén ngay khi chạm ranh giới đạo đức bảo vệ người thường" }
+  fred_george_inventor: { en_tokens: ["invented them", "test them on", "brightly"], cadence: "tung hứng ăn ý, coi mọi tình huống nguy hiểm hoặc hỗn loạn là cơ hội kiểm nghiệm sản phẩm" }
+  amos_diggory: { en_tokens: ["Ced", "tell your grandchildren", "beat Harry Potter", "booming"], vn_dyad: "chú/bác - cháu/con", cadence: "hào sảng oang oang, tự hào quá mức về con trai tới mức vô tâm trước phản ứng ngại ngùng xung quanh" }
+  bill_and_charlie: { en_tokens: ["cool", "dragons", "fang earring", "duelling tables"], vn_dyad: "anh - em", cadence: "phóng khoáng thực tế kiểu anh lớn từng trải, thích chọc ghẹo tính đạo mạo của Percy" }
+  percy_ministry_rookie: { en_tokens: ["cauldron bottoms", "Mr. Crouch", "report", "scatterbrained", "top secret"], cadence: "trịnh trọng hành chính, lặp liên tục tên sếp và thuật ngữ công vụ để khẳng định vị thế" }
+  ludo_bagman: { en_tokens: ["Sonorus", "odds", "good lord", "slap the referee", "beaming"], vn_dyad: "tôi/chú - anh/mấy đứa", cadence: "hào sảng sôi nổi kiểu cựu vận động viên mê cá cược, dễ lỡ lời và thiếu thận trọng hành chính" }
+  barty_crouch_sr: { en_tokens: ["Weatherby", "strictly by the law", "details not finalized", "tea"], vn_dyad: "tôi - anh/ông (khô lạnh)", cadence: "cứng nhắc, câu ngắn cắt lời gọn ghẽ, tôn sùng quy tắc tuyệt đối và thờ ơ với danh tính cấp dưới" }
+  winky: { en_tokens: ["bad elf", "Master Crouch", "saving seat", "not proper", "squeaked"], vn_dyad: "Winky - cậu chủ/ngài", cadence: "run rẩy nước mắt, bảo thủ trung thành cực đoan với chủ nhân, đối lập hoàn toàn giọng giải phóng của Dobby" }
+  rita_skeeter_print: { en_tokens: ["scenes of terror", "humiliating", "rumours", "bodies", "incompetence"], cadence: "giật gân kịch tính hóa, trộn vài mảnh sự thật với bịa đặt ác ý để dẫn dắt dư luận" }
+  barty_crouch_sr_crisis: { en_tokens: ["clothes", "disobeyed", "clear out", "deathly pale"], cadence: "lạnh buốt tàn nhẫn khi che giấu nỗi kinh hoàng cá nhân dưới vỏ bọc kỷ luật sắt" }
+  amos_diggory_floo: { en_tokens: ["please-men", "dustbins", "stroke of luck", "Rita Skeeter"], cadence: "nhanh, sốt ruột hành chính, dễ tin vào định kiến 'Moody hoang tưởng'" }
+  dennis_and_colin: { en_tokens: ["brilliant", "cool", "wow", "fell in", "Giant Squid"], cadence: "cảm thán liên thanh, háo hức trước mọi hiện tượng kỳ dị kể cả hiểm nguy" }
+  mad_eye_imposter_intro: { en_tokens: ["wooden leg clunking", "electric blue eye", "hip flask"], cadence: "xuất hiện câm lạnh đầy uy áp trong Ch.12 (bắt đầu thoại dày và câu cửa miệng 'Constant vigilance!' từ Ch.13)" }
+  moody_imposter_class: { en_tokens: ["Constant Vigilance!", "back-shooting", "one-way ticket to Azkaban", "know your father of old"], vn_dyad: "ta/tôi - trò/cậu", cadence: "cộc cằn, gầm gừ thực chiến nhưng cực sắc bén tâm lý và có khả năng giả dịu dàng cực khéo khi cần thao túng" }
+  hermione_activist_spew: { en_tokens: ["S-P-E-W", "not spew", "two Sickles", "slave labour", "rights"], cadence: "nhiệt huyết cải cách, áp đặt mềm lên bạn thân bằng lý lẽ đạo đức không khoan nhượng" }
+  madame_maxime: { en_tokens: ["Dumbly-dorr", "single-malt", "my steeds", "French cadence"], vn_dyad: "tôi - ông/các trò", cadence: "kiêu kỳ quý phái kiểu Pháp, bảo vệ danh dự học viện và nhạy cảm về vóc dáng khổng lồ" }
+  igor_karkaroff: { en_tokens: ["dear old Hogwarts", "silky", "Viktor", "cold eyes"], vn_dyad: "tôi - ngài/Viktor", cadence: "ngọt ngào trơn tru ngoài miệng nhưng ánh mắt lạnh lẽo thực dụng, thiên vị trắng trợn học trò cưng Krum" }
+  fleur_delacour_intro: { en_tokens: ["ze bouillabaisse", "'ave finished wiz it", "silvery-blonde"], cadence: "âm vị tiếng Anh pha Pháp đặc trưng (th -> z, bỏ âm h đầu), tự tin sắc sảo pha vẻ chê nhẹ nước Anh lúc mới tới" }
+  rita_skeeter_live: { en_tokens: ["cozy", "broom cupboard", "glistening eyes", "tragic", "darling"], vn_dyad: "cô/tôi - cưng/Harry", cadence: "ngọt xớt dồn dập kiểu báo lá cải, giả đồng cảm để dẫn dụ câu nói có thể bóp méo" }
+  ollivander_formal: { en_tokens: ["rosewood", "Veela hair", "hornbeam", "Gregorovitch", "fine working order"], cadence: "nhẹ, kính cẩn chuyên môn, chấm dứt kiểm định bằng phép phun vật thể thẩm mỹ (hoa, khói, chim, rượu)" }
+  charlie_weasley_field: { en_tokens: ["nasty piece of work", "nesting mothers", "don't tell Mum", "brilliant flying"], vn_dyad: "anh - em / chú cháu", cadence: "thẳng thắn hào sảng kiểu chuyên gia thực địa làm việc quanh sinh vật dữ, không kiểu cách" }
+  karkaroff_biased_judge: { en_tokens: ["four", "injury deduction", "cold smile"], cadence: "ngụy biện điểm số dưới vỏ bọc khắt khe chuyên môn để thiên vị học trò Durmstrang" }
+
+b4_gof_index_sync:
+  - { ch: 1, shard: "b4_gof_ch01", title_en: "The Riddle House", title_vi: "Ngôi nhà Riddle", date: "Đêm ~1994-08-16/23 (hồi tưởng 1943)", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Riddle murders 1943", "Frank Bryce murdered", "Nagini debut", "Bertha Jorkins mention", "Faithful servant at Hogwarts hook"] }
+  - { ch: 2, shard: "b4_gof_ch02", title_en: "The Scar", title_vi: "Vết thẹo", date: "Sáng Thứ Bảy tháng 8/1994", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["200-mile scar vision", "Harry writes to Sirius as parental confidant", "Curse scars question"] }
+  - { ch: 3, shard: "b4_gof_ch03", title_en: "The Invitation", title_vi: "Thiệp mời", date: "~1994-08-16 sáng", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Dudley grapefruit diet", "PlayStation anachronism", "Stamp-covered letter", "Quidditch World Cup invite", "Pigwidgeon named"] }
+  - { ch: 4, shard: "b4_gof_ch04", title_en: "Back to the Burrow", title_vi: "Trở lại trang trại Hang Sóc", date: "~1994-08-17 12:00-17:00+", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Blocked electric fire blast", "Ton-Tongue Toffee (4ft purple tongue)", "Arthur Muggle-baiting reprimand", "Bill & Charlie Weasley first appearance"] }
+  - { ch: 5, shard: "b4_gof_ch05", title_en: "Weasleys' Wizard Wheezes", title_vi: "Mánh phù thủy nhà Weasley", date: "Chiều tối Chủ Nhật áp chót 08/1994", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Bill & Charlie debut", "WWW order forms burned / 3 O.W.L.s", "Percy cauldron report", "Ludo Bagman, Barty Crouch, Viktor Krum mentions", "Bertha Jorkins missing in Albania"] }
+  - { ch: 6, shard: "b4_gof_ch06", title_en: "The Portkey", title_vi: "Khóa cảng", date: "Sáng Thứ Hai áp chót 08/1994 (05:07)", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Apparition 17+ & Splinching", "Accio first cast", "100,000 wizards & 200 Portkeys logistics", "Amos Diggory debut", "Lovegood & Fawcett families mentioned", "Stoatshead Hill old boot Portkey"] }
+  - { ch: 7, shard: "b4_gof_ch07", title_en: "Bagman and Crouch", title_vi: "Bagman và Crouch", date: "Thứ Hai áp chót 08/1994 (sáng–chiều)", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Basil & Mr. Roberts (10x Obliviate/day)", "Perkins tent (Extension Charm)", "Archie floral nightdress", "Salem Witches' Institute", "Bode & Croaker (Unspeakables)", "Ludo Bagman & twin bet (37G 15S 3K)", "Barty Crouch Sr. (Weatherby) & Ali Bashir"] }
+  - { ch: 8, shard: "b4_gof_ch08", title_en: "The Quidditch World Cup", title_vi: "Cúp Quidditch thế giới", date: "Thứ Hai áp chót 08/1994 (tối)", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Omnioculars (10G)", "Top Box & Winky saving empty seat (hidden Crouch Jr.)", "Minister Oblansk & Malfoys (St Mungo's)", "Sonorus debut", "Veela vs Leprechauns", "Hassan Mostafa, Wronski Feint, Ireland 170-160 Bulgaria"] }
+  - { ch: 9, shard: "b4_gof_ch09", title_en: "The Dark Mark", title_vi: "Dấu hiệu đen", date: "Đêm sau Chung kết Cúp Thế giới (08/1994)", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Death Eaters debut", "Roberts family levitated", "Harry wand stolen", "Morsmordre / Stupefy / Ennervate(Rennervate) / Prior Incantato / Deletrius", "Winky dismissed with clothes"] }
+  - { ch: 10, shard: "b4_gof_ch10", title_en: "Mayhem at the Ministry", title_vi: "Hỗn loạn ở Bộ Pháp thuật", date: "Sáng Thứ Ba -> tối 1994-08-31", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Mr. Roberts 'Merry Christmas'", "Old rubber tire Portkey", "Rita Skeeter debut headline", "9-hand Weasley clock (Mortal Peril)", "Dress robes (Ron lace robes)"] }
+  - { ch: 11, shard: "b4_gof_ch11", title_en: "Aboard the Hogwarts Express", title_vi: "Trên tàu tốc hành Hogwarts", date: "1994-09-01 sáng–chiều", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Amos Diggory Floo head call", "Moody dustbins attack (real Moody kidnapped!)", "Auror term debut", "3 Muggle taxis", "Durmstrang & Beauxbatons introduced", "Ron smashes compartment glass"] }
+  - { ch: 12, shard: "b4_gof_ch12", title_en: "The Triwizard Tournament", title_vi: "Thi đấu Tam Pháp Thuật", date: "1994-09-01 tối", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Peeves water balloons", "Dennis Creevey & Giant Squid", "Natalie McDonald tribute", "New Sorting Hat song", "100+ Hogwarts house-elves & Hermione hunger strike", "Quidditch cancelled", "Mad-Eye Moody & hip flask", "Triwizard Tournament (1,000G, 17+ age limit)"] }
+  - { ch: 13, shard: "b4_gof_ch13", title_en: "Mad-Eye Moody", title_vi: "Moody Mắt Điên", date: "1994-09-02", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Bubotuber pus (petrol/acne)", "Blast-Ended Skrewts", "Astrology & Ron Uranus joke", "Arnold Weasley article", "Draco bounced as white ferret", "McGonagall transfiguration punishment ban"] }
+  - { ch: 14, shard: "b4_gof_ch14", title_en: "The Unforgivable Curses", title_vi: "Những lời nguyền không thể tha thứ", date: "Tuần đầu 09/1994 (Thứ Ba -> Thứ Năm)", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Neville 6th cauldron & horned toads", "Imperio / Crucio / Avada Kedavra demo", "Moody gifts Neville Mediterranean Water Plants book", "S.P.E.W. founded (2 Sickles)", "Sirius letter heading north"] }
+  - { ch: 15, shard: "b4_gof_ch15", title_en: "Beauxbatons and Durmstrang", title_vi: "Trường Beauxbatons và trường Durmstrang", date: "09/1994 -> Thứ Sáu 1994-10-30 18:00", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Harry fib letter to Sirius", "Imperius resistance training (4 tries)", "Co-ed Beauxbatons (Abraxan carriage & Madame Maxime)", "Durmstrang submarine ship (Karkaroff & Krum)", "Karkaroff tension with Moody"] }
+  - { ch: 16, shard: "b4_gof_ch16", title_en: "The Goblet of Fire", title_vi: "Chiếc Cốc Lửa", date: "1994-10-30 tối -> 1994-10-31 đêm", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Bouillabaisse & Fleur Delacour debut", "Binding magical contract & Age Line", "Twins / Fawcett / Summers white beards", "Hagrid dressed up for Maxime", "4 names drawn: Krum, Fleur, Cedric, Harry Potter"] }
+  - { ch: 17, shard: "b4_gof_ch17", title_en: "The Four Champions", title_vi: "Bốn nhà vô địch", date: "1994-10-31 khuya", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Dumbledore asked calmly (T1 vs T4)", "Crouch binding contract ruling", "Moody Confundus 4th school analysis", "Nov 24 First Task & exam exemption", "Harry-Ron friendship breakup"] }
+  - { ch: 18, shard: "b4_gof_ch18", title_en: "The Weighing of the Wands", title_vi: "Lễ cân đũa phép", date: "1994-11-01 -> giữa 11/1994", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Hermione toast & lake walk", "Potter Stinks badges", "Furnunculus/Densaugeo & Snape 'I see no difference'", "Rita Skeeter broom cupboard & Quick-Quotes Quill", "4 wands weighed & Gregorovitch debut", "Sirius Nov 22 1AM fireplace note"] }
+  - { ch: 19, shard: "b4_gof_ch19", title_en: "The Hungarian Horntail", title_vi: "Rồng Đuôi Gai Hungary", date: "Giữa–cuối 11/1994 (đêm trước 24/11)", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Moody eye sees through Cloak", "4 nesting mother dragons & Charlie Weasley", "Karkaroff spying", "Sirius fireplace intel (Karkaroff/Moody/Bertha)", "Harry throws badge at Ron"] }
+  - { ch: 20, shard: "b4_gof_ch20", title_en: "The First Task", title_vi: "Bài thi đầu tiên", date: "Thứ Hai -> Thứ Ba 1994-11-24", status: "BEAT_BY_BEAT_DEEP_FORENSIC", unlocks: ["Harry warns Cedric", "Moody Accio hint", "Overnight Accio practice", "4 dragon strategies", "Horntail defeated inside arena (never breaks chain)", "Scores 8-9-9-10-4 (40 pts, tied 1st)", "Harry-Ron reconciliation", "Golden Egg clue for Feb 24"] }
