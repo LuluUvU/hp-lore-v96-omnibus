@@ -5,3 +5,37 @@ format: "BOOK_DAY_BY_DAY_INDEX"
 source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES"]
 ---
 chapters: []
+
+b2_voiceprint_additions:
+  dobby:
+    en_tokens: ["sir", "Dobby (3rd person)", "bad Dobby", "iron his hands", "never ever", "plot"]
+    vn_dyad: "Dobby - cậu Harry Potter / Ngài"
+    cadence: "ngắt quãng hoảng loạn, phủ định kép, hành vi tự phạt chen giữa câu"
+  mafalda_hopkirk_letter:
+    register: "hành chính Bộ Pháp thuật Anh lạnh lùng, trích dẫn chính xác giờ phút và đạo luật"
+  arthur_weasley:
+    en_tokens: ["raids", "Muggles", "fascinating", "plugs", "escalators", "dear"]
+    vn_dyad: "bác/ba - con (thân mật); tôi - ông (đối đầu)"
+    cadence: "nhiệt tình tò mò khi nhắc công nghệ Muggle; lúng túng né vợ khi lách luật; bùng nổ ngắn dứt khoát khi bảo vệ danh dự gia đình"
+  molly_weasley:
+    en_tokens: ["beds empty", "car gone", "dear", "honestly"]
+    vn_dyad: "mẹ/bác - con (gắt khi lo con, cực dịu với Harry)"
+    cadence: "nhịp nhanh dồn khi quát lỗi nguy hiểm, ngắt quãng lo âu người mẹ"
+  lucius_malfoy:
+    en_tokens: ["prudent", "embarrassing", "disgrace", "Muggle", "Mr. Borgin"]
+    vn_dyad: "ta/tôi - ngươi/ông (lạnh lùng kiểu quý tộc)"
+    cadence: "chậm, trau chuốt, giấu đòn xúc phạm dưới giọng lịch sự giả tạo"
+  mr_borgin:
+    en_tokens: ["Mr. Malfoy", "sir", "if I may", "bowing"]
+    vn_dyad: "tôi - ngài (xu nịnh trước mặt, rít bực sau lưng)"
+    cadence: "dè chừng thương buôn, hai mặt rõ rệt khi khách bước ra khỏi cửa"
+  gilderoy_lockhart:
+    en_tokens: ["front page", "magical me", "dazzling", "free of charge", "fame"]
+    vn_dyad: "tôi/thầy - quý vị/các em/trò Harry"
+    cadence: "kịch nghệ sân khấu, luôn kéo máy ảnh và sự chú ý về bản thân, câu cảm thán khoa trương"
+    
+b2_cos_index_sync:
+  - { ch: 1, shard: "b2_cos_ch01", title_en: "The Worst Birthday", title_vi: "Sinh nhật buồn nhất", date: "1992-07-31", status: "ACADEMIC_VOICEPRINT", unlocks: ["magic word idiom", "Dursley cupboard lockup", "Mason dinner prep", "green eyes in hedge/bedroom"] }
+  - { ch: 2, shard: "b2_cos_ch02", title_en: "Dobby's Warning", title_vi: "Lời cảnh cáo của Dobby", date: "1992-07-31 ~20:00-21:30", status: "ACADEMIC_VOICEPRINT", unlocks: ["Dobby & house-elf slavery", "Intercepted letters", "Hover Charm 21:12", "Mafalda Hopkirk", "Window bars / Vernon learns magic ban"] }
+  - { ch: 3, shard: "b2_cos_ch03", title_en: "The Burrow", title_vi: "Trang trại Hang Sóc", date: "1992-08-03 -> 1992-08-04", status: "ACADEMIC_VOICEPRINT", unlocks: ["Ford Anglia rescue", "The Burrow & 1-hand clock", "Gnomes", "Arthur 9 raids", "Chudley Cannons & ghoul"] }
+  - { ch: 4, shard: "b2_cos_ch04", title_en: "At Flourish and Blotts", title_vi: "Phú quý và cơ hàn", date: "1992-08-05 -> 1992-08-19", status: "ACADEMIC_VOICEPRINT", unlocks: ["Lockhart 7-book list", "Floo Network typo (Diagonally)", "Borgin & Burkes (Vanishing Cabinet, Hand of Glory, Opal Necklace)", "Arthur vs Lucius fistfight", "Riddle diary planted"] }
