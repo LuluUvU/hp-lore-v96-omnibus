@@ -44,6 +44,10 @@ b2_voiceprint_additions:
   poppy_pomfrey: { en_tokens: ["incompetent", "overnight", "nasty taste"], cadence: "thẳng thắn dứt khoát kiểu y tá trưởng nghiêm khắc" }
   ernie_macmillan: { en_tokens: ["descendant", "pure-blood", "nine generations", "obviously"], cadence: "trịnh trọng đạo mạo, dễ kết luận theo tin đồn nhưng về sau chính trực" }
   sorting_hat: { en_tokens: ["still hold true", "greatness", "Slytherin"], cadence: "chậm rãi, nhắc lại tiềm năng ẩn sâu thay vì định kiến" }
+  tom_riddle_diary: { en_tokens: ["polite", "fifty years ago", "model student", "duty", "sympathetic"], cadence: "lịch thiệp mềm mỏng, câu văn mượt mà học thuật để dụ lòng tin" }
+  cornelius_fudge: { en_tokens: ["seen to be doing something", "pressure", "precaution", "regrettable"], cadence: "quan liêu né tránh, lặp lý do dư luận chính trị hơn sự thật" }
+  aragog: { en_tokens: ["Hagrid", "Mosag", "fresh meat", "never speak it", "sons and daughters"], cadence: "già nua chậm rãi, uy nghiêm cổ đại nhưng vô cảm trước con người" }
+  lockhart_unmasked: { en_tokens: ["fraud", "Memory Charm", "books wouldn't sell", "gone mad"], cadence: "rụng sạch vẻ lịch lãm quảng cáo, chuyển sang thực dụng trơ trẽn và tàn nhẫn tính toán" }
 
 b2_cos_index_sync:
   - { ch: 1, shard: "b2_cos_ch01", title_en: "The Worst Birthday", title_vi: "Sinh nhật buồn nhất", date: "1992-07-31", status: "ACADEMIC_VOICEPRINT", unlocks: ["magic word idiom", "Dursley cupboard lockup", "Mason dinner prep", "green eyes in hedge/bedroom"] }
@@ -58,6 +62,10 @@ b2_cos_index_sync:
   - { ch: 10, shard: "b2_cos_ch10", title_en: "The Rogue Bludger", title_vi: "Trái Bludger tai quái", date: "11/1992 -> 1992-11-08", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Moste Potente Potions", "Quidditch match 60-0 (150-60)", "Skele-Gro", "Dobby confession", "Colin Creevey petrified & melted film"] }
   - { ch: 11, shard: "b2_cos_ch11", title_en: "The Duelling Club", title_vi: "Câu lạc bộ đấu tay đôi", date: "1992-11-08 -> 1992-12-18", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Boomslang/Bicorn theft", "Expelliarmus", "Serpensortia", "Parselmouth reveal", "Justin & Nick petrified"] }
   - { ch: 12, shard: "b2_cos_ch12", title_en: "The Polyjuice Potion", title_vi: "Món thuốc đa dịch", date: "1992-12-18 -> 1992-12-25", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Sherbet lemon", "Fawkes Burning Day", "Dead rooster #2", "Slytherin password: Pure-blood", "Malfoy cleared of Heir suspicion", "Hermione half-cat"] }
+  - { ch: 13, shard: "b2_cos_ch13", title_en: "The Very Secret Diary", title_vi: "Cuốn nhật ký cực kỳ bí mật", date: "02/1993 -> 1993-02-14", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Riddle diary", "Aparecium", "Valentine dwarves", "Memory 1943-06-13", "Armando Dippet", "Hagrid framed"] }
+  - { ch: 14, shard: "b2_cos_ch14", title_en: "Cornelius Fudge", title_vi: "Cornelius Fudge", date: "03/1993 -> 1993-05-08", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Year 3 electives", "Diary stolen", "Hermione & Penelope petrified", "Cornelius Fudge debut", "Hagrid arrested", "Dumbledore suspended", "Follow the spiders"] }
+  - { ch: 15, shard: "b2_cos_ch15", title_en: "Aragog", title_vi: "Aragog", date: "~1993-05-24", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Ernie apology", "Aragog & Mosag", "Hagrid cleared", "Ford Anglia rescue", "Moaning Myrtle 1943 link"] }
+  - { ch: 16, shard: "b2_cos_ch16", title_en: "The Chamber of Secrets", title_vi: "Phòng chứa Bí mật", date: "1993-05-29", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Hermione PIPES paper", "Basilisk lore", "Ginny abducted", "Lockhart exposed", "Obliviate debut & cave-in"] }
 
 b2_ch05_06_lylan_lexicon_highlights:
   - { en: "The Whomping Willow", lylan: "Cây Liễu Roi", note: "Động từ hóa hình ảnh quất nhánh như roi da, ngắn gọn dễ nhớ." }
@@ -86,4 +94,16 @@ b2_ch11_12_lylan_lexicon_highlights:
   - { en: "Pure-blood", lylan: "Thuần chủng", note: "Vừa là khái niệm phân biệt huyết thống vừa là mật khẩu Slytherin năm 1992." }
   - { en: "Burning Day", lylan: "Ngày bốc cháy / tái sinh", note: "Chu kỳ sinh tồn của chim phượng hoàng Fawkes." }
   - { en: "Vipera Evanesca (T4 only)", lylan: "không đọc câu chú trong T1", note: "Ghi rõ khác biệt nguồn tránh trộn câu chú phim vào sách gốc." }
+b2_ch13_14_lylan_lexicon_highlights:
+  - { en: "The Very Secret Diary", lylan: "Cuốn nhật ký cực kỳ bí mật", note: "Giữ trọn sắc thái ngây thơ pha bí hiểm của đồ vật cá nhân tuổi học trò." }
+  - { en: "Aparecium", lylan: "Bùa hiện chữ", note: "Lần đầu xuất hiện toàn bộ loạt sách." }
+  - { en: "Lime-green bowler hat", lylan: "Mũ quả dưa xanh lá chanh / vôi", note: "Biểu tượng nhận diện tức thì của Cornelius Fudge từ Q2 tới Q6." }
+  - { en: "Order of Suspension", lylan: "Lệnh đình chỉ / Trát đình chỉ", note: "Từ ngữ hành chính xác lập thế cờ chính trị của Hội đồng Quản trị." }
+  - { en: "Follow the spiders", lylan: "Đi theo đàn nhện", note: "Mật lệnh ngụy trang chuyển tiếp thẳng sang chương 15 (Aragog)." }
+b2_ch15_16_lylan_lexicon_highlights:
+  - { en: "Basilisk", lylan: "Tử xà / Vua loài Rắn", note: "Tạo uy lực sát thương tức thì hơn cách dịch thuần miêu tả 'rắn khổng lồ'." }
+  - { en: "PIPES", lylan: "ỐNG NƯỚC", note: "Một chữ duy nhất giải quyết trọn bộ cơ chế di chuyển ẩn thân xuyên tường." }
+  - { en: "Obliviate (Memory Charm)", lylan: "Lú lẫn / Xóa trí nhớ (Obliviate)", note: "Lần đầu tiên câu thần chú trụ cột của thế giới HP xuất hiện trong văn bản." }
+  - { en: "Shed snakeskin (~20 feet)", lylan: "Tấm da rắn lột xác (~6 mét)", note: "Phân biệt chuẩn kích thước T1 (~20 ft) so với bản phim T4 (phóng lớn)." }
+  - { en: "Follow the butterflies (T4 only)", lylan: "không có trong T1", note: "Câu hài nổi tiếng được sáng tạo riêng cho bản điện ảnh 2002." }
 
