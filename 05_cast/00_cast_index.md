@@ -127,3 +127,57 @@ contains: "Bảng tăng trưởng thể chất Y1-Người lớn · Ma trận ch
 | `secondaries/c_sec_hogwarts_legacy_1890.md` | **T2 (`5 trục`)** | **21 FULL:** *Phineas Nigellus, Matilda Weasley, Fig, Sharp, Hecat, Garlick, Ronen, Shah, Howin, Onai, Kogawa, Moon, Sebastian & Anne Sallow, Ominis Gaunt, Poppy, Natsai, Amit, Sirona, Deek, Ranrok, Victor Rookwood, Harlow, 4 Keepers & Isidora* |
 | `secondaries/c_sec_hogwarts_mystery_1980.md` | **T2 (`5 trục`)** | **22 FULL:** `HM 1984–91` (*Penny, Merula, Rowan, Ben, Barnaby, Talbott, Chiara, Tulip, Badeea, Jacob, Rakepick, Peregrine*) & `MA 2008–12` (*Ivy, Daniel, Lottie, Robyn, Kevin, Cassandra, Colby/Fischer Frey, Astrid Cole*) |
 | `directories_db/` (`7/7` tệp FULL!) | **T3 (`DB`)** | **~500+ cá thể** (`98+` Thẻ Sô-cô-la Nhái · `57+` Bộ trưởng/Quan chức · Phả hệ Black/Malfoy/Potter/Weasley/Gaunt/Dumbledore/Lestrange · Đội hình Quidditch `1991–2014` · `100+` Tác giả/Dược sư/Nghệ nhân · Toàn bộ Muggle/Squib · Toàn bộ Gia tinh/Yêu tinh/Nhân mã/Bóng ma/Thú cưng). |
+
+---
+
+### VI. MA TRẬN NHẬN DIỆN GIỌNG NÓI (`Q1 VOICEPRINT`)
+
+| Nhân vật | Dấu hiệu từ vựng & chính tả (T1 — 1–3 từ) | Cặp xưng hô & sắc thái (Lý Lan VN) | Động từ dẫn thoại hay đi kèm (Diva-portal / T1) | Cấu trúc câu, nhịp & chiêu giao tiếp |
+| :--- | :--- | :--- | :--- | :--- |
+| Hagrid | yer, yeh, ter, ain't, o', an', fer, blimey, ruddy, Galloping Gorgons; lược âm h/g đầu–cuối từ (method Somerset / West Country) | ta/bác – con; gọi học trò là con/tụi con; khẩu ngữ Nam Bộ (coi, khoái, ờ, hả, thiệt) | boomed, grunted, barked, mumbled, sniffed, beamed | Câu trần thuật ấm áp, nhiều ngắt lửng khi lỡ miệng; hay lảng mắt/đổi đề tài khi chạm bí mật Dumbledore; khen sinh vật dữ bằng từ âu yếm. |
+| Draco Malfoy | our kind, wrong sort, riffraff, Potter, Weasley, Mudblood (từ Q2), my father, honestly, pathetic | tao – mày; gọi trống họ đối thủ; nhắc liên tục ba tao, đám tóc đỏ, đám tầm thường, bộ... hả, nha | drawled, sneered, snapped, spat, laughed coldly | Giọng kéo dài chán chường (drawl) khi giữ thế trên; chuyển sang câu ngắn cộc, gắt khi bị từ chối hoặc bóc mẽ; luôn mượn uy cha để kết câu. |
+| Hermione Granger | read, library, Hogwarts: A History, rules, expelled, honestly, obviously, properly, pronunciation markers (trọng âm) | tụi mình/mình – bồ; gọi giáo sư lễ phép; giọng chuẩn mực, ít tiếng lóng | said crisply, snapped, gasped, squeaked, corrected | Câu dài mạch lạc nhiều mệnh đề phụ (nguyên nhân – kết quả), dẫn nguồn sách cụ thể; khi hoảng loạn cực độ dễ lặp từ và quay về bản năng Muggle. |
+| Ron Weasley | bloody, blimey, mental, wicked, mate, git, rubbish, brilliant; hay nói ngắn kèm cảm thán đời thường | tụi mình/tui – bồ (với Harry/Hermione), mày – tao (với Malfoy); khẩu ngữ trẻ tự nhiên | groaned, muttered, yelled, spluttered, grinned | Câu ngắn bộc trực, hay dùng câu hỏi tu từ châm chọc để hạ nhiệt căng thẳng; giàu trực giác đời sống phù thủy (tuy nhiên dễ tự ti khi nhắc các anh trai). |
+| Harry Potter | scar, Malfoy, Snape, normal, thanks, fine, dunno; ít hoa mỹ, trực diện | tụi mình/mình – bồ (bạn), tao – mày (đối thủ), con – thầy/bác (lớn tuổi) | muttered, blurted, shouted, demanded, coolly | Ngắn gọn, đi thẳng vào mâu thuẫn; khi phản kháng kẻ bắt nạt dùng lối mỉa mai lạnh (coolly, understatement) kiểu Anh thay vì chửi bới dài dòng. |
+| Albus Dumbledore | alas, ah, indeed, curious, sherbet lemon, my dear boy, choices, music, adventure | ta – con/các con; gọi đầy đủ tên thân mật (Harry, giáo sư McGonagall) | said mildly, murmured, twinkled, smiled gently | Câu phức cân đối, nhịp thong thả; xen lối nói giảm nói tránh (understatement) và 1 chi tiết phi lý dí dỏm ngay giữa vấn đề sinh tử để né cảm xúc riêng. |
+| Minerva McGonagall | Potter, Miss Granger, nonsense, foolish, outrage, point(s), detention, expel, be quiet | cô/tôi – trò/con; gọi họ + chức danh (trò Potter, ông Wood) | said sharply, snapped, bristled, pursed lips, hissed (hiếm) | Câu mệnh lệnh sắc, nhịp nhanh, không dùng từ thừa; cực kỷ luật nhưng ẩn sự thiên vị thể thao rất ngắn khi nhắc Quidditch / Snape. |
+| Severus Snape | celebrity, fame, dunderheads, cheek, obvious, foolish wand-waving, bottle/brew/stopper, Silly, Potter | ta/tôi – trò; gọi trơ họ Potter (tuyệt đối không dùng tên riêng) | hissed, whispered, sneered, purred, silky, coldly | Rất ít gào thét trong lớp: hạ âm lượng xuống mức thì thầm bắt cả phòng im lặng; câu mở đầu mỉa mai bằng từ ngữ học thuật trau chuốt rồi giáng cú chốt lạnh buốt. |
+| Vernon Dursley | abnormal, rubbish, funny business, silence, boy, Grunnings, drills, motorbikes, ruddy | dượng – mày/nó; quát trổng tên cậu/thằng bé; lặp từ cấm | roared, bellowed, snapped, barked, purple-faced | Câu cụt đập nhịp mạnh khi tăng huyết áp; hay lặp lại danh từ 3 lần để tự trấn an mình còn kiểm soát; sụp sang nói lắp/lảm nhảm khi phép thuật vượt tầm hiểu biết. |
+| Petunia Dursley | freak, dratted, common, nasty, normal, Duddykins, Ickle, neighbors | dì – mày/nó (đối với Harry); âu yếm quá mức với Dudley | shrilled, snapped, whispered venomously, gasped | Hai cực giọng gắt: nựng con bằng từ láy trẻ con (Ickle Duddykins) vs. rít lạnh cay độc khi vô tình chạm ký ức về Lily. |
+| Quirrell (mặt nạ vs. thật ở Ch.17) | Mặt nạ: g-g-garlic, v-vampire, z-zombie, p-please. Thật: fool, bat, silly, Master, stupid, obvious | Mặt nạ: tôi/thầy – anh/em (run rẩy). Thật: ta – mi/mày (lạnh, trịch thượng) | Mặt nạ: stammered, whimpered, faltered. Thật: laughed coldly, sneered, snapped | Điểm phân biệt chí mạng Ch.17: biến mất 100 phần trăm dấu gạch ngang nói lắp trong tích tắc; cấu trúc câu lập tức đổi sang khẳng định ngạo mạn và giễu cợt. |
+| Lord Voldemort (Ch.17) | boy, fool, kill, liar, power, brave, parents, touch, seize | ta – mi / ngươi / thằng bé (gọi thẳng Harry Potter) | hissed, high cold voice, whispered, flatly | Câu cực ngắn, thiên về động từ mệnh lệnh và khẳng định tuyệt đối; mật độ âm xát s/z/th cao tạo sắc thái bò sát; tách rời hoàn toàn thiện–ác, chỉ vận hành quanh trục quyền lực. |
+| Argus Filch | my sweet, dungeon, chains, hanging, thumb, whip, sneaking, expelling | ta – tụi bay/mi; gọi mèo là cưng của ta | snarled, wheezed, hissed, gloated, panting | Hoài niệm quá khứ tàn bạo (đòn roi, xích hầm ngục); luôn đối thoại song song với con mèo Mrs. Norris như một cộng sự có trí khôn. |
+| Peeves | ickle firsties, tut tut, naughty, caughty, please, nothing, shan't, weasels | ta – mấy nhóc/ngươi | cackled, sang, shrieked, zoomed, blew raspberry | Vần điệu nội bộ nhại kiểu đồng dao (naughty–caughty); bẻ nghĩa từ ngữ logic theo kiểu chơi chữ trẻ con (ví dụ biến chữ nothing thành bẫy ngữ pháp). |
+| Garrick Ollivander | curious, indeed, supple, whippy, springy, bendy, swishy, inches, wand chooses | tôi/ta – cậu/con; nhớ chính xác thông số mọi cây đũa cũ | murmured, whispered, soft voice, silvery eyes | Câu chậm rãi ngắt dấu lửng nhiều lần; lặp dày đặc bộ tính từ xúc giác (gỗ, lõi, độ dẻo); kính cẩn khi nhắc vật phẩm phép thuật kể cả mặt hắc ám. |
+| Oliver Wood | Seeker, Bludger, Quaffle, Snitch, Charlie Weasley, kill/die, seven years, practice | anh/tôi – em/cậu (giọng đội trưởng) | beamed, barked, passionately, grimly | Nói nhanh thiên về sơ đồ chiến thuật và thành tích thua–thắng; hay ví von sinh tử cực đoan cho một trận đấu thể thao học đường. |
+
+---
+
+### VII. BÀI KIỂM THỬ CHE TÊN (`BLIND PAIR TEST`) — DỰA TRÊN TỪ KHÓA LÕI
+
+Dùng bảng này làm chuẩn kiểm soát lời thoại khi nhập vai (nếu bỏ tên nhân vật ở đầu câu mà không đoán ra cả người nói lẫn người nghe, lời thoại đó đã bị viết lệch giọng).
+
+| Tổ hợp từ khóa lõi (đã che tên) | Ngữ vực / Dấu câu | Ai nói với ai? | Vì sao nhận ra ngay không cần nhìn tên? |
+| :--- | :--- | :--- | :--- |
+| yer · mom's eyes · ter · budge up · puddin' | Sai chính tả có chủ ý, giảm h/g cuối từ | Hagrid → Harry (và Dudley) | Chỉ duy nhất Hagrid dùng chính tả phiên âm West Country kết hợp gọi thân mật Harry và mắng béo Dudley bằng từ đồ ăn. |
+| celebrity · fame · bezoar · cheek · minus one | Giọng trầm thì thầm, gọi trống họ | Snape → Harry (lớp năm 1) | Kết hợp từ mỉa mai học thuật (celebrity, fame), câu hỏi nguyên liệu dược (bezoar) và phạt điểm vì thái độ (cheek). |
+| our kind · wrong sort · my father · riffraff · red hair | Kéo dài, khinh khỉnh, nêu điều kiện | Draco Malfoy → Harry (liên hệ Ron) | Không nhân vật nào ở năm 1 ghép chung tiêu chuẩn giai cấp thuần chủng (our kind, wrong sort) với ngoại hình nhà Weasley. |
+| rules · library · obviously · expelled · worse | Dài, sắc gọn, nhấn ưu tiên ngược | Hermione → Harry và Ron | Chỉ Hermione đặt quy chế trường học (expelled) cao hơn rủi ro sinh mạng trực tiếp và gắn dẫn chứng từ sách vở. |
+| blimey · bloody · mental · nose · punch | Ngắn, thực dụng, tự giễu | Ron → Harry (nhắc Malfoy/Hermione) | Tổ hợp cảm thán đời thường Anh kết hợp giải pháp cơ bắp đơn giản khi quên phép. |
+| alas · sherbet lemon · socks · curious · dreams | Thong thả, pha phi lý nhẹ | Dumbledore → McGonagall hoặc Harry | Đan xen giữa câu triết lý về giấc mơ/tử sinh với chi tiết đời thường lạc quẻ (kẹo chanh, tất len). |
+| Ickle firsties · nothing · please · caughty | Gieo vần đôi, trêu ngươi | Peeves → Filch (hoặc năm nhất) | Cách nhại vần trẻ con và bẫy phủ định kép với chữ nothing chỉ xuất hiện duy nhất ở yêu tinh Peeves. |
+| stammer mất hoàn toàn · bat · fool · Master | Câu trơn tru, giễu cợt, đổi ngôi | Quirrell (mở mặt nạ) → Harry (Ch.17) | Biến mất dấu gạch nối nói lắp, chuyển ngay sang gọi Snape là bóng dơi và tôn Voldemort là chủ nhân. |
+| inches · dragon heartstring · curious · brother · terrible/great | Nhỏ nhẹ, ám ảnh, chấm lửng | Ollivander → Harry (Ch.05) | Bộ ba tính từ đo đạc kỹ nghệ đũa phép đi kèm thái độ khách quan lạnh gáy khi đánh giá kẻ ác. |
+
+```yaml
+b1_voiceprint_locks:
+  hagrid: { en_tokens: ["yer", "ter", "blimey", "ain't"], vn_dyad: "ta/bác - con", vn_dialect: "Nam Bộ mộc (coi, khoái, hả)" }
+  malfoy: { en_tokens: ["our kind", "wrong sort", "riffraff", "my father"], vn_dyad: "tao - mày", tone: "drawl -> snapped" }
+  snape: { en_tokens: ["celebrity", "dunderheads", "cheek", "obvious"], vn_dyad: "ta/tôi - trò (chỉ gọi họ)", volume: "whisper" }
+  dumbledore: { en_tokens: ["alas", "curious", "sherbet lemon", "socks"], vn_dyad: "ta - con", trope: "understatement + whimsy shield" }
+  hermione: { en_tokens: ["library", "obviously", "expelled"], vn_dyad: "mình/tụi mình - bồ", trope: "rule-logic vs panic slip" }
+  ron: { en_tokens: ["bloody", "mental", "mate", "git"], vn_dyad: "tụi mình/tui - bồ", trope: "dry street-level realism" }
+  quirrell_flip_ch17: { before: "stutter dashes + garlic/vampire excuses", after: "zero stutter + sneering fluent contempt" }
+  voldemort_ch17: { en_tokens: ["fool", "kill", "power", "liar"], vn_dyad: "ta - mi/ngươi", cadence: "short sibilant imperatives" }
+  peeves: { en_tokens: ["ickle", "caughty", "nothing/please"], trope: "nursery-rhyme taunt" }
+```
