@@ -65,6 +65,15 @@ b3_ch21_22_lylan_lexicon_highlights:
   - { en: "Alohomora (T1) vs Bombarda (T4)", lylan: "Alohomora (mở khóa êm ái)", note: "Tách biệt rõ chi tiết phim 2004 thêm bùa nổ Bombarda phá ngục." }
   - { en: "Life Debt", lylan: "Món nợ sinh mạng", note: "Mạch nhân quả cổ xưa kết nối thẳng tới cái chết của Pettigrew (Q7 Ch.23)." }
   - { en: "Prongs rode again", lylan: "Gạc Nai lại phi nước đại", note: "Ẩn dụ di sản người cha sống tiếp qua Thần Hộ mệnh của Harry." }
+| Từ / cụm gốc (EN) | Chuẩn Lý Lan (NXB Trẻ) | Chương | Ghi chú học thuật / sắc thái |
+| :--- | :--- | :---: | :--- |
+| Snape's Grudge | Mối ác cảm của thầy Snape | `Ch.14` | Sát nghĩa mục lục bản in Lý Lan (tránh nhầm sang *Mối hận* hay *Nỗi căm thù*). |
+| Magical recording | Bản ghi âm phép thuật | `Ch.14` | Lý lẽ ứng biến cực khéo của Lupin hạ cấp Bản đồ Đạo tặc xuống đồ chơi Zonko. |
+| The Quidditch Final | Chung kết Quidditch | `Ch.15` | Trận đấu bạo lực nhất thời học sinh (`230–20`, lỗi *Blagging* của Malfoy). |
+| Hopelessly Mundane | Tâm trí tầm thường đến vô vọng | `Ch.15` | Lời sỉ nhục làm Hermione lập tức bỏ học vĩnh viễn môn Tiên tri. |
+| Professor Trelawney's Prediction | Tiên đoán của Giáo sư Trelawney | `Ch.16` | Tên chương chuẩn mục lục Lý Lan (lời tiên tri thật thứ hai về Pettigrew). |
+| Swish and thud (axe) | Tiếng rìu vung soạt và bổ phịch | `Ch.16` | Đánh lừa thính giác cực khéo (thực chất Macnair chém hàng rào gỗ ở POA21). |
+| Cat, Rat and Dog | Mèo, chuột và chó | `Ch.17` | Ba loài đại diện ba chìa khóa sự thật: *Crookshanks*, *Pettigrew*, *Sirius Black*. |
 
 b3_voiceprint_additions:
   aunt_marge: { en_tokens: ["Ripper", "bad blood", "caning", "St. Brutus", "brandy", "barked"], vn_dyad: "cô/tao - mày", cadence: "ồm ồm quát tháo kiểu chủ trại chó, xen lời nịnh nọt giả tạo cho Dudley" }
@@ -101,8 +110,13 @@ b3_poa_index_sync:
   - { ch: 11, shard: "b3_poa_ch11", title_en: "The Firebolt", title_vi: "Tia Chớp", date: "1993-12-19 -> 1993-12-25", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Buckbeak hearing notice", "Anonymous Firebolt gift", "13 at table (hidden Pettigrew)", "McGonagall confiscates Firebolt", "Trio rift #1"] }
   - { ch: 12, shard: "b3_poa_ch12", title_en: "The Patronus", title_vi: "Thần Hộ mệnh", date: "1993-12-26 -> đầu 02/1994", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Expecto Patronum lessons", "James & Lily death dialogue", "Dementor's Kiss lore", "Firebolt returned", "Bloody sheets & Scabbers fakes death"] }
   - { ch: 13, shard: "b3_poa_ch13", title_en: "Gryffindor versus Ravenclaw", title_vi: "Gryffindor đấu với Ravenclaw", date: "1994-02-05 -> 06", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Cho Chang debut", "Gryffindor 230-30 Ravenclaw", "Fake Dementors (-50 Slytherin)", "First corporeal Patronus", "Sirius slashes Ron's curtains & Neville password list"] }
+  - { ch: "ch14.md", title_en: "Snape's Grudge", title_vi: "Mối ác cảm của thầy Snape", date: "06/02 -> 02/1994", status: "ACADEMIC_BEAT_TABLE_V2", gate: "KG_POA14_01" }
+  - { ch: "ch15.md", title_en: "The Quidditch Final", title_vi: "Chung kết Quidditch", date: "Cuối 02 -> đầu 05/1994", status: "ACADEMIC_BEAT_TABLE_V2", gate: "KG_POA15_01" }
+  - { ch: "ch16.md", title_en: "Professor Trelawney's Prediction", title_vi: "Tiên đoán của Giáo sư Trelawney", date: "Đầu 06 -> 1994-06-06 chiều", status: "ACADEMIC_BEAT_TABLE_V2", gate: "KG_POA16_01" }
+  - { ch: "ch17.md", title_en: "Cat, Rat and Dog", title_vi: "Mèo, chuột và chó", date: "Tối 1994-06-06", status: "ACADEMIC_BEAT_TABLE_V2", gate: "KG_POA17_01" }
   - { ch: 18, shard: "b3_poa_ch18", title_en: "Moony, Wormtail, Padfoot, and Prongs", title_vi: "Mơ Mộng Ngớ Ngẩn, Đuôi Trùn, Chân Nhồi Bông và Gạc Nai", date: "1994-06-06 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Wolfsbane Potion named", "Whomping Willow & Shrieking Shack origin", "Marauders 3-year Animagi backstory", "James-Snape life debt explained", "Snape uncloaks & Lupin forgot potion"] }
   - { ch: 19, shard: "b3_poa_ch19", title_en: "The Servant of Lord Voldemort", title_vi: "Đầy tớ của Chúa tể Voldemort", date: "1994-06-06 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Triple Expelliarmus on Snape", "Azkaban innocence escape & Crookshanks link", "Pettigrew unmasked", "Secret-Keeper switch", "Harry spares Pettigrew (Life Debt)", "Ferula & Mobilicorpus"] }
   - { ch: 20, shard: "b3_poa_ch20", title_en: "The Dementor's Kiss", title_vi: "Cái hôn của Giám ngục", date: "1994-06-06 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Sirius invites Harry to live together", "Full moon Lupin transforms", "Pettigrew escapes (Trelawney prophecy fulfilled)", "100 Dementors by Black Lake", "Under Dementor hood", "Mysterious silver Stag Patronus"] }
   - { ch: 21, shard: "b3_poa_ch21", title_en: "Hermione's Secret", title_vi: "Bí mật của Hermione", date: "1994-06-06 (23:55 <-> ~20:55)", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Time-Turner (3 turns / 3 hours)", "Buckbeak rescued", "Bootstrap Paradox Silver Stag", "Flitwick office Alohomora & Sirius escape"] }
   - { ch: 22, shard: "b3_poa_ch22", title_en: "Owl Post Again", title_vi: "Lại hộp thư cú", date: "1994-06-07 -> ~1994-06-18", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Snape breakdown", "Lupin resigns (returns Map & Cloak)", "Life Debt & Prongs explained", "Time-Turner returned", "Sirius letter + Pigwidgeon + Firebolt truth + Hogsmeade slip + World Cup hook"] }
+book_3_completeness: "ĐÃ ĐỦ SẠCH 22/22 CHƯƠNG QUYỂN 3!"
