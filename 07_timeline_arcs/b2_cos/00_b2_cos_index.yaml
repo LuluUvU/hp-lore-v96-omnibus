@@ -66,6 +66,8 @@ b2_cos_index_sync:
   - { ch: 14, shard: "b2_cos_ch14", title_en: "Cornelius Fudge", title_vi: "Cornelius Fudge", date: "03/1993 -> 1993-05-08", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Year 3 electives", "Diary stolen", "Hermione & Penelope petrified", "Cornelius Fudge debut", "Hagrid arrested", "Dumbledore suspended", "Follow the spiders"] }
   - { ch: 15, shard: "b2_cos_ch15", title_en: "Aragog", title_vi: "Aragog", date: "~1993-05-24", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Ernie apology", "Aragog & Mosag", "Hagrid cleared", "Ford Anglia rescue", "Moaning Myrtle 1943 link"] }
   - { ch: 16, shard: "b2_cos_ch16", title_en: "The Chamber of Secrets", title_vi: "Phòng chứa Bí mật", date: "1993-05-29", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Hermione PIPES paper", "Basilisk lore", "Ginny abducted", "Lockhart exposed", "Obliviate debut & cave-in"] }
+  - { ch: 17, shard: "b2_cos_ch17", title_en: "The Heir of Slytherin", title_vi: "Người kế vị của Slytherin", date: "1993-05-29 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Anagram Tom Riddle = Voldemort", "Fawkes & Sorting Hat", "Sword of Gryffindor", "Basilisk slain", "Diary destroyed"] }
+  - { ch: 18, shard: "b2_cos_ch18", title_en: "Dobby's Reward", title_vi: "Phần thưởng của Dobby", date: "1993-05-29 -> 06/1993", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["+400 points Gryffindor", "Choices vs abilities", "Dobby freed by sock", "Lucius dismissed", "Percy-Penelope revealed", "Hagrid 3AM return", "Dursley phone number"] }
 
 b2_ch05_06_lylan_lexicon_highlights:
   - { en: "The Whomping Willow", lylan: "Cây Liễu Roi", note: "Động từ hóa hình ảnh quất nhánh như roi da, ngắn gọn dễ nhớ." }
@@ -106,4 +108,9 @@ b2_ch15_16_lylan_lexicon_highlights:
   - { en: "Obliviate (Memory Charm)", lylan: "Lú lẫn / Xóa trí nhớ (Obliviate)", note: "Lần đầu tiên câu thần chú trụ cột của thế giới HP xuất hiện trong văn bản." }
   - { en: "Shed snakeskin (~20 feet)", lylan: "Tấm da rắn lột xác (~6 mét)", note: "Phân biệt chuẩn kích thước T1 (~20 ft) so với bản phim T4 (phóng lớn)." }
   - { en: "Follow the butterflies (T4 only)", lylan: "không có trong T1", note: "Câu hài nổi tiếng được sáng tạo riêng cho bản điện ảnh 2002." }
-
+b2_ch17_18_lylan_lexicon_highlights:
+  - { en: "TOM MARVOLO RIDDLE / I AM LORD VOLDEMORT", lylan: "Giữ nguyên tiếng Anh kèm chú thích nghĩa", note: "Phương án học thuật bảo toàn cấu trúc đảo chữ anagram nguyên bản." }
+  - { en: "Sword of Gryffindor", lylan: "Thanh gươm của Godric Gryffindor", note: "Chuôi bạc nạm hồng ngọc cỡ trứng chim." }
+  - { en: "Phoenix tears", lylan: "Nước mắt phượng hoàng", note: "Thuốc giải nọc độc Tử xà duy nhất xác nhận trong chính sử." }
+  - { en: "Choices vs Abilities", lylan: "Sự lựa chọn vs năng lực", note: "Chủ đề triết lý trung tâm của cả bộ truyện." }
+  - { en: "Avada... (T4 only)", lylan: "không có trong T1", note: "Diễn viên Jason Isaacs ứng tác riêng trên phim trường 2002." }
