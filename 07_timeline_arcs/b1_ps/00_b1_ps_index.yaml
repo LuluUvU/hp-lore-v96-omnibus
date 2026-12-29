@@ -6,7 +6,6 @@ source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES
 ---
 chapters: []
 
-```yaml
 - chapter: 3
   shard_id: "b1_ps_ch03"
   file: "ch03.md"
@@ -17,9 +16,7 @@ chapters: []
   core_beats: 5
   status: "FULL_FORENSIC"
   key_unlocks: ["KG_CH03_01..05", "Smeltings & Stonewall High", "Hogwarts letter design & 4-house seal", "Letter escalation 1->3->12->24->30-40->100", "Cokeworth / Railview Hotel", "Harry turns 11 (00:00)"]
-```
-
-```yaml
+ 
 - chapter: 4
   shard_id: "b1_ps_ch04"
   file: "ch04.md"
@@ -30,9 +27,7 @@ chapters: []
   core_beats: 6
   status: "FULL_FORENSIC"
   key_unlocks: ["KG_CH04_01..06", "Hagrid & pink umbrella", "Harry learns he is a wizard", "Chocolate cake (correct spelling)", "Petunia's resentment", "Voldemort name & Horcrux hint", "Dudley's pig tail", "Owl Post"]
-```
-
-```yaml
+ 
 - chapter: 5
   shard_id: "b1_ps_ch05"
   file: "ch05.md"
@@ -43,9 +38,7 @@ chapters: []
   core_beats: 7
   status: "FULL_FORENSIC"
   key_unlocks: ["KG_CH05_01..07", "Wizard currency (5K/16S/21G/7G)", "Brick code 3 up 2 across", "Quirrell no turban yet", "Vault 713 package", "Draco first meeting (unnamed)", "Hedwig", "Twin Cores (Holly/Yew)", "Platform 9 3/4 ticket"]
-```
-
-```yaml
+ 
 - chapter: 6
   shard_id: "b1_ps_ch06"
   file: "ch06.md"
@@ -56,9 +49,7 @@ chapters: []
   core_beats: 6
   status: "FULL_FORENSIC"
   key_unlocks: ["KG_CH06_01..06", "Hedwig name origin", "Weasley family intro", "Lee Jordan & tarantula", "Ron friendship + 11S 7K sweets", "9 Chocolate Frog cards (Flamel/Grindelwald/bowling)", "Hermione (NO Oculus Reparo!) & Neville/Trevor", "Draco 'wrong sort' rejection + Scabbers bites Goyle"]
-```
-
-```yaml
+ 
 - chapter: 7
   shard_id: "b1_ps_ch07"
   file: "ch07.md"
@@ -69,4 +60,34 @@ chapters: []
   core_beats: 7
   status: "FULL_FORENSIC"
   key_unlocks: ["KG_CH07_01..07", "22 named students Sorting order", "Not Slytherin", "Nitwit Blubber Oddment Tweak", "Nearly Headless Nick (45x) & Bloody Baron", "Quirrell turban + first scar pain red herring", "3rd floor right corridor ban", "Hoggy Warty Hogwarts", "Caput Draconis", "Quirrell turban dream"]
-```
+
+- chapter: 8
+  shard_id: "b1_ps_ch08"
+  file: "ch08.md"
+  title_en: "The Potions Master"
+  title_vi: "Bậc Thầy Độc Dược"
+  date_window: "1991-09-02 -> 1991-09-06"
+  primary_zones: ["Lâu đài Hogwarts (142 cầu thang, cửa Tầng 3)", "Các phòng học Năm 1", "Hầm ngục Độc dược", "Chòi Hagrid"]
+  core_beats: 6
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH08_01..06", "142 staircases & Peeves", "Filch & Mrs. Norris", "5 core teachers & Quirrell garlic excuse", "Snape 3 questions & -2 points", "Cure for Boils & Neville melting cauldron", "Fang & rock cakes", "Gringotts July 31 break-in clue"]
+
+- chapter: 9
+  shard_id: "b1_ps_ch09"
+  file: "ch09.md"
+  title_en: "The Midnight Duel"
+  title_vi: "Cuộc Đấu Tay Đôi Lúc Nửa Đêm"
+  date_window: "1991-09-10 -> 1991-09-12 23:30 -> 1991-09-13 ~00:15"
+  primary_zones: ["Tháp Gryffindor", "Bãi cỏ học bay", "Phòng học trống", "Phòng Cúp (Trophy Room)", "Hành lang Bùa chú", "Hành lang cấm Tầng 3 (Cửa sập & chó 3 đầu)"]
+  core_beats: 7
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH09_01..07", "Remembrall & West Ham poster", "Madam Hooch & flying lesson", "Harry youngest Seeker in a century (Oliver Wood)", "Gregory the Smarmy passage", "Alohomora first cast", "Three-headed dog (unnamed yet) + Trapdoor", "Password change: Pig snout", "Or worse, expelled"]
+
+- { ch: 10, shard: "b1_ps_ch10", title_en: "Hallowe'en", title_vi: "Lễ hội ma Halloween", dates: "1991-09-13 -> 1991-10-31", status: "ACADEMIC_ANALYTICAL", core_unlocks: ["Nimbus 2000", "Quidditch rules", "Wingardium Leviosa", "Mountain Troll", "Golden Trio"] }
+- { ch: 11, shard: "b1_ps_ch11", title_en: "Quidditch", title_vi: "Quidditch", dates: "1991-11-08 -> 1991-11-09", status: "ACADEMIC_ANALYTICAL", core_unlocks: ["Snape leg wound", "Gryffindor 170-60 Slytherin", "Bluebell flames", "Fluffy", "Nicolas Flamel (name)"] }
+- { ch: 12, shard: "b1_ps_ch12", title_en: "The Mirror of Erised", title_vi: "Tấm gương Ảo ảnh", dates: "1991-12-15 -> 1991-12-27", status: "ACADEMIC_ANALYTICAL", core_unlocks: ["Wooden flute", "Invisibility Cloak", "Mirror of Erised", "Dumbledore deflection"] }
+- { ch: 13, shard: "b1_ps_ch13", title_en: "Nicolas Flamel", title_vi: "Nicolas Flamel", dates: "Cuối 12/1991 -> 1992-02-22", status: "ACADEMIC_ANALYTICAL", core_unlocks: ["Nicolas & Perenelle Flamel", "Philosopher's Stone", "Leg-Locker Curse", "Gryffindor vs Hufflepuff (<5 min)", "Forest eavesdropping red herring"] }
+- { ch: 14, shard: "b1_ps_ch14", title_en: "Norbert the Norwegian Ridgeback", title_vi: "Trứng rồng đen", dates: "04/1992 -> ~1992-05-09", status: "ACADEMIC_ANALYTICAL", core_unlocks: ["1709 dragon ban", "Norwegian Ridgeback Norbert/Norberta", "7 defenders hint", "Charlie Weasley logistics", "Cloak left on Astronomy Tower"] }
+- { ch: 15, shard: "b1_ps_ch15", title_en: "The Forbidden Forest", title_vi: "Khu Rừng Cấm", dates: "~1992-05-10 -> ~1992-05-27", status: "ACADEMIC_ANALYTICAL", core_unlocks: ["Gryffindor -150 points", "Unicorn blood curse", "Centaurs Ronan/Bane/Firenze", "Voldemort hooded encounter", "Cloak silently returned"] }
+- { ch: 16, shard: "b1_ps_ch16", title_en: "Through the Trapdoor", title_vi: "Bẫy sập", dates: "Đầu 06/1992 (kết thúc ~04/06)", status: "DEEP_LITERARY_FORENSIC", core_unlocks: ["Anti-cheating quills", "Petrificus Totalus", "6 chambers under trapdoor", "Snape 7-bottle logic riddle"] }
+- { ch: 17, shard: "b1_ps_ch17", title_en: "The Man with Two Faces", title_vi: "Người hai mặt", dates: "~04/06 -> cuối 06/1992", status: "DEEP_LITERARY_FORENSIC", core_unlocks: ["Quirrell/Voldemort reveal", "Lily sacrifice protection", "Stone destroyed", "House Cup 482-472", "Hagrid photo album"] }
