@@ -11,8 +11,8 @@ chapters_30:
   - { ch: "ch02.md", title: "Spinner's End (Bàn xoay)", date: "Đầu 07/1996", zone: "Cokeworth", gate: "G_Y6_02 (Khế ước Bất khả bội)" }
   - { ch: "ch03.md", title: "Will and Won't (Muốn và không muốn)", date: "09–12/07/1996 (23:00)", zone: "Số 4 Privet Drive", gate: "Harry kế thừa Grimmauld & Kreacher" }
   - { ch: "ch04.md", title: "Horace Slughorn", date: "12–13/07/1996 (~00:00)", zone: "Budleigh Babberton -> Hang Sóc", gate: "G_Y6_01_S1 (tay đen Dumbledore)" }
-   - { ch: "ch05.md", title: "An Excess of Phlegm (Quá nhiều đờm)", date: "13/07/1996 (~01:00 -> trưa)", zone: "Hang Sóc", gate: "KG_HBP5_01..05 (Tonks, Arthur thăng chức, Fleur, Tiên tri, O.W.L. 10/11)" }
-   - { ch: "ch06.md", title: "Draco's Detour (Đường vòng của Draco)", date: "14/07 -> 03/08/1996", zone: "Hang Sóc, Hẻm Xéo & Hẻm Xoay", gate: "KG_HBP6_01..05 (Karkaroff/Florean/Ollivander, Đội trưởng, WWW #93, Borgin & Greyback)" }
+  - { ch: "ch05.md", title: "An Excess of Phlegm (Quá nhiều đờm)", date: "13/07/1996 (~01:00 -> trưa)", zone: "Hang Sóc", gate: "KG_HBP5_01..05 (Tonks, Arthur thăng chức, Fleur, Tiên tri, O.W.L. 10/11)" }
+  - { ch: "ch06.md", title: "Draco's Detour (Đường vòng của Draco)", date: "14/07 -> 03/08/1996", zone: "Hang Sóc, Hẻm Xéo & Hẻm Xoay", gate: "KG_HBP6_01..05 (Karkaroff/Florean/Ollivander, Đội trưởng, WWW #93, Borgin & Greyback)" }
   - { ch: "ch07.md", title: "The Slug Club (Câu lạc bộ Sên)", date: "01/09/1996", zone: "Sân ga 9¾ & Hogwarts Express", gate: "Draco giẫm gãy mũi Harry" }
   - { ch: "ch08.md", title: "Snape Victorious (Snape đắc thắng)", date: "Đêm 01/09/1996", zone: "Hogwarts", gate: "Snape lên dạy DADA" }
   - { ch: "ch09.md", title: "The Half-Blood Prince (Hoàng tử Lai)", date: "02/09/1996", zone: "Phòng 3C & Hầm Độc dược", gate: "G_Y6_03 (Nhận sách Hoàng tử Lai + Felix)" }
