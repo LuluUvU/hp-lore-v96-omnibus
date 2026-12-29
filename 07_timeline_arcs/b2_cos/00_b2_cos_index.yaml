@@ -33,9 +33,57 @@ b2_voiceprint_additions:
     en_tokens: ["front page", "magical me", "dazzling", "free of charge", "fame"]
     vn_dyad: "tôi/thầy - quý vị/các em/trò Harry"
     cadence: "kịch nghệ sân khấu, luôn kéo máy ảnh và sự chú ý về bản thân, câu cảm thán khoa trương"
-    
+  colin_creevey: { en_tokens: ["flash", "signed", "dad's a milkman", "brilliant"], cadence: "nói nhanh không kịp thở, nhiệt huyết thuần khiết" }
+  justin_finch_fletchley: { en_tokens: ["Eton", "Muggle-born", "down for"], cadence: "lịch thiệp, chuẩn mực học sinh tư thục Anh" }
+  pomona_sprout: { en_tokens: ["earmuffs", "Restorative Draught", "Mandrakes"], cadence: "mộc mạc, dứt khoát, thực tế nghề làm vườn" }
+  moaning_myrtle: { en_tokens: ["gloomy", "spots", "nobody cares", "sobbing"], cadence: "kéo dài rên rỉ, tự ái đột ngột bùng lên cao độ" }
+  sir_patrick: { en_tokens: ["Headless Hunt", "lads", "jolly", "boom"], cadence: "hào sảng ầm ĩ, cố ý hoặc vô ý phô sự vượt trội trước Nick" }
+  basilisk_voice: { en_tokens: ["rip", "tear", "kill", "blood", "hungry"], cadence: "ngắn, thì thầm lạnh rít, thiên về động từ bạo lực bản năng" }
+  professor_binns: { en_tokens: ["precise date uncertain", "nonsense", "myth", "Miss Grant"], cadence: "đều đều đơn điệu như băng ghi âm cũ, hay đọc sai họ học sinh" }
+  irma_pince: { en_tokens: ["note", "restricted", "suspicious"], cadence: "sắc gọn cảnh giác, bảo vệ sách như vật thiêng" }
+  poppy_pomfrey: { en_tokens: ["incompetent", "overnight", "nasty taste"], cadence: "thẳng thắn dứt khoát kiểu y tá trưởng nghiêm khắc" }
+  ernie_macmillan: { en_tokens: ["descendant", "pure-blood", "nine generations", "obviously"], cadence: "trịnh trọng đạo mạo, dễ kết luận theo tin đồn nhưng về sau chính trực" }
+  sorting_hat: { en_tokens: ["still hold true", "greatness", "Slytherin"], cadence: "chậm rãi, nhắc lại tiềm năng ẩn sâu thay vì định kiến" }
+
 b2_cos_index_sync:
   - { ch: 1, shard: "b2_cos_ch01", title_en: "The Worst Birthday", title_vi: "Sinh nhật buồn nhất", date: "1992-07-31", status: "ACADEMIC_VOICEPRINT", unlocks: ["magic word idiom", "Dursley cupboard lockup", "Mason dinner prep", "green eyes in hedge/bedroom"] }
   - { ch: 2, shard: "b2_cos_ch02", title_en: "Dobby's Warning", title_vi: "Lời cảnh cáo của Dobby", date: "1992-07-31 ~20:00-21:30", status: "ACADEMIC_VOICEPRINT", unlocks: ["Dobby & house-elf slavery", "Intercepted letters", "Hover Charm 21:12", "Mafalda Hopkirk", "Window bars / Vernon learns magic ban"] }
   - { ch: 3, shard: "b2_cos_ch03", title_en: "The Burrow", title_vi: "Trang trại Hang Sóc", date: "1992-08-03 -> 1992-08-04", status: "ACADEMIC_VOICEPRINT", unlocks: ["Ford Anglia rescue", "The Burrow & 1-hand clock", "Gnomes", "Arthur 9 raids", "Chudley Cannons & ghoul"] }
   - { ch: 4, shard: "b2_cos_ch04", title_en: "At Flourish and Blotts", title_vi: "Phú quý và cơ hàn", date: "1992-08-05 -> 1992-08-19", status: "ACADEMIC_VOICEPRINT", unlocks: ["Lockhart 7-book list", "Floo Network typo (Diagonally)", "Borgin & Burkes (Vanishing Cabinet, Hand of Glory, Opal Necklace)", "Arthur vs Lucius fistfight", "Riddle diary planted"] }
+  - { ch: 5, shard: "b2_cos_ch05", title_en: "The Whomping Willow", title_vi: "Cây Liễu Roi", date: "1992-09-01", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Ginny forgot diary", "7 Muggles saw Ford Anglia", "Ron wand snapped", "Snape/McGonagall authority boundary"] }
+  - { ch: 6, shard: "b2_cos_ch06", title_en: "Gilderoy Lockhart", title_vi: "Gilderoy Lockhart", date: "1992-09-02", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Howler", "Mandrake & Restorative Draught", "Justin Finch-Fletchley (Eton)", "Colin Creevey", "54-question quiz", "Cornish pixies"] }
+  - { ch: 7, shard: "b2_cos_ch07", title_en: "Mudbloods and Murmurs", title_vi: "Máu bùn và những tiếng thì thầm", date: "1992-09-05", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Nimbus 2001", "Mudblood slur", "Slug curse backfire", "T. M. Riddle trophy", "First wall murmur"] }
+  - { ch: 8, shard: "b2_cos_ch08", title_en: "The Deathday Party", title_vi: "Tiệc Tử nhật", date: "10/1992 -> 1992-10-31", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Pepperup Potion", "Vanishing Cabinet broken by Peeves", "Filch = Squib / Kwikspell", "Moaning Myrtle debut", "Sir Patrick", "Mrs. Norris petrified & water clue"] }
+  - { ch: 9, shard: "b2_cos_ch09", title_en: "The Writing on the Wall", title_vi: "Thông điệp trên tường", date: "1992-10-31 -> ~1992-11-04", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Chamber legend (Binns)", "Spiders fleeing clue", "Water from Myrtle's bathroom", "Polyjuice Potion plan"] }
+  - { ch: 10, shard: "b2_cos_ch10", title_en: "The Rogue Bludger", title_vi: "Trái Bludger tai quái", date: "11/1992 -> 1992-11-08", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Moste Potente Potions", "Quidditch match 60-0 (150-60)", "Skele-Gro", "Dobby confession", "Colin Creevey petrified & melted film"] }
+  - { ch: 11, shard: "b2_cos_ch11", title_en: "The Duelling Club", title_vi: "Câu lạc bộ đấu tay đôi", date: "1992-11-08 -> 1992-12-18", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Boomslang/Bicorn theft", "Expelliarmus", "Serpensortia", "Parselmouth reveal", "Justin & Nick petrified"] }
+  - { ch: 12, shard: "b2_cos_ch12", title_en: "The Polyjuice Potion", title_vi: "Món thuốc đa dịch", date: "1992-12-18 -> 1992-12-25", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Sherbet lemon", "Fawkes Burning Day", "Dead rooster #2", "Slytherin password: Pure-blood", "Malfoy cleared of Heir suspicion", "Hermione half-cat"] }
+
+b2_ch05_06_lylan_lexicon_highlights:
+  - { en: "The Whomping Willow", lylan: "Cây Liễu Roi", note: "Động từ hóa hình ảnh quất nhánh như roi da, ngắn gọn dễ nhớ." }
+  - { en: "Howler", lylan: "Thư Sấm", note: "Chuyển nghĩa xuất sắc từ âm rít/gào sang uy lực sấm sét — thành thuật ngữ cố định trong cộng đồng HP VN." }
+  - { en: "Evening Prophet", lylan: "Nhật báo Buổi Chiều", note: "Đối xứng hoàn hảo với Nhật báo Tiên tri (Daily Prophet)." }
+  - { en: "Spellotape", lylan: "Băng dính phép thuật / Spellotape", note: "Chơi chữ nhại hãng Sellotape ngoài đời ở Anh." }
+  - { en: "Dr. Filibuster's Fabulous Wet-Start, No-Heat Fireworks", lylan: "Pháo hoa ướt không nóng của bác sĩ Filibuster", note: "Giữ trọn độ dài phóng đại hài hước kiểu quảng cáo." }
+  - { en: "Cornish pixies", lylan: "Yêu tinh xứ Cornwall", note: "Phân biệt rõ với quỷ khổng lồ (troll), ma lùn vườn rau (gnome) và gia tinh (house-elf)." }
+  - { en: "Freezing Charm (T1) vs Immobilus (T4)", lylan: "Bùa Đông cứng", note: "Ghi chú tách nguồn để tránh trộn lời chú phim vào sách gốc." }
+b2_ch07_08_lylan_lexicon_highlights:
+  - { en: "Mudblood", lylan: "Máu bùn", note: "Tạo hiệu ứng sốc tức thì về sắc thái sỉ nhục huyết thống, không làm mềm thành từ lịch sự." }
+  - { en: "Murmurs", lylan: "Những tiếng thì thầm", note: "Gợi âm thanh râm ran khó định vị trong khe tường, giữ đúng không khí trinh thám kinh dị." }
+  - { en: "Squib", lylan: "Á phù thủy", note: "Cấu tạo từ Hán Việt xuất sắc (tiền tố Á = cận/thiếu toàn vẹn), tách biệt rạch ròi với Muggle." }
+  - { en: "Deathday Party", lylan: "Tiệc Tử nhật", note: "Đối lập trang trọng-hài hước với sinh nhật (birthday), tôn đậm phong thái quý tộc cổ của Nick." }
+  - { en: "Moaning Myrtle", lylan: "Myrtle Khóc nhè", note: "Giữ âm điệu trẻ con, phiền toái và dễ thương hại của bóng ma thiếu nữ." }
+  - { en: "Vanishing Cabinet", lylan: "Tủ Biến Mất", note: "Đạo cụ xuyên suốt Q2 -> Q5 -> Q6." }
+b2_ch09_10_lylan_lexicon_highlights:
+  - { en: "The Writing on the Wall", lylan: "Thông điệp trên tường", note: "Bản dịch chuẩn NXB Trẻ chọn Thông điệp thay vì Dòng chữ, nhấn mạnh tính cảnh báo có chủ đích." }
+  - { en: "The Rogue Bludger", lylan: "Trái Bludger tai quái", note: "Tính từ tai quái sắc thái tinh nghịch hiểm độc, hợp nhịp truyện hơn từ nổi loạn." }
+  - { en: "Polyjuice Potion", lylan: "Món thuốc đa dịch / Thuốc Đa dịch", note: "Món thuốc dịch chuyển hình dạng xuyên suốt cả bảy tập." }
+  - { en: "Skele-Gro", lylan: "Thuốc mọc xương", note: "Giữ gọn công dụng trực quan, đối chiếu về sau với di sản dòng họ Potter." }
+  - { en: "Brackium Emendo (T4 only)", lylan: "không đọc câu chú trong T1", note: "Phân biệt rõ câu chú Latin bổ sung ở bản phim 2002." }
+b2_ch11_12_lylan_lexicon_highlights:
+  - { en: "Parseltongue / Parselmouth", lylan: "Xà ngữ / Xà khẩu", note: "Cặp từ Hán Việt cực chuẩn, tách rạch ròi giữa ngôn ngữ (ngữ) và người nói (khẩu)." }
+  - { en: "Expelliarmus", lylan: "Bùa Giải trừ Vũ khí", note: "Chiêu thức đặc trưng xuyên suốt của Harry Potter." }
+  - { en: "Pure-blood", lylan: "Thuần chủng", note: "Vừa là khái niệm phân biệt huyết thống vừa là mật khẩu Slytherin năm 1992." }
+  - { en: "Burning Day", lylan: "Ngày bốc cháy / tái sinh", note: "Chu kỳ sinh tồn của chim phượng hoàng Fawkes." }
+  - { en: "Vipera Evanesca (T4 only)", lylan: "không đọc câu chú trong T1", note: "Ghi rõ khác biệt nguồn tránh trộn câu chú phim vào sách gốc." }
+
