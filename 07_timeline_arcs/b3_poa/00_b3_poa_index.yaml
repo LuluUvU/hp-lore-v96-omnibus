@@ -5,3 +5,104 @@ format: "BOOK_DAY_BY_DAY_INDEX"
 source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES"]
 ---
 chapters: []
+
+b3_ch01_02_lylan_lexicon_highlights:
+  - { en: "Owl Post", lylan: "Hộp thư cú", note: "Tạo nhịp mở đầu và khép lại vòng tròn đối xứng (Ch.22: Lại hộp thư cú)." }
+  - { en: "Aunt Marge's Big Mistake", lylan: "Sai lầm lớn của cô Marge (bản khác: dì Marge)", note: "Tách đúng vai vế chị gái của dượng Vernon." }
+  - { en: "Curse-Breaker", lylan: "Phá nguyền / Chuyên viên phá lời nguyền", note: "Giới thiệu nghề nghiệp nguy hiểm đầu tiên tại Gringotts Ai Cập (Bill Weasley)." }
+  - { en: "The Monster Book of Monsters", lylan: "Quái thư của Quái vật", note: "Đạo cụ trung tâm nối thẳng tới tiết học của Hagrid ở Ch.06." }
+  - { en: "Pocket Sneakoscope", lylan: "Kính dò lén bỏ túi", note: "Thiết bị dò Hắc ám đầu tiên xuất hiện trong toàn bộ 7 quyển." }
+  - { en: "Lumos Maxima (T4 only)", lylan: "không có trong T1", note: "Nguyên tác T1 Harry dùng đèn pin thường (torch) để tránh vi phạm The Trace." }
+b3_ch03_04_lylan_lexicon_highlights:
+  - { en: "The Knight Bus", lylan: "Chuyến xe đò Hiệp sĩ", note: "Chơi chữ đồng âm tiếng Anh Knight / Night (hiệp sĩ / ban đêm) — tiếng Việt ưu tiên giữ nghĩa Hiệp sĩ bảo hộ." }
+  - { en: "The Leaky Cauldron", lylan: "Quán Cái Vạc Lủng", note: "Từ Nam Bộ 'lủng' (thủng/rò) giữ nét cũ kỹ dân dã gần với nguyên gốc 'leaky'." }
+  - { en: "Firebolt", lylan: "Tia Chớp", note: "Mẫu chổi đua xuất sắc nhất thế giới phù thủy thời điểm 1993." }
+  - { en: "Rat Tonic", lylan: "Thuốc bổ chuột", note: "Lọ thuốc màu đỏ nhỏ cho Scabbers ở Magical Menagerie." }
+  - { en: "Bighead Boy", lylan: "Đầu to / Thằng nhóc tự đại", note: "Màn phá chữ huy hiệu Head Boy cực duyên của cặp song sinh." }
+  - { en: "Shrunken Head (T4 only)", lylan: "không có trong T1", note: "Cái đầu teo hài hước trên xe buýt được bổ sung riêng cho bản phim 2004." }
+b3_ch05_06_lylan_lexicon_highlights:
+  - { en: "Dementor", lylan: "Giám ngục Azkaban", note: "Tạo uy lực thị giác và sắc thái rùng rợn ngay trong tên gọi, thay vì dịch sát gốc 'kẻ gây điên'." }
+  - { en: "Hippogriff", lylan: "Bằng mã", note: "Từ ghép Hán Việt cực chuẩn (Bằng = chim đại bàng lớn + Mã = ngựa), truyền tải đúng hình thái sinh vật thần thoại." }
+  - { en: "Animagus", lylan: "Hóa thú sư", note: "Ngắn gọn, chuẩn xác về năng lực biến hình động vật có ý thức." }
+  - { en: "The Grim", lylan: "Thần Chết / Con chó Grim", note: "Giữ sức nặng điềm báo tử theo văn hóa dân gian Anh." }
+  - { en: "Fortuna Major", lylan: "Fortuna Major (giữ nguyên Latin)", note: "Mật khẩu Tháp Gryffindor mang nghĩa 'Vận may lớn' (trớ trêu với năm học nhiều biến cố)." }
+  - { en: "Double Trouble (T4 only)", lylan: "không có trong T1", note: "Bài hợp xướng lấy lời từ vở Macbeth do bản phim 2004 sáng tạo riêng." }
+b3_ch07_08_lylan_lexicon_highlights:
+  - { en: "The Boggart in the Wardrobe", lylan: "Ông Kẹ trong tủ áo", note: "Chuyển hóa thành công hình tượng dân gian Anh (Boggart) sang Ông Kẹ quen thuộc trong tâm thức trẻ em Việt." }
+  - { en: "Flight of the Fat Lady", lylan: "Chuyến bay của Bà Béo", note: "Ghi chú dịch thuật: nghĩa gốc 'flight' trong ngữ cảnh này là 'cuộc bỏ chạy/tháo chạy'." }
+  - { en: "Waddiwasi", lylan: "Waddiwasi (giữ nguyên âm gốc)", note: "Thần chú bắn vật nhỏ — lần xuất hiện duy nhất toàn series." }
+  - { en: "Riddikulus", lylan: "Riddikulus (giữ nguyên âm gốc)", note: "Chơi chữ từ ridiculous (lố bịch/buồn cười)." }
+  - { en: "Shrinking Solution", lylan: "Thuốc Teo nhỏ", note: "Màu xanh lá axit khi đạt chuẩn, chuyển cam khi sai công thức." }
+  - { en: "Grindylow / Red Cap / Kappa", lylan: "Tiểu thủy quái / Mũ Đỏ / Thủy quái Kappa", note: "Lưu ý chi tiết sai địa lý nhỏ trong nguyên tác: Lupin nhầm Kappa ở Mông Cổ thay vì Nhật Bản." }
+b3_ch09_10_lylan_lexicon_highlights:
+  - { en: "Grim Defeat", lylan: "Chiến bại ảm đạm", note: "Chơi chữ kép tiếng Anh giữa 'grim' (thảm hại) và sinh vật điềm báo tử The Grim." }
+  - { en: "The Marauder's Map", lylan: "Tấm bản đồ đạo tặc", note: "Cách dùng từ Hán Việt 'đạo tặc' mang sắc thái tinh quái phóng khoáng rất đặc trưng của nhóm bốn bạn học." }
+  - { en: "Fidelius Charm / Secret-Keeper", lylan: "Bùa Trung tín / Người giữ bí mật", note: "Thuật ngữ ma thuật cốt lõi tái xuất ở Q5 (Grimmauld Place) và Q7 (Shell Cottage / Hang Sóc)." }
+  - { en: "Butterbeer", lylan: "Bia bơ", note: "Đồ uống biểu tượng ấm áp nhất làng Hogsmeade." }
+  - { en: "Dissendium", lylan: "Dissendium (giữ nguyên Latin)", note: "Câu chú mở bướu lưng tượng Phù thủy Một mắt." }
+  - { en: "Insufferable know-it-all", lylan: "Kẻ biết tuốt khó chịu / không chịu nổi", note: "Lời mắng cay nghiệt nhất của Snape nhắm vào Hermione trong toàn bộ series." }
+b3_ch11_12_lylan_lexicon_highlights:
+  - { en: "The Patronus / Expecto Patronum", lylan: "Thần Hộ mệnh / Expecto Patronum", note: "Chuyển dịch trang trọng mang sắc thái bảo hộ tinh thần, kết hợp giữ nguyên câu chú Latin gốc." }
+  - { en: "Dementor's Kiss", lylan: "Nụ hôn của Giám ngục", note: "Hình ảnh đối lập lạnh gáy giữa cử chỉ thân mật (nụ hôn) và hành vi rút cạn linh hồn." }
+  - { en: "The Grim (đối chiếu Lý Lan)", lylan: "Cái Hung", note: "Bổ sung đính chính trực tiếp từ văn bản dịch Lý Lan (bên cạnh cách quen gọi Thần Chết/Chó Grim)." }
+  - { en: "Riddikulus (đối chiếu Lý Lan)", lylan: "Kì cà kì cục (câu chú gốc Riddikulus)", note: "Ghi nhận cách Việt hóa vần điệu hài hước của bản dịch cũ/NXB Trẻ." }
+  - { en: "Committee for the Disposal of Dangerous Creatures", lylan: "Ủy ban Bài trừ Sinh vật Nguy hiểm", note: "Thuật ngữ pháp chế Bộ Pháp thuật tái sử dụng xuyên suốt tới Q4–Q5." }
+b3_ch13_18_lylan_lexicon_highlights:
+  - { en: "Moony, Wormtail, Padfoot, and Prongs", lylan: "Mơ Mộng Ngớ Ngẩn, Đuôi Trùn, Chân Nhồi Bông và Gạc Nai", note: "Cụm biệt danh bất hủ của bốn phù thủy lập Bản đồ Đạo tặc." }
+  - { en: "Wolfsbane Potion", lylan: "Thuốc Bả sói", note: "Lần đầu tiên được nêu tên chính thức trong nguyên tác (tái dùng xuyên suốt Q3–Q6)." }
+  - { en: "Unregistered Animagi", lylan: "Hóa thú sư bất hợp pháp", note: "Phân biệt với 7 Hóa thú sư đăng ký chính thức tại Bộ Pháp thuật (Ch.06)." }
+  - { en: "Corporeal Patronus", lylan: "Thần Hộ mệnh hữu hình", note: "Harry phóng lần đầu vào bốn học sinh Slytherin giả Giám ngục ở Ch.13." }
+  - { en: "Life debt / Prank", lylan: "Món nợ cứu mạng / Trò đùa chết người", note: "Đóng vòng lặp nhân quả giữa James Potter và Severus Snape từ Q1 Ch.17." }
+b3_ch19_20_lylan_lexicon_highlights:
+  - { en: "The Servant of Lord Voldemort", lylan: "Đầy tớ của Chúa tể Voldemort", note: "Khớp chính xác mục lục NXB Trẻ; giữ sắc thái hạ thấp nô lệ của Pettigrew." }
+  - { en: "The Dementor's Kiss", lylan: "Cái hôn của Giám ngục", note: "Đính chính bản in Lý Lan dùng 'Cái hôn' (không phải 'Nụ hôn' như bản dịch mạng) — gợi cảm giác thô lạnh, vô hồn hơn." }
+  - { en: "Ferula", lylan: "Ferula (bùa băng nẹp xương)", note: "Lần đầu xuất hiện qua tay Remus Lupin." }
+  - { en: "Mobilicorpus", lylan: "Mobilicorpus (bùa nâng di chuyển thân thể)", note: "Lupin niệm nâng Snape; Sirius điều khiển va đầu lên trần hầm." }
+  - { en: "Silver Stag", lylan: "Con Hươu bạc / Gạc Nai", note: "Nối thẳng di sản Prongs của James Potter sang Thần Hộ mệnh của Harry." }
+b3_ch21_22_lylan_lexicon_highlights:
+  - { en: "Hermione's Secret / Time-Turner", lylan: "Bí mật của Hermione / Xoay Thời gian", note: "Cơ chế đồng hồ cát khép kín 1 dòng thời gian (khác hẳn mẫu đa dòng thời gian ở Q8)." }
+  - { en: "Owl Post Again", lylan: "Lại hộp thư cú", note: "Khép vòng tròn đối xứng với tựa đề Ch.01 (Hộp thư cú)." }
+  - { en: "Alohomora (T1) vs Bombarda (T4)", lylan: "Alohomora (mở khóa êm ái)", note: "Tách biệt rõ chi tiết phim 2004 thêm bùa nổ Bombarda phá ngục." }
+  - { en: "Life Debt", lylan: "Món nợ sinh mạng", note: "Mạch nhân quả cổ xưa kết nối thẳng tới cái chết của Pettigrew (Q7 Ch.23)." }
+  - { en: "Prongs rode again", lylan: "Gạc Nai lại phi nước đại", note: "Ẩn dụ di sản người cha sống tiếp qua Thần Hộ mệnh của Harry." }
+
+b3_voiceprint_additions:
+  aunt_marge: { en_tokens: ["Ripper", "bad blood", "caning", "St. Brutus", "brandy", "barked"], vn_dyad: "cô/tao - mày", cadence: "ồm ồm quát tháo kiểu chủ trại chó, xen lời nịnh nọt giả tạo cho Dudley" }
+  bill_weasley_context: { role: "Phá nguyền tại Gringotts Ai Cập (mới nhắc tên qua thư Ron)" }
+  stan_shunpike: { en_tokens: ["wotcha", "'Arry", "bleedin'", "di'n't", "barking mad"], cadence: "phương ngữ Cockney bình dân, hụt âm h đầu/cuối từ, hào hứng hóng chuyện giật gân" }
+  ernie_prang: { en_tokens: ["Ern", "Abergavenny", "hold tight"], cadence: "già nua cộc lốc, thiếu kiên nhẫn nhưng cứng tay lái phép thuật" }
+  remus_lupin: { en_tokens: ["eat it'll help", "quietly", "calmly", "Dementor"], vn_dyad: "thầy - con/các em", cadence: "trầm ấm điềm đạm, giải thích sư phạm rõ ràng không áp đặt, giấu kín tổn thương sau vẻ nhã nhặn" }
+  sybill_trelawney: { en_tokens: ["Inner Eye", "misty", "omen", "my dear", "gravely"], vn_dyad: "cô - con/trò", cadence: "kéo dài mờ ảo kiểu kịch sân khấu, thích đặt câu hỏi đe dọa và dự báo tai ương bất ngờ" }
+  sir_cadogan: { en_tokens: ["knaves", "dogs", "duel", "onward", "bold"], vn_dyad: "ta - các ngươi/kẻ hèn", cadence: "ngôn từ hiệp sĩ Trung cổ cường điệu, hăng máu hài hước nhưng hào hiệp" }
+  lavender_brown: { en_tokens: ["Binky", "Professor Trelawney", "sobbing", "predicted"], cadence: "nhạy cảm, dễ tin vào điềm báo cảm tính, phản ứng mạnh trước thái độ khô khan của Hermione" }
+  fat_lady_traumatized: { en_tokens: ["slashed", "password", "Argyllshire", "terrible"], cadence: "run rẩy hoảng loạn, mất hẳn vẻ điệu đà trang trọng thường ngày" }
+  madam_rosmerta: { en_tokens: ["Butterbeer", "curvy", "gossip", "dears"], cadence: "duyên dáng hoạt bát kiểu chủ quán rượu làng quê Anh, nắm rõ mọi tin đồn địa phương" }
+  cedric_diggory_intro: { en_tokens: ["fair and square", "rematch", "quiet"], cadence: "điềm đạm thượng võ, không ồn ào phô trương" }
+  oliver_wood_obsessive: { en_tokens: ["Snitch first", "throws him off", "last chance", "Cup"], cadence: "nói gấp gáp bất chấp lý lẽ an toàn, đặt chiến thắng Quidditch lên trên mọi yếu tố khác" }
+  lupin_mentor: { en_tokens: ["positive force", "Dementor's Kiss", "worse than death", "happiest memory"], cadence: "giảng giải tâm lý sâu sắc, giọng trầm ấm giàu trải nghiệm đau thương nhưng kiểm soát chặt cảm xúc" }
+  sirius_black_shack: { en_tokens: ["twelve years", "waiting", "served him right", "kill him", "finish it"], cadence: "khàn đục dồn nén sau 12 năm ngục tối, nóng nảy bốc đồng nhưng rõ ràng sự trung thành tuyệt đối với James" }
+  snape_unhinged_ch18: { en_tokens: ["vengeance", "sweet", "forgot your potion", "Dementors"], cadence: "mất lớp vỏ thì thầm lạnh buốt thường ngày, bộc phát hả hê cay độc khi thấy hai kẻ thù thời học sinh sa lưới" }
+  peter_pettigrew_exposed: { en_tokens: ["squeaked", "what was there to gain", "forced me", "mercy", "James would have"], vn_dyad: "chú/tôi - con/mấy đứa (hèn hạ van lạy)", cadence: "nhanh, the thé nức nở, đảo chiều đổ lỗi liên tục để bám víu bất kỳ ai còn mềm lòng" }
+  sirius_godfather_soft: { en_tokens: ["different home", "understand if you don't", "free"], vn_dyad: "chú - con", cadence: "chậm lại, ngập ngừng xúc động, bỏ sạch cơn giận ngục tù khi nói chuyện về tương lai với Harry" }
+  sirius_letter_voice: { en_tokens: ["thirteen birthdays", "godfather", "Crookshanks", "keep in touch"], vn_dyad: "chú - con", cadence: "ân cần bù đắp, thực tế và mang nét tinh quái phóng khoáng khi ký giấy Hogsmeade" }
+  dumbledore_cryptic_ch21: { en_tokens: ["more time", "three turns", "two places at once", "good luck"], cadence: "nói ngắn có trọng âm rõ từng tọa độ, ẩn sự tinh ranh lách luật sau phong thái điềm tĩnh" }
+
+b3_poa_index_sync:
+  - { ch: 1, shard: "b3_poa_ch01", title_en: "Owl Post", title_vi: "Hộp thư cú", date: "1993-07-30 -> 1993-07-31 ~01:00", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Wendelin the Weird", "Ron telephone call", "700 Galleons & Egypt photo", "Sneakoscope", "Broomcare kit", "Monster Book", "Hogsmeade slip"] }
+  - { ch: 2, shard: "b3_poa_ch02", title_en: "Aunt Marge's Big Mistake", title_vi: "Sai lầm lớn của cô Marge", date: "1993-07-31 -> 1993-08-06", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Muggle TV Black warning", "St. Brutus cover", "Ripper & Colonel Fubster", "Aunt Marge inflated", "Harry flees Privet Drive"] }
+  - { ch: 3, shard: "b3_poa_ch03", title_en: "The Knight Bus", title_vi: "Chuyến xe đò Hiệp sĩ", date: "1993-08-06 đêm -> 1993-08-07 sáng", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Black dog Magnolia Crescent", "Knight Bus 11/13/15S", "Stan Shunpike & Ernie Prang", "Neville alias", "Fudge Room 11"] }
+  - { ch: 4, shard: "b3_poa_ch04", title_en: "The Leaky Cauldron", title_vi: "Quán Cái Vạc Lủng", date: "1993-08-07 -> 1993-08-31", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Florean Fortescue free sundaes", "Firebolt debut", "Magical Menagerie & Crookshanks", "Bighead Boy", "Arthur-Molly argument & oath"] }
+  - { ch: 5, shard: "b3_poa_ch05", title_en: "The Dementor", title_vi: "Giám ngục Azkaban", date: "1993-09-01", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Remus Lupin debut", "Dementor & chocolate remedy", "Woman screaming memory", "Hermione private McGonagall meeting (Time-Turner)", "Kettleburn retires / Hagrid CoMC", "Fortuna Major"] }
+  - { ch: 6, shard: "b3_poa_ch06", title_en: "Talons and Tea Leaves", title_vi: "Móng vuốt và lá trà", date: "1993-09-02", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Hermione 9AM triple-booked timetable", "Sir Cadogan", "Sybill Trelawney & The Grim", "Animagus lore (7 registered)", "Hippogriff Buckbeak & Draco slashed"] }
+  - { ch: 7, shard: "b3_poa_ch07", title_en: "The Boggart in the Wardrobe", title_vi: "Ông Kẹ trong tủ áo", date: "1993-09-09", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Shrinking Solution", "Waddiwasi", "Boggart & Riddikulus", "5 student fears + Lupin silvery orb (moon) -> cockroach"] }
+  - { ch: 8, shard: "b3_poa_ch08", title_en: "Flight of the Fat Lady", title_vi: "Chuyến bay của Bà Béo", date: "10/1993 -> 1993-10-31", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Red Caps/Kappa/Grindylow", "Binky Oct 16", "Wolfsbane smoking goblet (unnamed)", "Hogsmeade shops", "Fat Lady slashed by Black", "Great Hall sleepover & Sir Cadogan"] }
+  - { ch: 9, shard: "b3_poa_ch09", title_en: "Grim Defeat", title_vi: "Chiến bại ảm đạm", date: "1993-11-01 -> 1993-11-06", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Cedric Diggory debut", "Page 394 Werewolves", "Kappa Japan correction", "Impervius", "100 Dementors & 50ft fall", "Nimbus 2000 destroyed"] }
+  - { ch: 10, shard: "b3_poa_ch10", title_en: "The Marauder's Map", title_vi: "Tấm bản đồ đạo tặc", date: "11/1993 -> 1993-12-18", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Marauder's Map & 7 passages", "Dissendium", "Honeydukes & Three Broomsticks", "Butterbeer", "Fidelius Charm & Secret-Keeper", "Sirius = Godfather & Pettigrew finger"] }
+  - { ch: 11, shard: "b3_poa_ch11", title_en: "The Firebolt", title_vi: "Tia Chớp", date: "1993-12-19 -> 1993-12-25", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Buckbeak hearing notice", "Anonymous Firebolt gift", "13 at table (hidden Pettigrew)", "McGonagall confiscates Firebolt", "Trio rift #1"] }
+  - { ch: 12, shard: "b3_poa_ch12", title_en: "The Patronus", title_vi: "Thần Hộ mệnh", date: "1993-12-26 -> đầu 02/1994", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Expecto Patronum lessons", "James & Lily death dialogue", "Dementor's Kiss lore", "Firebolt returned", "Bloody sheets & Scabbers fakes death"] }
+  - { ch: 13, shard: "b3_poa_ch13", title_en: "Gryffindor versus Ravenclaw", title_vi: "Gryffindor đấu với Ravenclaw", date: "1994-02-05 -> 06", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Cho Chang debut", "Gryffindor 230-30 Ravenclaw", "Fake Dementors (-50 Slytherin)", "First corporeal Patronus", "Sirius slashes Ron's curtains & Neville password list"] }
+  - { ch: 18, shard: "b3_poa_ch18", title_en: "Moony, Wormtail, Padfoot, and Prongs", title_vi: "Mơ Mộng Ngớ Ngẩn, Đuôi Trùn, Chân Nhồi Bông và Gạc Nai", date: "1994-06-06 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Wolfsbane Potion named", "Whomping Willow & Shrieking Shack origin", "Marauders 3-year Animagi backstory", "James-Snape life debt explained", "Snape uncloaks & Lupin forgot potion"] }
+  - { ch: 19, shard: "b3_poa_ch19", title_en: "The Servant of Lord Voldemort", title_vi: "Đầy tớ của Chúa tể Voldemort", date: "1994-06-06 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Triple Expelliarmus on Snape", "Azkaban innocence escape & Crookshanks link", "Pettigrew unmasked", "Secret-Keeper switch", "Harry spares Pettigrew (Life Debt)", "Ferula & Mobilicorpus"] }
+  - { ch: 20, shard: "b3_poa_ch20", title_en: "The Dementor's Kiss", title_vi: "Cái hôn của Giám ngục", date: "1994-06-06 đêm", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Sirius invites Harry to live together", "Full moon Lupin transforms", "Pettigrew escapes (Trelawney prophecy fulfilled)", "100 Dementors by Black Lake", "Under Dementor hood", "Mysterious silver Stag Patronus"] }
+  - { ch: 21, shard: "b3_poa_ch21", title_en: "Hermione's Secret", title_vi: "Bí mật của Hermione", date: "1994-06-06 (23:55 <-> ~20:55)", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Time-Turner (3 turns / 3 hours)", "Buckbeak rescued", "Bootstrap Paradox Silver Stag", "Flitwick office Alohomora & Sirius escape"] }
+  - { ch: 22, shard: "b3_poa_ch22", title_en: "Owl Post Again", title_vi: "Lại hộp thư cú", date: "1994-06-07 -> ~1994-06-18", status: "ACADEMIC_LEXICON_VOICEPRINT", unlocks: ["Snape breakdown", "Lupin resigns (returns Map & Cloak)", "Life Debt & Prongs explained", "Time-Turner returned", "Sirius letter + Pigwidgeon + Firebolt truth + Hogsmeade slip + World Cup hook"] }
