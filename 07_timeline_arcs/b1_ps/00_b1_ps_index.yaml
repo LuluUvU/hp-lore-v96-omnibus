@@ -5,3 +5,68 @@ format: "BOOK_DAY_BY_DAY_INDEX"
 source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES"]
 ---
 chapters: []
+
+```yaml
+- chapter: 3
+  shard_id: "b1_ps_ch03"
+  file: "ch03.md"
+  title_en: "The Letters from No One"
+  title_vi: "Những Lá Thư Từ Hư Vô"
+  date_window: "1991-07-24 -> 1991-07-31 00:00 (lệch 1 ngày lịch thực tế)"
+  primary_zones: ["Số 4 Privet Drive", "Railview Hotel Room 17 (Cokeworth)", "Túp lều trên tảng đá giữa biển"]
+  core_beats: 5
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH03_01..05", "Smeltings & Stonewall High", "Hogwarts letter design & 4-house seal", "Letter escalation 1->3->12->24->30-40->100", "Cokeworth / Railview Hotel", "Harry turns 11 (00:00)"]
+```
+
+```yaml
+- chapter: 4
+  shard_id: "b1_ps_ch04"
+  file: "ch04.md"
+  title_en: "The Keeper of the Keys"
+  title_vi: "Người Giữ Khóa"
+  date_window: "1991-07-31 00:00 -> ~01:15"
+  primary_zones: ["Túp lều trên tảng đá giữa biển"]
+  core_beats: 6
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH04_01..06", "Hagrid & pink umbrella", "Harry learns he is a wizard", "Chocolate cake (correct spelling)", "Petunia's resentment", "Voldemort name & Horcrux hint", "Dudley's pig tail", "Owl Post"]
+```
+
+```yaml
+- chapter: 5
+  shard_id: "b1_ps_ch05"
+  file: "ch05.md"
+  title_en: "Diagon Alley"
+  title_vi: "Hẻm Xéo"
+  date_window: "1991-07-31 ~06:00 -> ~17:00"
+  primary_zones: ["Túp lều đảo đá", "Tàu điện ngầm London", "Cái Vạc Lủng", "Hẻm Xéo", "Gringotts (Hầm 687/713)", "Madam Malkin's", "Ollivanders", "Ga Paddington"]
+  core_beats: 7
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH05_01..07", "Wizard currency (5K/16S/21G/7G)", "Brick code 3 up 2 across", "Quirrell no turban yet", "Vault 713 package", "Draco first meeting (unnamed)", "Hedwig", "Twin Cores (Holly/Yew)", "Platform 9 3/4 ticket"]
+```
+
+```yaml
+- chapter: 6
+  shard_id: "b1_ps_ch06"
+  file: "ch06.md"
+  title_en: "The Journey from Platform Nine and Three-Quarters"
+  title_vi: "Hành Trình Từ Sân Ga 9¾"
+  date_window: "1991-08-01 -> 1991-09-01 ~19:30"
+  primary_zones: ["Số 4 Privet Drive", "Ga King's Cross (Sân ga 9 3/4)", "Tàu Hogwarts Express", "Ga Hogsmeade"]
+  core_beats: 6
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH06_01..06", "Hedwig name origin", "Weasley family intro", "Lee Jordan & tarantula", "Ron friendship + 11S 7K sweets", "9 Chocolate Frog cards (Flamel/Grindelwald/bowling)", "Hermione (NO Oculus Reparo!) & Neville/Trevor", "Draco 'wrong sort' rejection + Scabbers bites Goyle"]
+```
+
+```yaml
+- chapter: 7
+  shard_id: "b1_ps_ch07"
+  file: "ch07.md"
+  title_en: "The Sorting Hat"
+  title_vi: "Chiếc Nón Phân Loại"
+  date_window: "1991-09-01 ~19:30 -> ~23:30"
+  primary_zones: ["Hồ Đen & Bến thuyền", "Đại Sảnh Đường", "Tháp Gryffindor (Phòng sinh hoạt chung & Phòng ngủ nam Năm 1)"]
+  core_beats: 7
+  status: "FULL_FORENSIC"
+  key_unlocks: ["KG_CH07_01..07", "22 named students Sorting order", "Not Slytherin", "Nitwit Blubber Oddment Tweak", "Nearly Headless Nick (45x) & Bloody Baron", "Quirrell turban + first scar pain red herring", "3rd floor right corridor ban", "Hoggy Warty Hogwarts", "Caput Draconis", "Quirrell turban dream"]
+```
