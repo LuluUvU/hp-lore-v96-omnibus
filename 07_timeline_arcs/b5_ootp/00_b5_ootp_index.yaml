@@ -19,6 +19,9 @@ calendar_notes:
   - "Ch.31-36: Tuần thi O.W.L. 1996-06-10 -> 1996-06-20 (đêm 19/06 đánh úp Hagrid & 4 tia Stupefy ngực McGonagall; 20/06 trận Sở Bí Mật — lưu ý Pottermore cũ từng ghi nhầm 18/06/1996)."
   - "Biến thể tên bản dịch VN: Ch.04 ebook gõ nhầm 'Grimmault' (chuẩn Grimmauld); Ch.18 'Quân đoàn Dumbledore' / 'Đoàn quân Dumbledore'; Ch.34 'Sở Cơ mật' / 'Sở Bí Mật'; Ch.35 'Đằng sau bức màn' / 'Bên kia bức màn'."
 ---
+   - { ch: "ch17.md", title: "Educational Decree Number Twenty-Four (Đạo luật giáo dục số Hai mươi Bốn)", date: "08 -> 09/10/1995", zone: "Hồ Đen, Tháp Gryf, Phòng GV, Hầm Độc dược", gate: "KG_OP17_01 (Đạo luật #24 cấm >=3 người & Quidditch, cầu trượt ký túc nữ, Hedwig rách cánh/Grubbly-Plank, Neville lao đánh Malfoy vụ St. Mungo, tay Umbridge thò lò sưởi bắt Sirius)" }
+   - { ch: "ch18.md", title: "Dumbledore's Army (Đoàn quân Dumbledore)", date: "10 -> 11/10/1995", zone: "Lớp Bùa chú, Sân Quidditch, Tầng 7, Phòng Yêu Cầu", gate: "KG_OP18_01 (Silencio, Quidditch mở lại, cảm nhận tâm trạng Voldemort, Dobby đội tháp mũ len chỉ Phòng Yêu Cầu / Barnabas Điên Rồ, Ginny đặt tên D.A., buổi tập Expelliarmus đầu tiên)" }
+
 chapters:
   - ch: 1
     shard: "b5_ootp_ch01"
@@ -437,3 +440,4 @@ chapters:
     key_beats: "Daily Prophet thừa nhận Voldemort trở lại, Lucius vào Azkaban, Giám ngục nổi loạn, Dumbledore phục chức; Peeves cầm gậy đi bộ McGonagall rượt đuổi Umbridge; Harry tìm thấy & đập vỡ Gương Hai Chiều dưới đáy rương; hỏi Nick Suýt Mất Đầu xác nhận Sirius 'đã đi tiếp'; Luna chữa lành nỗi mất mát; Flitwick giữ góc Đầm lầy tưởng niệm; 6 bạn D.A. biến nhóm Malfoy thành ốc sên; Hội Phượng hoàng răn đe dượng Vernon tại ga King's Cross."
     knowledge_gate: "KG_OP38_01 (Mở màn Chiến tranh II, vỡ Gương Hai Chiều -> DH23, xác nhận Sirius không hóa ma)"
     t4_diff: "Cắt Peeves-McGonagall, Gương Hai Chiều, Nick, góc Đầm lầy, tàu ốc sên & màn dọa dượng Vernon."
+
