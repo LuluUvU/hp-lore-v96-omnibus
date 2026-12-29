@@ -19,6 +19,8 @@ calendar_notes:
   - "Ch.31-36: Tuần thi O.W.L. 1996-06-10 -> 1996-06-20 (đêm 19/06 đánh úp Hagrid & 4 tia Stupefy ngực McGonagall; 20/06 trận Sở Bí Mật — lưu ý Pottermore cũ từng ghi nhầm 18/06/1996)."
   - "Biến thể tên bản dịch VN: Ch.04 ebook gõ nhầm 'Grimmault' (chuẩn Grimmauld); Ch.18 'Quân đoàn Dumbledore' / 'Đoàn quân Dumbledore'; Ch.34 'Sở Cơ mật' / 'Sở Bí Mật'; Ch.35 'Đằng sau bức màn' / 'Bên kia bức màn'."
 ---
+   - { ch: "ch15.md", title: "The Hogwarts High Inquisitor (Thanh tra tối cao trường Hogwarts)", date: "09 -> 11+/09/1995", zone: "Đại Sảnh, 4 lớp học, VP Umbridge, Tháp Gryf", gate: "KG_OP15_01 (Sắc lệnh #23, thanh tra Binns/Snape/Trelawney/McGonagall 39 năm, Bút máu lần 2, Murtlap Essence, Hermione đề xuất lập lớp DADA)" }
+   - { ch: "ch16.md", title: "In the Hog's Head (Trong quán Đầu Heo)", date: "Cuối 09 -> 07/10/1995", zone: "Hogsmeade, Quán Đầu Heo", gate: "KG_OP16_01 (Quán Đầu Heo mùi dê/Aberforth ẩn, Willy Widdershins & Mundungus, 28 người sáng lập, giấy ký tên bùa SNEAK, Ginny–Michael Corner)" }
    - { ch: "ch17.md", title: "Educational Decree Number Twenty-Four (Đạo luật giáo dục số Hai mươi Bốn)", date: "08 -> 09/10/1995", zone: "Hồ Đen, Tháp Gryf, Phòng GV, Hầm Độc dược", gate: "KG_OP17_01 (Đạo luật #24 cấm >=3 người & Quidditch, cầu trượt ký túc nữ, Hedwig rách cánh/Grubbly-Plank, Neville lao đánh Malfoy vụ St. Mungo, tay Umbridge thò lò sưởi bắt Sirius)" }
    - { ch: "ch18.md", title: "Dumbledore's Army (Đoàn quân Dumbledore)", date: "10 -> 11/10/1995", zone: "Lớp Bùa chú, Sân Quidditch, Tầng 7, Phòng Yêu Cầu", gate: "KG_OP18_01 (Silencio, Quidditch mở lại, cảm nhận tâm trạng Voldemort, Dobby đội tháp mũ len chỉ Phòng Yêu Cầu / Barnabas Điên Rồ, Ginny đặt tên D.A., buổi tập Expelliarmus đầu tiên)" }
 
