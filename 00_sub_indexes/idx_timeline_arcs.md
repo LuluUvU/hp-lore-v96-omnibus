@@ -31,3 +31,5 @@ triggers: ["niên biểu", "chương", "Beat Card", "lời thoại", "cánh bư�
 | **Q5 · Hội Phượng hoàng** | `1995–1996` | `07_timeline_arcs/b5_ootp/00_b5_ootp_index.yaml` | `07_timeline_arcs/b5_ootp/ch01.md` → `ch38.md` *(38 ch.)* |
 | **Q6 · Hoàng tử Lai** | `1996–1997` | `07_timeline_arcs/b6_hbp/00_b6_hbp_index.yaml` | `07_timeline_arcs/b6_hbp/ch01.md` → `ch30.md` *(30 ch.)* |
 | **Q7 · Bảo bối Tử thần** | `1997–1998` | `07_timeline_arcs/b7_dh/00_b7_dh_index.yaml` | `07_timeline_arcs/b7_dh/ch01.md` → `ch36.md` + `ch37_epilogue.md` *(37 tệp)* |
+   | 07_timeline_arcs/b7_dh/00_b7_dh_index.yaml | FULL (36 chương + Vĩ thanh + 2 đề từ Aeschylus & William Penn). |
+   | 07_timeline_arcs/b7_dh/ch01.md -> ch37.md | FULL chuẩn học thuật 4 tầng + Từ khóa Lý Lan + Dấu vân tay thoại (che tên nhận người). |
