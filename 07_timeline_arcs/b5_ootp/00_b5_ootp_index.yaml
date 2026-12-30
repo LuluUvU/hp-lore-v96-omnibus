@@ -4,45 +4,23 @@ scope: "ON_DEMAND"
 format: "BOOK_DAY_BY_DAY_INDEX"
 book: "Harry Potter and the Order of the Phoenix (Harry Potter và Hội Phượng Hoàng)"
 school_year: "1995-1996 (Năm học thứ năm)"
-translator_vn: "Lý Lan (NXB Trẻ)"
+translator_vn: "Lý Lan (NXB Trẻ, đăng kỳ 2003, in sách 2004-2005)"
 source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES"]
-completeness: "38/38 chapters indexed"
+completeness: "38/38 chapters indexed · 26/38 BEAT_BY_BEAT_FULL (ch03-04, ch15-38) · 12/38 INDEXED (ch01-02, ch05-14)"
 folder_alias_note: "Khớp cả cây thư mục b5_ootp/ lẫn b5_op/ (chỉ đổi tiền tố đường dẫn nếu repo đặt tên b5_op/)."
-t5_hbo_status: "Chưa sản xuất tính đến 2026-12-29 (Mùa 1 đang phát sóng 25/12/2026 -> 08/02/2027)"
+t5_hbo_status: "Chưa sản xuất tính đến 2026-12-30 (Mùa 1 gồm 8 tập đã công chiếu 2 tập đầu ngày 25/12/2026, phát hàng tuần tới 07/02/2027 US / 08/02/2027 UK)"
 calendar_notes:
-  - "Ch.01: 1995-08-02 (Thứ Tư) Giám ngục tấn công Dudley tại hẻm nối Magnolia Crescent & Wisteria Walk."
-  - "Ch.08: Phiên điều trần Wizengamot 1995-08-12 (lưu ý lệch thứ nhỏ giữa lịch sách và lịch dương thực tế 1995)."
+  - "Ch.01-02: 1995-08-02 (Thứ Tư) Giám ngục tấn công Dudley tại hẻm nối Magnolia Crescent & Wisteria Walk; thư Mafalda Hopkirk gửi lúc 21:23."
+  - "Ch.03-04: 1995-08-02 -> tối 1995-08-06 (đêm thứ tư sau khi Hedwig mang 3 bức thư giống nhau đi)."
+  - "Ch.08: Phiên điều trần Wizengamot 1995-08-12 (lưu ý lệch thứ giữa lịch truyện và lịch dương thực tế 1995: 12/08/1995 là Thứ Bảy)."
   - "Ch.14 vs Ch.17: Bàn tay mập ú của Umbridge thò xuyên lửa lò sưởi suýt tóm tóc Sirius xảy ra tại Ch.17 (không phải Ch.14)."
   - "Ch.18 vs Ch.19: Đồng Galleon giả yểm Bùa Biến hóa (Protean Charm) xuất hiện tại Ch.19 (không phải Ch.18)."
+  - "Ch.20: Đính chính mốc Thứ Bảy đầu tiên tháng 11/1995 là 1995-11-04 (ngày 07/11/1995 thực tế là Thứ Ba)."
   - "Ch.24 vs Ch.25: Vụ 10 Tử thần Thực tử vượt ngục Azkaban & cái chết của Broderick Bode xảy ra tại Ch.25 (không phải Ch.24)."
   - "Ch.29: Khác tựa UK ('Careers Advice') vs US ('Career Advice'); McGonagall nêu cần 5 N.E.W.T. nhưng chỉ đọc tên 4 môn; Lupin gọi James '15 tuổi' năm 06/1976 (lệch nhẹ so với ngày sinh 27/03/1960)."
   - "Ch.31-36: Tuần thi O.W.L. 1996-06-10 -> 1996-06-20 (đêm 19/06 đánh úp Hagrid & 4 tia Stupefy ngực McGonagall; 20/06 trận Sở Bí Mật — lưu ý Pottermore cũ từng ghi nhầm 18/06/1996)."
-  - "Biến thể tên bản dịch VN: Ch.04 ebook gõ nhầm 'Grimmault' (chuẩn Grimmauld); Ch.18 'Quân đoàn Dumbledore' / 'Đoàn quân Dumbledore'; Ch.34 'Sở Cơ mật' / 'Sở Bí Mật'; Ch.35 'Đằng sau bức màn' / 'Bên kia bức màn'."
+  - "Biến thể tựa bản dịch VN: Ch.02 bản in NXB Trẻ 'Một bầy cú' (biến thể ebook 'Một đàn cú'); Ch.04 chuẩn 'Số 12, Quảng trường Grimmauld' (lỗi ebook 'Grimmault'); Ch.18 'Quân đoàn Dumbledore' / 'Đoàn quân Dumbledore'; Ch.20 'Câu chuyện của bác Hagrid' / 'Chuyện của bác Hagrid'; Ch.29 'Tư vấn hướng nghiệp' / 'Cố vấn nghề nghiệp'; Ch.31 chuẩn 'Pháp sư thường đẳng' (lỗi mạng 'thượng đẳng'); Ch.34 'Sở Cơ mật' / 'Sở Bí Mật'; Ch.35 'Đằng sau bức màn' / 'Bên kia bức màn'."
 ---
-   - { ch: "ch01.md", title: "Dudley Demented (Dudley bị ếm)", date: "02/08/1995", zone: "Privet Drive & Hẻm Magnolia–Wisteria", gate: "KG_OP01 (Bungy, Figg, Mundungus, 2 Giám ngục, Lumos không đũa)" }
-   - { ch: "ch02.md", title: "A Peck of Owls (Một bầy cú)", date: "02/08/1995 tối", zone: "Số 4 Privet Drive", gate: "KG_OP02 (4 cú, Hopkirk 21:23, Azkaban Petunia, Thư Sấm Dumbledore)" }
-   - { ch: "ch03.md", title: "The Advance Guard (Đoàn vệ sĩ tiên phong)", date: "02 -> 06/08/1995", zone: "Privet Drive -> Bầu trời -> Grimmauld", gate: "KG_OP03_ALL (3 thư Hedwig mổ tay, 9 người Hội, Comet 260, Pack/Disillusionment, thư Lupin)" }
-   - { ch: "ch04.md", title: "Number Twelve, Grimmauld Place (Số 12, Quảng trường Grimmauld)", date: "06/08/1995 đêm muộn", zone: "Grimmauld #12", gate: "KG_OP04_ALL (Walburga, chân Troll, vết mổ Hedwig, Ginny Dungbombs/mèo, Bill-Fleur, Percy tuyệt giao, Kreacher)" }
-   - { ch: "ch05.md", title: "The Order of the Phoenix (Hội Phượng hoàng)", date: "07/08/1995", zone: "Grimmauld #12", gate: "Sirius vs Molly, 'vũ khí' Voldemort săn" }
-   - { ch: "ch06.md", title: "The Noble and Most Ancient House of Black (Dòng họ cao quý và lâu đời nhất)", date: "08/1995", zone: "Grimmauld #12", gate: "Doxycide, Kreacher, Mề đay tủ kính (Horcrux!), thảm gia phả" }
-   - { ch: "ch07.md", title: "The Ministry of Magic (Bộ Pháp thuật)", date: "12/08/1995", zone: "Whitehall -> Bộ", gate: "Bốt 62442, Atrium, Broderick Bode, dời phòng xử" }
-   - { ch: "ch08.md", title: "The Hearing (Phiên tòa)", date: "12/08/1995", zone: "Phòng xử Tầng 10", gate: "Wizengamot, Amelia Bones, Figg, trắng án, Dumbledore né mắt" }
-   - { ch: "ch09.md", title: "The Woes of Mrs Weasley (Nỗi thống khổ của bà Weasley)", date: "08/1995", zone: "Grimmauld #12", gate: "Ảnh Hội Đời 1, Ron/Hermione Huynh trưởng, Boggart Molly" }
-   - { ch: "ch10.md", title: "Luna Lovegood", date: "01/09/1995", zone: "Hogwarts Express", gate: "Mimbulus Mimbletonia, Luna, The Quibbler, Vong mã" }
-   - { ch: "ch11.md", title: "The Sorting Hat's New Song (Bài ca mới của chiếc nón phân loại)", date: "01/09/1995", zone: "Đại Sảnh Đường", gate: "Bài ca cảnh báo, Umbridge ngắt lời, cãi Seamus" }
-   - { ch: "ch12.md", title: "Professor Umbridge (Giáo sư Umbridge)", date: "02/09/1995", zone: "Phòng học DADA", gate: "Slinkhard, cấm đũa, cấm túc 17:00" }
-   - { ch: "ch13.md", title: "Detention with Dolores (Cấm túc với Dolores)", date: "09/1995", zone: "VP Umbridge & Sân Quidditch", gate: "Bút máu Blood Quill, Ron tuyển Thủ quân" }
-   - { ch: "ch14.md", title: "Percy and Padfoot (Percy và Chân nhồi bông)", date: "09/1995", zone: "Tháp Gryffindor", gate: "Thư Percy, Sturgis Podmore bị bắt, giám sát Floo" }
-   - { ch: "ch15.md", title: "The Hogwarts High Inquisitor (Thanh tra tối cao trường Hogwarts)", date: "09 -> 11+/09/1995", zone: "Đại Sảnh, 4 lớp học, VP Umbridge, Tháp Gryf", gate: "KG_OP15_01 (Sắc lệnh #23, thanh tra Binns/Snape/Trelawney/McGonagall 39 năm, Bút máu lần 2, Murtlap Essence, Hermione đề xuất lập lớp DADA)" }
-   - { ch: "ch16.md", title: "In the Hog's Head (Trong quán Đầu Heo)", date: "Cuối 09 -> 07/10/1995", zone: "Hogsmeade, Quán Đầu Heo", gate: "KG_OP16_01 (Quán Đầu Heo mùi dê/Aberforth ẩn, Willy Widdershins & Mundungus, 28 người sáng lập, giấy ký tên bùa SNEAK, Ginny–Michael Corner)" }
-   - { ch: "ch17.md", title: "Educational Decree Number Twenty-Four (Đạo luật giáo dục số Hai mươi Bốn)", date: "08 -> 09/10/1995", zone: "Hồ Đen, Tháp Gryf, Phòng GV, Hầm Độc dược", gate: "KG_OP17_01 (Đạo luật #24 cấm >=3 người & Quidditch, cầu trượt ký túc nữ, Hedwig rách cánh/Grubbly-Plank, Neville lao đánh Malfoy vụ St. Mungo, tay Umbridge thò lò sưởi bắt Sirius)" }
-   - { ch: "ch18.md", title: "Dumbledore's Army (Đoàn quân Dumbledore)", date: "10 -> 11/10/1995", zone: "Lớp Bùa chú, Sân Quidditch, Tầng 7, Phòng Yêu Cầu", gate: "KG_OP18_01 (Silencio, Quidditch mở lại, cảm nhận tâm trạng Voldemort, Dobby đội tháp mũ len chỉ Phòng Yêu Cầu / Barnabas Điên Rồ, Ginny đặt tên D.A., buổi tập Expelliarmus đầu tiên)" }
-   - { ch: "ch19.md", title: "The Lion and the Serpent (Sư tử và rắn)", date: "Cuối 10 -> Thứ Bảy đầu 11/1995", zone: "Phòng Yêu Cầu, Đại Sảnh, Sân Quidditch, VP McGonagall", gate: "KG_OP19_01 (Đồng Galleon giả Protean Charm, Hermione suýt Ravenclaw, hôn má Ron, mũ sư tử Luna, Weasley is our King, thắng 160–40, đánh Malfoy, Đạo luật #25 cấm Quidditch suốt đời, Hagrid trở về)" }
-   - { ch: "ch20.md", title: "Hagrid's Tale (Chuyện của bác Hagrid)", date: "Đêm Thứ Bảy đầu 11/1995 (07/11)", zone: "Hành lang tuyết, Chòi Hagrid", gate: "KG_OP20_01 (Thịt rồng sống, Dijon/Minsk, 70–80 Khổng lồ, Lửa Gubraithian & mũ Yêu tinh cho Karkus, Golgomath chặt đầu & Walden Macnair thu phục, Umbridge kỳ thị bán nhân & 3 dấu chân trên tuyết)" }
-   - { ch: "ch21.md", title: "The Eye of the Snake (Mắt rắn)", date: "Đầu 11 -> Đêm 18/12/1995", zone: "Rừng Cấm, Phòng Yêu Cầu, Tháp Gryf, Sở Bí Mật (mơ)", gate: "KG_OP21_01 (Tiết Vong mã/Tenebrus, Neville & Nott thấy, Umbridge hẹn 10 ngày, Ginny Tầm thủ, 100+ quả cầu Dobby, Nargles, hôn Cho Chang, 'thìa cà phê', mơ qua mắt Nagini cắn Arthur)" }
-   - { ch: "ch22.md", title: "St Mungo's Hospital for Magical Maladies and Injuries (Bệnh viện Thánh Mungo)", date: "19/12/1995 (rạng sáng -> chiều)", zone: "VP Dumbledore, Grimmauld Place, Purge & Dowse Ltd., St. Mungo Tầng 1", gate: "KG_OP22_01 (Chân dung Everard/Dilys/Phineas, 'In essence divided?' 2 rắn khói, cơn muốn cắn Dumbledore, Khóa cảng ấm đun, 5 tầng St. Mungo, Broderick Bode Phòng 49, Smethwyck/Pye, Tai Nối Dài nghe Moody nghi chiếm hữu)" }
-   - { ch: "ch23.md", title: "Christmas on the Closed Ward (Giáng sinh trong phòng kín)", date: "19 -> 25/12/1995", zone: "Grimmauld Place, St. Mungo Tầng 1 & Tầng 4 (Khoa Janus Thickey)", gate: "KG_OP23_01 (Phineas truyền lệnh ở yên, Hermione hủy trượt tuyết, Ginny gỡ ám ảnh chiếm hữu, Percy trả áo len, Kreacher mất tích, Augustus Pye khâu chỉ Muggle, Lockhart, Bode & chậu Devil's Snare, Neville cất vỏ kẹo Droobles từ mẹ Alice)" }
-   - { ch: "ch24.md", title: "Occlumency (Bế quan bí thuật)", date: "07 -> 08/01/1996", zone: "Grimmauld Place, Xe đò Hiệp sĩ, Hành lang Hogwarts, Hầm Độc dược", gate: "KG_OP24_01 (Kreacher vui khả nghi, Sirius vs Snape rút đũa, Arthur xuất viện, gói quà Gương Hai Chiều bị cất đáy rương, Lupin/Tonks/Stan Xe đò Hiệp sĩ, hẹn Cho 14/02, Snape cất 3 sợi ký ức vào Tưởng Ký & buổi Legilimens đầu tiên)" }
 
 chapters:
   - ch: 1
@@ -52,75 +30,75 @@ chapters:
     date_window: "Tối 1995-08-02 (Thứ Tư)"
     zone: "Số 4 Privet Drive & Hẻm nối Magnolia Crescent - Wisteria Walk"
     status: "INDEXED"
-    key_beats: "Nghe lỏm tin Muggle dưới bụi rậm; xô xát băng Dudley (Malcolm, Gordon, Piers); 2 Giám ngục tấn công trong hẻm tối -> Harry gọi Lumos không cầm đũa & phóng Expecto Patronum; bà Arabella Figg lộ mặt là Á phù thủy (Squib) & báo Mundungus bỏ gác."
-    knowledge_gate: "KG_OOTP01_01 (2 Giám ngục tới vùng Muggle, bà Figg là Squib của Hội, Mundungus bỏ gác)"
-    t4_diff: "Cắt băng bạn Dudley (Malcolm, Gordon, Piers), cảnh nghe tin dưới bụi & vai trò Mundungus."
+    key_beats: "Nghe lỏm tin Muggle dưới bụi rậm (nhắc vẹt Bungy); xô xát băng Dudley (Malcolm, Gordon, Piers); 2 Giám ngục tấn công trong hẻm tối -> Harry gọi Lumos không cầm đũa & phóng Expecto Patronum; bà Arabella Figg lộ mặt là Á phù thủy (Squib) & báo Mundungus bỏ gác."
+    knowledge_gate: "KG_OP01 (Bungy, bà Figg là Squib của Hội, Mundungus bỏ gác, 2 Giám ngục tới vùng Muggle, Lumos không đũa)"
+    t4_diff: "Cắt băng bạn Dudley (Malcolm, Gordon, Piers), cảnh nghe tin dưới bụi, Bungy & vai trò Mundungus."
 
   - ch: 2
     shard: "b5_ootp_ch02"
     title_en: "A Peck of Owls"
-    title_vi_lylan: "Một đàn cú"
+    title_vi_lylan: "Một bầy cú (biến thể ebook: Một đàn cú)"
     date_window: "Tối 1995-08-02"
     zone: "Số 4 Privet Drive"
     status: "INDEXED"
-    key_beats: "4 lá thư cú liên tiếp (Mafalda Hopkirk đòi đuổi học & bẻ đũa; Arthur dặn ở yên; Bộ hoãn đuổi hẹn điều trần 12/08; Sirius dặn đừng rời nhà); Thư Sấm của Dumbledore gửi Petunia ('Hãy nhớ lấy lời cuối cùng của tôi, Petunia!') giữ Harry lại nhà."
-    knowledge_gate: "KG_OOTP02_01 (Phiên điều trần 12/08, Thư Sấm Dumbledore gửi dì Petunia)"
-    t4_diff: "Cắt sạch Thư Sấm của Dumbledore gửi Petunia và chi tiết quá khứ bà Figg."
+    key_beats: "4 lá thư cú liên tiếp (Mafalda Hopkirk lúc 21:23 đòi đuổi học & bẻ đũa; Arthur dặn ở yên; Bộ hoãn đuổi hẹn điều trần 12/08; Sirius dặn đừng rời nhà); bà Petunia bất ngờ biết về Azkaban; Thư Sấm của Dumbledore gửi Petunia ('Hãy nhớ lấy lời cuối cùng của tôi, Petunia!') giữ Harry lại nhà."
+    knowledge_gate: "KG_OP02 (4 cú, Hopkirk 21:23, Azkaban Petunia, điều trần 12/08, Thư Sấm Dumbledore)"
+    t4_diff: "Cắt sạch Thư Sấm của Dumbledore gửi Petunia, chi tiết Petunia biết Azkaban & quá khứ bà Figg."
 
   - ch: 3
     shard: "b5_ootp_ch03"
     title_en: "The Advance Guard"
     title_vi_lylan: "Đoàn vệ sĩ tiên phong"
-    date_window: "Đêm ~1995-08-06"
-    zone: "Số 4 Privet Drive -> Bầu trời London"
-    status: "INDEXED"
-    key_beats: "Nhóm Hội Phượng hoàng (Moody thật, Lupin, Kingsley Shacklebolt, Nymphadora Tonks, Doge, Diggle, Emmeline Vance, Sturgis Podmore, Hestia Jones) đón Harry; Tonks (Metamorphmagus) dùng Pack & Locomotor Trunk; Disillusionment Charm; bay chổi về London."
-    knowledge_gate: "KG_OOTP03_01 (Ra mắt Tonks, Kingsley, Emmeline, Sturgis, Hestia; Disillusionment Charm)"
-    t4_diff: "Lược bớt nhân sự đội Tiền vệ (cắt Sturgis/Hestia/Emmeline) và cắt trò lừa thi vườn đẹp nhà Dursley."
+    date_window: "1995-08-02 đêm -> tối 1995-08-06"
+    zone: "Số 4 Privet Drive -> Bầu trời đêm miền Nam Anh -> Quảng trường Grimmauld"
+    status: "BEAT_BY_BEAT_FULL"
+    key_beats: "3 bức thư giống nhau dặn Hedwig mổ tay Sirius/Ron/Hermione; Tonks lừa nhà Dursley bằng cuộc thi sân cỏ Muggle; 9 thành viên Advance Guard (Moody thật bài học 'mất bên mông'/rút mắt pít-tông, Lupin để lại thư nhắn Dursley, Tonks cưỡi Comet 260 ghen Firebolt, Kingsley, Doge, Diggle rơi mũ tím, Emmeline, Sturgis, Hestia); Pack cẩu thả, Locomotor Trunk, trứng lạnh Disillusionment; bay cao xuyên mây & giấy Fidelius của Dumbledore."
+    knowledge_gate: "KG_OP03_ALL (3 thư Hedwig mổ tay, 9 người Hội, Comet 260, Pack/Locomotor/Disillusionment, thư nhắn Lupin, giấy Fidelius)"
+    t4_diff: "Cắt gần nửa nhân sự (Sturgis, Hestia, Emmeline, Diggle), bỏ bẫy sân cỏ, Pack/Disillusionment/Comet 260 & đổi thành bay thấp lộ mặt sát sông Thames."
 
   - ch: 4
     shard: "b5_ootp_ch04"
     title_en: "Number Twelve, Grimmauld Place"
     title_vi_lylan: "Số 12, Quảng trường Grimmauld (lỗi ebook cũ: Grimmault)"
-    date_window: "Đêm ~1995-08-06"
+    date_window: "Đêm muộn 1995-08-06 (~23:00 -> 23:45)"
     zone: "Tổng hành dinh Hội Phượng hoàng (London)"
-    status: "INDEXED"
-    key_beats: "Nhà Black trồi ra giữa số 11 & 13 (Fidelius, Dumbledore là Secret-Keeper); giá ô chân Troll, đầu gia tinh & chân dung bà Walburga Black; Harry nổi giận mắng Ron & Hermione giấu tin; cặp song sinh nghe lén bằng Tai Nối Dài (Extendable Ears) bị Imperturbable Charm chặn."
-    knowledge_gate: "KG_OOTP04_01 (Trụ sở Hội Grimmauld #12, Percy tuyệt giao gia đình, Bill về bàn giấy Gringotts, Tai Nối Dài)"
-    t4_diff: "Cắt chi tiết giá ô chân Troll, đầu gia tinh, Imperturbable Charm và giảm độ gắt cơn giận của Harry."
+    status: "BEAT_BY_BEAT_FULL"
+    key_beats: "Moody nạt cấm hỏi ngoài đường & giật lại giấy da; nhà #12 trồi ra giữa #11 & #13; giá ô chân Troll (Tonks vấp ngã!) & chân dung Walburga Black; lời chào khô cay Sirius ('gặp mẹ chú rồi'); vết mổ Hedwig trên tay Ron/Hermione; cơn giận chữ in hoa của Harry & song sinh Độn thổ trêu '50 dặm'; Tai Nối Dài, Imperturbable Charm, Ginny ném Bom phân đổ lỗi Crookshanks; Bill dạy tiếng Anh Fleur, Charlie Romania, Percy tuyệt giao (bỏ sót sếp Crouch Sr.!), câu đùa Kreacher treo bảng gỗ."
+    knowledge_gate: "KG_OP04_ALL (Walburga, chân Troll, vết mổ Hedwig, song sinh biết Độn thổ, Ginny Dungbombs/mèo, Bill-Fleur, Percy tuyệt giao, Kreacher)"
+    t4_diff: "Cắt câu đầu Moody, chân Troll, vết mổ Hedwig, trò Độn thổ, Imperturbable Charm, Ginny Dungbombs, Bill-Fleur & toàn bộ chuyện Percy tuyệt giao!"
 
   - ch: 5
     shard: "b5_ootp_ch05"
     title_en: "The Order of the Phoenix"
     title_vi_lylan: "Hội Phượng Hoàng"
-    date_window: "Đêm ~1995-08-06 -> rạng sáng 08-07"
+    date_window: "Đêm 1995-08-06 -> rạng sáng 08-07"
     zone: "Bếp Số 12 Quảng trường Grimmauld"
     status: "INDEXED"
     key_beats: "Sirius cãi nhau gay gắt với bà Molly về việc bảo bọc Harry; tiết lộ Voldemort đang chiêu mộ thế lực và săn tìm 'một thứ vũ khí' chưa có năm 1981; báo Daily Prophet bị Fudge kiểm soát bôi nhọ Harry & Dumbledore."
-    knowledge_gate: "KG_OOTP05_01 (Chiến dịch tuyên truyền Bộ, manh mối 'vũ khí' của Voldemort)"
+    knowledge_gate: "KG_OP05 (Chiến dịch tuyên truyền Bộ, manh mối 'vũ khí' của Voldemort, xung đột Sirius - Molly)"
     t4_diff: "Thu gọn đối thoại chính trị & làm nhẹ mâu thuẫn Sirius - Molly."
 
   - ch: 6
     shard: "b5_ootp_ch06"
     title_en: "The Noble and Most Ancient House of Black"
-    title_vi_lylan: "Dòng họ cao quý và lâu đời nhất (nhà Black)"
-    date_window: "~1995-08-07 -> 08-11"
-    zone: "Phòng khách & Tầng trên Số 12 Grimmauld Place"
+    title_vi_lylan: "Dòng họ cao quý và lâu đời nhất (biến thể: Dòng họ cao quý và lâu đời)"
+    date_window: "1995-08-07 -> ~1995-08-11"
+    zone: "Phòng ngủ, Phòng khách & Tầng trên Số 12 Grimmauld Place"
     status: "INDEXED"
-    key_beats: "Dọn dẹp nhà Black bằng thuốc xịt Doxycide; gia tinh Kreacher rủa xả; vứt bỏ chiếc Mề đay nặng không mở được (Horcrux Slytherin — Kreacher lén nhặt giấu!); thảm thêu Cây gia phả Black (lỗ cháy Sirius, Andromeda, Alphard & chuyện em trai Regulus Black)."
-    knowledge_gate: "KG_OOTP06_01 (Kreacher, cây gia phả Black, Regulus/Andromeda/Alphard, mầm Horcrux Mề đay Slytherin)"
-    t4_diff: "Cắt cảnh dọn Doxy & chiếc Mề đay nặng trong tủ kính (tạo lỗ hổng sang phim 7!)."
+    key_beats: "Song sinh Độn thổ trúng đầu gối Ron bàn chuyện 'vũ khí' & Bat-Bogey của Ginny; Molly mắng Mundungus mang đồ ăn cắp; dọn phòng khách bằng Doxycide (song sinh lấy nọc Doxy!); gia tinh Kreacher rủa xả (mò phòng lúc 3h sáng); vứt bỏ chiếc Mề đay nặng không mở được (Horcrux Slytherin — Kreacher lén nhặt giấu!); thảm thêu Cây gia phả Black (lỗ cháy Sirius, Andromeda, Alphard, Araminta Meliflua, bà cô Elladora & em trai Regulus Black)."
+    knowledge_gate: "KG_OP06 (Doxycide, Kreacher, Mề đay tủ kính/Horcrux ẩn, gia phả Black đầy đủ)"
+    t4_diff: "Cắt cảnh dọn Doxy & chiếc Mề đay nặng trong tủ kính (tạo lỗ hổng sang phim 7!), cắt Araminta/Elladora/Alphard."
 
   - ch: 7
     shard: "b5_ootp_ch07"
     title_en: "The Ministry of Magic"
     title_vi_lylan: "Bộ Pháp thuật"
     date_window: "Sáng 1995-08-12"
-    zone: "Bốt điện thoại đỏ 62442 -> Atrium & Tầng 10 Bộ Pháp thuật"
+    zone: "Bốt điện thoại đỏ 62442 -> Atrium, Tầng 2, Tầng 9 & cửa Tầng 10"
     status: "INDEXED"
-    key_beats: "Arthur dắt Harry qua bốt điện thoại đỏ mã 62442 (M-A-G-I-C); Đại sảnh Atrium & Đài phun nước Hội Anh Em Phép Thuật; gặp Kingsley, Perkins, Broderick Bode; phiên tòa bị dời sớm và chuyển xuống Tầng 10 Wizengamot."
-    knowledge_gate: "KG_OOTP07_01 (Sơ đồ 10 tầng Bộ Pháp thuật, Đài phun nước, Broderick Bode thoáng qua)"
-    t4_diff: "Cắt đoạn nhắc Bode, Perkins và chi tiết dời giờ tòa sớm."
+    key_beats: "Arthur dắt Harry đi tàu điện ngầm tới bốt điện thoại đỏ mã 62442 (M-A-G-I-C); Đại sảnh Atrium, Đài phun nước Liên hiệp Phép thuật & Eric Munch (Probity Probe); thang máy máy bay giấy tím, Bob & con gà phun lửa, Kingsley đưa The Quibbler, Perkins báo dời giờ phiên tòa xuống Tầng 10; xuống Tầng 9 chạm mặt Broderick Bode."
+    knowledge_gate: "KG_OP07 (Bốt 62442, sơ đồ 10 tầng Bộ Pháp thuật, Eric Munch, Đài phun nước, Perkins, Broderick Bode)"
+    t4_diff: "Cắt đoạn Bob, Perkins, Kingsley/The Quibbler, Broderick Bode & hành lang Tầng 9."
 
   - ch: 8
     shard: "b5_ootp_ch08"
@@ -130,18 +108,18 @@ chapters:
     zone: "Phòng xử án số 10 Wizengamot (Tầng 10)"
     status: "INDEXED"
     key_beats: "50 thẩm phán Wizengamot (Fudge, Umbridge váy len hồng, Amelia Bones công minh, Percy thư ký); Dumbledore tự kéo ghế bào chữa & triệu tập bà Arabella Figg (viện dẫn Đoạn C Đạo luật 1875); trắng án đại đa số; Dumbledore tránh nhìn mắt Harry rồi bỏ đi."
-    knowledge_gate: "KG_OOTP08_01 (Amelia Bones, Dolores Umbridge tại tòa, Harry trắng án, Dumbledore né ánh mắt Harry)"
+    knowledge_gate: "KG_OP08 (Wizengamot, Amelia Bones, Umbridge tại tòa, Percy thư ký, trắng án, Dumbledore né mắt)"
     t4_diff: "Cắt vai trò thư ký của Percy; giảm chi tiết chất vấn nhân chứng Arabella Figg."
 
   - ch: 9
     shard: "b5_ootp_ch09"
     title_en: "The Woes of Mrs Weasley"
-    title_vi_lylan: "Những nỗi thống khổ của bà Weasley"
+    title_vi_lylan: "Nỗi thống khổ của bà Weasley (biến thể: Những nỗi thống khổ của bà Weasley)"
     date_window: "Giữa -> cuối tháng 08/1995"
     zone: "Số 12 Quảng trường Grimmauld"
     status: "INDEXED"
     key_beats: "Moody cho xem ảnh Hội Phượng hoàng Thế hệ 1 (Prewett, Bones, McKinnon, Meadowes, Dearborn, Fenwick, Longbottom); Ron & Hermione nhận huy hiệu Huynh trưởng (Harry thoáng ghen tị); bà Molly suy sụp trước Ông Kẹ liên tục hóa xác người thân (Lupin cứu kịp)."
-    knowledge_gate: "KG_OOTP09_01 (Ảnh Hội Thế hệ 1, Ron & Hermione làm Huynh trưởng, nỗi sợ mất gia đình của Molly)"
+    knowledge_gate: "KG_OP09 (Ảnh Hội Thế hệ 1, Ron & Hermione làm Huynh trưởng, nỗi sợ mất gia đình của Molly)"
     t4_diff: "Cắt sạch Ông Kẹ của bà Molly, vụ huy hiệu Huynh trưởng của Ron/Hermione & chi tiết ảnh Hội Thế hệ 1."
 
   - ch: 10
@@ -152,7 +130,7 @@ chapters:
     zone: "King's Cross -> Hogwarts Express -> Đường xe lên lâu đài"
     status: "INDEXED"
     key_beats: "Ngồi cùng Ginny & Neville (khoe cây Mimbulus Mimbletonia phun Stinksap); ra mắt Luna Lovegood (Ravenclaw năm 4, khuyên tai Dirigible Plum, vòng nút chai bơ, đọc ngược The Quibbler); Cho Chang ghé cửa đúng lúc lấm lem Stinksap; lần đầu Harry thấy Vong mã (Thestrals) kéo xe."
-    knowledge_gate: "KG_OOTP10_01 (Luna Lovegood debut, Mimbulus Mimbletonia/Stinksap, The Quibbler, Vong mã kéo xe)"
+    knowledge_gate: "KG_OP10 (Luna Lovegood debut, Mimbulus Mimbletonia/Stinksap, The Quibbler, Vong mã kéo xe)"
     t4_diff: "Cắt Mimbulus/Stinksap & màn gặp Cho trên tàu; dời cảnh gặp Vong mã vào rừng."
 
   - ch: 11
@@ -163,7 +141,7 @@ chapters:
     zone: "Đại Sảnh Đường & Phòng sinh hoạt chung Gryffindor"
     status: "INDEXED"
     key_beats: "Chiếc Nón Phân loại hát bài cảnh báo đoàn kết 4 nhà; Malfoy & Pansy làm Huynh trưởng Slytherin; Umbridge cắt ngang diễn văn Dumbledore đọc thông điệp can thiệp của Bộ; Seamus Finnigan cãi nhau nảy lửa với Harry về vụ Voldemort trở lại."
-    knowledge_gate: "KG_OOTP11_01 (Bài ca cảnh báo của Nón, Bộ can thiệp Hogwarts, xung đột Seamus - Harry)"
+    knowledge_gate: "KG_OP11 (Bài ca cảnh báo của Nón, Bộ can thiệp Hogwarts, xung đột Seamus - Harry)"
     t4_diff: "Cắt sạch bài hát mới của Chiếc Nón Phân loại và thu gọn vụ cãi nhau với Seamus."
 
   - ch: 12
@@ -174,7 +152,7 @@ chapters:
     zone: "Lớp Bùa chú, Lớp Biến hình, Lớp DADA & VP McGonagall"
     status: "INDEXED"
     key_beats: "Áp lực ôn O.W.L. nặng nề; tiết DADA đầu tiên cấm dùng đũa chỉ đọc sách lý thuyết của Wilbert Slinkhard; Harry cãi thẳng vụ Voldemort & Cedric -> 1 tuần cấm túc lúc 17:00; McGonagall tặng bánh quy gừng dặn giữ cái đầu lạnh."
-    knowledge_gate: "KG_OOTP12_01 (Sách Wilbert Slinkhard, cấm thực hành DADA, tuần cấm túc đầu tiên)"
+    knowledge_gate: "KG_OP12 (Sách Wilbert Slinkhard, cấm thực hành DADA, tuần cấm túc đầu tiên lúc 17:00)"
     t4_diff: "Lược bỏ cảnh bánh quy gừng trong văn phòng McGonagall."
 
   - ch: 13
@@ -185,7 +163,7 @@ chapters:
     zone: "VP đĩa mèo hồng Umbridge & Sân Quidditch"
     status: "INDEXED"
     key_beats: "Chép phạt 'I must not tell lies' bằng Bút lông ngỗng Đen rạch máu lên mu bàn tay (Harry giấu không méc); Hermione tịch thu kẹo Skiving Snackboxes của cặp song sinh; Ron thắng đợt tuyển Thủ quân Quidditch Gryffindor (Geoffrey Hooper, Vicky Frobisher, Anthony Rickett)."
-    knowledge_gate: "KG_OOTP13_01 (Bút máu của Umbridge, Ron thành Thủ quân Quidditch Gryffindor)"
+    knowledge_gate: "KG_OP13 (Bút máu Blood Quill của Umbridge, Ron thành Thủ quân Quidditch Gryffindor)"
     t4_diff: "Cắt sạch tuyến tuyển Thủ quân của Ron & vụ cãi nhau kẹo Skiving Snackboxes."
 
   - ch: 14
@@ -196,7 +174,7 @@ chapters:
     zone: "Tháp Gryffindor & Lò sưởi phòng sinh hoạt chung"
     status: "INDEXED"
     key_beats: "Thư dài của Percy xúi Harry cắt đứt Dumbledore & đi theo Umbridge (Harry xé ném lửa!); Sirius ('Snuffles') hiện đầu lò sưởi báo tin Sturgis Podmore bị bắt ở Sở Bí Mật (án 6 tháng Azkaban); cuối chương thông qua Đạo luật giáo dục số 23."
-    knowledge_gate: "KG_OOTP14_01 (Thư ly khai của Percy, vụ Sturgis Podmore ở Sở Bí Mật, dự báo Đạo luật #23)"
+    knowledge_gate: "KG_OP14 (Thư ly khai của Percy, vụ Sturgis Podmore ở Sở Bí Mật, dự báo Đạo luật #23)"
     t4_diff: "Cắt sạch thư Percy & tin tức Sturgis Podmore (lưu ý: cảnh tay Umbridge thò lò sưởi ở sách là Ch.17!)."
 
   - ch: 15
@@ -204,7 +182,7 @@ chapters:
     title_en: "The Hogwarts High Inquisitor"
     title_vi_lylan: "Thanh tra tối cao trường Hogwarts"
     date_window: "1995-09-09 -> 1995-09-11+"
-    zone: "Đại Sảnh, 4 lớp học, VP Umbridge, Tháp Gryffindor"
+    zone: "Đại Sảnh, 4 lớp học, VP Umbridge & Tháp Gryffindor"
     status: "BEAT_BY_BEAT_FULL"
     key_beats: "Đạo luật #23 bổ nhiệm Umbridge làm Thanh tra Tối cao (Lucius ca ngợi & xác nhận chức Percy); dự giờ Binns, Snape, Trelawney & McGonagall (mốc 39 năm nghề từ 12/1956, hỏi kẹo ngậm ho!); cấm túc Bút máu lần 2 -> Hermione đưa Murtlap Essence; đề xuất mở lớp DADA bí mật."
     knowledge_gate: "KG_OP15_01 (Đạo luật #23, 39 năm dạy của McGonagall, Murtlap Essence, đề xuất lớp DADA)"
@@ -218,7 +196,7 @@ chapters:
     zone: "Làng Hogsmeade & Quán Đầu Heo"
     status: "BEAT_BY_BEAT_FULL"
     key_beats: "Filch đánh hơi học sinh; gặp ông chủ mùi dê quen mặt (Aberforth Dumbledore ẩn!), Willy Widdershins quấn băng (mách lẻo!) & bà già che mạng (Mundungus!); 28 thành viên sáng lập 3 nhà chất vấn (Zacharias Smith); ký giấy da yểm bùa ẩn SNEAK; lộ Ginny hẹn Michael Corner."
-    knowledge_gate: "KG_OP16_01 (Aberforth ẩn danh, Willy Widdershins & Mundungus, 28 người sáng lập, giấy SNEAK)"
+    knowledge_gate: "KG_OP16_01 (Quán Đầu Heo mùi dê/Aberforth ẩn, Willy Widdershins & Mundungus, 28 người sáng lập, giấy SNEAK, Ginny-Michael Corner)"
     t4_diff: "Cắt sạch 3 nhân vật ngầm, Zacharias Smith, Marietta Edgecombe, Ginny-Michael & bùa SNEAK."
 
   - ch: 17
@@ -240,7 +218,7 @@ chapters:
     zone: "Lớp Bùa chú, Sân Quidditch mưa, Tầng 7 & Phòng Yêu Cầu"
     status: "BEAT_BY_BEAT_FULL"
     key_beats: "Tiết Silencio; đội Quidditch mở lại; lần đầu cảm nhận tâm trạng Voldemort qua vết sẹo; Dobby (đội tháp mũ len S.P.E.W.!) chỉ Phòng Yêu Cầu đối diện thảm Barnabas Điên Rồ; họp đầu tiên 28 người: Cho đề xuất D.A., Ginny đặt tên 'Dumbledore's Army', tập Expelliarmus."
-    knowledge_gate: "KG_OP18_01 (Silencio, cảm xúc Voldemort, Phòng Yêu Cầu, tên chính thức D.A.)"
+    knowledge_gate: "KG_OP18_01 (Silencio, cảm xúc Voldemort, Phòng Yêu Cầu/Barnabas Điên Rồ, tên chính thức D.A.)"
     t4_diff: "Đổi người tìm Phòng Yêu Cầu sang Neville Longbottom; cắt sạch Dobby & tháp mũ len S.P.E.W."
 
   - ch: 19
@@ -257,8 +235,8 @@ chapters:
   - ch: 20
     shard: "b5_ootp_ch20"
     title_en: "Hagrid's Tale"
-    title_vi_lylan: "Câu chuyện của bác Hagrid"
-    date_window: "Đêm Thứ Bảy đầu 11/1995 (~1995-11-07)"
+    title_vi_lylan: "Câu chuyện của bác Hagrid (biến thể: Chuyện của bác Hagrid)"
+    date_window: "Đêm Thứ Bảy đầu 11/1995 (~1995-11-04)"
     zone: "Hành lang tuyết & Chòi gỗ Hagrid"
     status: "BEAT_BY_BEAT_FULL"
     key_beats: "Bộ ba trùm Áo tàng hình (để lại 3 dấu chân tuyết!) gặp Hagrid đắp thịt rồng sống máu xanh; kể hành trình cùng Maxime qua Dijon, Ba Lan, Minsk tới 70-80 Người Khổng lồ; tặng Lửa Gubraithian & mũ Yêu tinh cho Gurg Karkus -> Golgomath chặt đầu đảo chính -> Walden Macnair thu phục; Umbridge gõ cửa kỳ thị bán nhân ('Phong cảnh miền núi?')."
@@ -462,4 +440,3 @@ chapters:
     key_beats: "Daily Prophet thừa nhận Voldemort trở lại, Lucius vào Azkaban, Giám ngục nổi loạn, Dumbledore phục chức; Peeves cầm gậy đi bộ McGonagall rượt đuổi Umbridge; Harry tìm thấy & đập vỡ Gương Hai Chiều dưới đáy rương; hỏi Nick Suýt Mất Đầu xác nhận Sirius 'đã đi tiếp'; Luna chữa lành nỗi mất mát; Flitwick giữ góc Đầm lầy tưởng niệm; 6 bạn D.A. biến nhóm Malfoy thành ốc sên; Hội Phượng hoàng răn đe dượng Vernon tại ga King's Cross."
     knowledge_gate: "KG_OP38_01 (Mở màn Chiến tranh II, vỡ Gương Hai Chiều -> DH23, xác nhận Sirius không hóa ma)"
     t4_diff: "Cắt Peeves-McGonagall, Gương Hai Chiều, Nick, góc Đầm lầy, tàu ốc sên & màn dọa dượng Vernon."
-
