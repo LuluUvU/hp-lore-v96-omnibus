@@ -1,0 +1,4 @@
+# LOCAL ONLY — KHÔNG COMMIT LÊN GITHUB PUBLIC! (BUILD_VERSION: 2026-12-30_1755)
+# Kéo thả đúng 1 file vào chat khi đạt Proof_Lv tương ứng trong B11.
+ru_01.md <- 06_gates_and_guardrails/sealed_ru_n01.md (HP-SEAL-01-BBB888)
+ru_02.md <- 06_gates_and_guardrails/sealed_ru_n02.md (HP-SEAL-02-C3069C)
