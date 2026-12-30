@@ -21,8 +21,8 @@ calendar_notes:
 ---
    - { ch: "ch01.md", title: "Dudley Demented (Dudley bị ếm)", date: "02/08/1995", zone: "Privet Drive & Hẻm Magnolia–Wisteria", gate: "KG_OP01 (Bungy, Figg, Mundungus, 2 Giám ngục, Lumos không đũa)" }
    - { ch: "ch02.md", title: "A Peck of Owls (Một bầy cú)", date: "02/08/1995 tối", zone: "Số 4 Privet Drive", gate: "KG_OP02 (4 cú, Hopkirk 21:23, Azkaban Petunia, Thư Sấm Dumbledore)" }
-   - { ch: "ch03.md", title: "The Advance Guard (Đoàn vệ sĩ tiên phong)", date: "06/08/1995", zone: "Privet Drive -> London", gate: "Moody, Lupin, Tonks, Kingsley, Pack, Disillusionment" }
-   - { ch: "ch04.md", title: "Number Twelve, Grimmauld Place (Số 12 Quảng trường Grimmauld)", date: "06/08/1995", zone: "Grimmauld #12", gate: "Walburga, chân Troll, Extendable Ears, Harry nổi giận" }
+   - { ch: "ch03.md", title: "The Advance Guard (Đoàn vệ sĩ tiên phong)", date: "02 -> 06/08/1995", zone: "Privet Drive -> Bầu trời -> Grimmauld", gate: "KG_OP03_ALL (3 thư Hedwig mổ tay, 9 người Hội, Comet 260, Pack/Disillusionment, thư Lupin)" }
+   - { ch: "ch04.md", title: "Number Twelve, Grimmauld Place (Số 12, Quảng trường Grimmauld)", date: "06/08/1995 đêm muộn", zone: "Grimmauld #12", gate: "KG_OP04_ALL (Walburga, chân Troll, vết mổ Hedwig, Ginny Dungbombs/mèo, Bill-Fleur, Percy tuyệt giao, Kreacher)" }
    - { ch: "ch05.md", title: "The Order of the Phoenix (Hội Phượng hoàng)", date: "07/08/1995", zone: "Grimmauld #12", gate: "Sirius vs Molly, 'vũ khí' Voldemort săn" }
    - { ch: "ch06.md", title: "The Noble and Most Ancient House of Black (Dòng họ cao quý và lâu đời nhất)", date: "08/1995", zone: "Grimmauld #12", gate: "Doxycide, Kreacher, Mề đay tủ kính (Horcrux!), thảm gia phả" }
    - { ch: "ch07.md", title: "The Ministry of Magic (Bộ Pháp thuật)", date: "12/08/1995", zone: "Whitehall -> Bộ", gate: "Bốt 62442, Atrium, Broderick Bode, dời phòng xử" }
