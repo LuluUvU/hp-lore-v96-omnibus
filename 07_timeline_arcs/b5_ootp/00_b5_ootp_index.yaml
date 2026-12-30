@@ -19,6 +19,20 @@ calendar_notes:
   - "Ch.31-36: Tuần thi O.W.L. 1996-06-10 -> 1996-06-20 (đêm 19/06 đánh úp Hagrid & 4 tia Stupefy ngực McGonagall; 20/06 trận Sở Bí Mật — lưu ý Pottermore cũ từng ghi nhầm 18/06/1996)."
   - "Biến thể tên bản dịch VN: Ch.04 ebook gõ nhầm 'Grimmault' (chuẩn Grimmauld); Ch.18 'Quân đoàn Dumbledore' / 'Đoàn quân Dumbledore'; Ch.34 'Sở Cơ mật' / 'Sở Bí Mật'; Ch.35 'Đằng sau bức màn' / 'Bên kia bức màn'."
 ---
+   - { ch: "ch01.md", title: "Dudley Demented (Dudley bị ếm)", date: "02/08/1995", zone: "Privet Drive & Hẻm Magnolia–Wisteria", gate: "KG_OP01 (Bungy, Figg, Mundungus, 2 Giám ngục, Lumos không đũa)" }
+   - { ch: "ch02.md", title: "A Peck of Owls (Một bầy cú)", date: "02/08/1995 tối", zone: "Số 4 Privet Drive", gate: "KG_OP02 (4 cú, Hopkirk 21:23, Azkaban Petunia, Thư Sấm Dumbledore)" }
+   - { ch: "ch03.md", title: "The Advance Guard (Đoàn vệ sĩ tiên phong)", date: "06/08/1995", zone: "Privet Drive -> London", gate: "Moody, Lupin, Tonks, Kingsley, Pack, Disillusionment" }
+   - { ch: "ch04.md", title: "Number Twelve, Grimmauld Place (Số 12 Quảng trường Grimmauld)", date: "06/08/1995", zone: "Grimmauld #12", gate: "Walburga, chân Troll, Extendable Ears, Harry nổi giận" }
+   - { ch: "ch05.md", title: "The Order of the Phoenix (Hội Phượng hoàng)", date: "07/08/1995", zone: "Grimmauld #12", gate: "Sirius vs Molly, 'vũ khí' Voldemort săn" }
+   - { ch: "ch06.md", title: "The Noble and Most Ancient House of Black (Dòng họ cao quý và lâu đời nhất)", date: "08/1995", zone: "Grimmauld #12", gate: "Doxycide, Kreacher, Mề đay tủ kính (Horcrux!), thảm gia phả" }
+   - { ch: "ch07.md", title: "The Ministry of Magic (Bộ Pháp thuật)", date: "12/08/1995", zone: "Whitehall -> Bộ", gate: "Bốt 62442, Atrium, Broderick Bode, dời phòng xử" }
+   - { ch: "ch08.md", title: "The Hearing (Phiên tòa)", date: "12/08/1995", zone: "Phòng xử Tầng 10", gate: "Wizengamot, Amelia Bones, Figg, trắng án, Dumbledore né mắt" }
+   - { ch: "ch09.md", title: "The Woes of Mrs Weasley (Nỗi thống khổ của bà Weasley)", date: "08/1995", zone: "Grimmauld #12", gate: "Ảnh Hội Đời 1, Ron/Hermione Huynh trưởng, Boggart Molly" }
+   - { ch: "ch10.md", title: "Luna Lovegood", date: "01/09/1995", zone: "Hogwarts Express", gate: "Mimbulus Mimbletonia, Luna, The Quibbler, Vong mã" }
+   - { ch: "ch11.md", title: "The Sorting Hat's New Song (Bài ca mới của chiếc nón phân loại)", date: "01/09/1995", zone: "Đại Sảnh Đường", gate: "Bài ca cảnh báo, Umbridge ngắt lời, cãi Seamus" }
+   - { ch: "ch12.md", title: "Professor Umbridge (Giáo sư Umbridge)", date: "02/09/1995", zone: "Phòng học DADA", gate: "Slinkhard, cấm đũa, cấm túc 17:00" }
+   - { ch: "ch13.md", title: "Detention with Dolores (Cấm túc với Dolores)", date: "09/1995", zone: "VP Umbridge & Sân Quidditch", gate: "Bút máu Blood Quill, Ron tuyển Thủ quân" }
+   - { ch: "ch14.md", title: "Percy and Padfoot (Percy và Chân nhồi bông)", date: "09/1995", zone: "Tháp Gryffindor", gate: "Thư Percy, Sturgis Podmore bị bắt, giám sát Floo" }
    - { ch: "ch15.md", title: "The Hogwarts High Inquisitor (Thanh tra tối cao trường Hogwarts)", date: "09 -> 11+/09/1995", zone: "Đại Sảnh, 4 lớp học, VP Umbridge, Tháp Gryf", gate: "KG_OP15_01 (Sắc lệnh #23, thanh tra Binns/Snape/Trelawney/McGonagall 39 năm, Bút máu lần 2, Murtlap Essence, Hermione đề xuất lập lớp DADA)" }
    - { ch: "ch16.md", title: "In the Hog's Head (Trong quán Đầu Heo)", date: "Cuối 09 -> 07/10/1995", zone: "Hogsmeade, Quán Đầu Heo", gate: "KG_OP16_01 (Quán Đầu Heo mùi dê/Aberforth ẩn, Willy Widdershins & Mundungus, 28 người sáng lập, giấy ký tên bùa SNEAK, Ginny–Michael Corner)" }
    - { ch: "ch17.md", title: "Educational Decree Number Twenty-Four (Đạo luật giáo dục số Hai mươi Bốn)", date: "08 -> 09/10/1995", zone: "Hồ Đen, Tháp Gryf, Phòng GV, Hầm Độc dược", gate: "KG_OP17_01 (Đạo luật #24 cấm >=3 người & Quidditch, cầu trượt ký túc nữ, Hedwig rách cánh/Grubbly-Plank, Neville lao đánh Malfoy vụ St. Mungo, tay Umbridge thò lò sưởi bắt Sirius)" }
