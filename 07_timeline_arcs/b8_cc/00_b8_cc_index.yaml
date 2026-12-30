@@ -11,6 +11,9 @@ acts: []
    - { file: "act1_a_scenes_01_06.md", act: "Hồi 1A", scenes: "1.1 -> 1.6 (6 cảnh FULL)", branch: "TL0_PRIME", date: "01/09/2017 -> 08/2020" }
    - { file: "act1_b_scenes_07_13.md", act: "Hồi 1B", scenes: "1.7 -> 1.13 (7 cảnh FULL)", branch: "TL0_PRIME", date: "31/08 -> 01/09/2020" }
    - { file: "act1_c_scenes_14_19.md", act: "Hồi 1C", scenes: "1.14 -> 1.19 (6 cảnh FULL)", branch: "TL0_PRIME", date: "01/09 -> 02/09/2020" }
+   - { file: "act2_a_scenes_01_07.md", act: "Hồi 2A", scenes: "2.1 -> 2.7 (7 cảnh FULL)", branch: "TL0 -> Vòng 1 (1994)", date: "09/2020 (+ 24/11/1994)" }
+   - { file: "act2_b_scenes_08_14.md", act: "Hồi 2B", scenes: "2.8 -> 2.14 (7 cảnh FULL)", branch: "TL1_ALT_RON_PADMA", date: "09/2020" }
+   - { file: "act2_c_scenes_15_20.md", act: "Hồi 2C", scenes: "2.15 -> 2.20 (6 cảnh FULL)", branch: "TL1 -> Vòng 2 (1995) -> TL2", date: "09/2020 (+ 24/02/1995)" }
 
 ### [Bảng từ khóa Như Mai & Dấu vân tay thoại — tổng hợp Hồi 1 (`1.1 -> 1.19`)]
 
