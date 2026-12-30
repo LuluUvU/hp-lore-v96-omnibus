@@ -1,49 +1,383 @@
 ---
-shard_id: "b7_dh_00_index"
+shard_id: "b7_dh_00_b7_dh_index"
 scope: "ON_DEMAND"
-era_lock: "1997-07 -> 1998-05-02 (+ Vĩ thanh 01/09/2017)"
+format: "BOOK_DAY_BY_DAY_INDEX"
+era_lock: "1997-07 -> 1998-05-02 (+ Vĩ thanh 2017-09-01)"
 source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS", "T5:HBO-SERIES"]
-triggers: ["Q7", "DH", "Bảo bối Tử thần", "Deathly Hallows", "1997", "1998", "Bảy Harry", "Gringotts", "Godric's Hollow", "Phủ Malfoy", "Trận chiến Hogwarts", "Nineteen Years Later"]
-contains: "Chỉ mục trọn bộ 36 chương + Vĩ thanh Quyển 7 (mốc ngày chuẩn HP Lexicon) kèm 2 đề từ triết học (Aeschylus & William Penn)"
-epigraphs_note:
-  - "Đề từ 1 (Aeschylus, The Libation Bearers): bi kịch Hy Lạp cổ đại (truyền thống đa thần) — vết thương nảy sinh từ bên trong gia tộc và cách chữa cũng nằm ở bên trong."
-  - "Đề từ 2 (William Penn, More Fruits of Solitude): truyền thống Quaker Cơ Đốc giáo — cái chết chỉ là băng qua thế giới như bạn bè vượt biển; cả hai đề từ được JKR dự định từ sau Q2."
----
-chapters_37:
-  - { ch: "ch01.md", title: "The Dark Lord Ascending", date: "Cuối 07/1997", zone: "Phủ Malfoy (Wiltshire)", gate: "KG_DH01 (Thicknesse Imperius, đũa Lucius, chế giễu Tonks-Lupin, giết Charity Burbage)" }
-  - { ch: "ch02.md", title: "In Memoriam", date: "Cuối 07/1997", zone: "Số 4 Privet Drive", gate: "KG_DH02 (mảnh gương Sirius/mắt xanh, tách trà nguội Dudley, Doge vs Skeeter, quá khứ Dumbledore)" }
-  - { ch: "ch03.md", title: "The Dursleys Departing", date: "27/07/1997 (hoặc chiều chuyển đi)", zone: "Số 4 Privet Drive", gate: "Dudley làm lành với Harry; Hestia Jones & Dedalus Diggle hộ tống" }
-  - { ch: "ch04.md", title: "The Seven Potters", date: "Đêm 27/07/1997", zone: "Bầu trời Anh -> Hang Sóc", gate: "7 Harry, mô-tô độ Arthur, đũa Lucius vỡ tan, Hedwig hy sinh" }
-  - { ch: "ch05.md", title: "Fallen Warrior", date: "Đêm 27 -> 28/07/1997", zone: "Hang Sóc", gate: "George mất tai trái (Sectumsempra nhầm), Moody hy sinh, mảnh gương mắt xanh" }
-  - { ch: "ch06.md", title: "The Ghoul in Pyjamas", date: "28 -> 30/07/1997", zone: "Hang Sóc", gate: "Ngụy trang Ghoul thành Ron bị spattergroit; kế hoạch xóa ký ức cha mẹ Hermione" }
-  - { ch: "ch07.md", title: "The Will of Albus Dumbledore", date: "31/07/1997", zone: "Hang Sóc", gate: "Sinh nhật 17t (đồng hồ Fabian Prewett); Scrimgeour đọc di chúc (Deluminator, Beedle, Snitch, Gươm bị giữ)" }
-  - { ch: "ch08.md", title: "The Wedding", date: "01/08/1997", zone: "Hang Sóc (lều tiệc)", gate: "Cưới Bill-Fleur, Harry giả Barny Weasley, Krum vs Xenophilius (ký hiệu Grindelwald), Bộ sụp đổ!" }
-  - { ch: "ch09.md", title: "A Place to Hide", date: "Đêm 01/08 -> 02/08/1997", zone: "Tottenham Court Road -> Grimmauld #12", gate: "Đánh Dolohov & Rowle tại quán cà phê; lần đầu bẫy tên Voldemort (Taboo chưa lộ)" }
-  - { ch: "ch10.md", title: "Kreacher's Tale", date: "02/08/1997", zone: "Số 12 Grimmauld Place", gate: "G_Y7_01 MỞ (R.A.B. = Regulus Arcturus Black; Mề đay thật bị Mundungus trộm!)" }
-  - { ch: "ch11.md", title: "The Bribe", date: "08/1997", zone: "Số 12 Grimmauld Place", gate: "Lupin tranh cãi Harry (bỏ rơi Tonks mang thai); Kreacher bắt Mundungus -> Mề đay ở tay Umbridge" }
-  - { ch: "ch12.md", title: "Magic is Might", date: "02/09/1997", zone: "Bộ Pháp thuật (Whitehall)", gate: "Polyjuice (Runcorn, Hopkirk, Cattermole); Snape lên Hiệu trưởng; tượng Magic is Might" }
-  - { ch: "ch13.md", title: "The Muggle-Born Registration Commission", date: "02/09/1997", zone: "Phòng xử Tầng 10 Bộ", gate: "Cướp Mề đay Slytherin từ cổ Umbridge; cứu Mary Cattermole; Yaxley bám áo lộ Grimmauld!" }
-  - { ch: "ch14.md", title: "The Thief", date: "09/1997", zone: "Rừng cắm trại & thị kiến", gate: "Thị kiến Gregorovitch & tên trộm tóc vàng (Grindelwald trẻ!)" }
-  - { ch: "ch15.md", title: "The Goblin's Revenge", date: "09 -> 11/1997", zone: "Ven sông & rừng Anh", gate: "Nghe lỏm Ted Tonks, Dirk Cresswell, Dean, Griphook & Gornuk (Gươm Gryffindor ở Gringotts là đồ giả!); Ron bỏ đi" }
-  - { ch: "ch16.md", title: "Godric's Hollow", date: "24/12/1997", zone: "Thung lũng Godric", gate: "Đêm Giáng sinh; mộ cha mẹ, mộ Ignotus Peverell (ký hiệu Tam Bảo), nhà Ariana" }
-  - { ch: "ch17.md", title: "Bathilda's Secret", date: "Đêm 24/12/1997", zone: "Nhà Bathilda Bagshot", gate: "Bẫy Nagini ẩn trong xác Bathilda; gãy đũa Nhựa ruồi của Harry; ảnh Grindelwald trẻ" }
-  - { ch: "ch18.md", title: "The Life and Lies of Albus Dumbledore", date: "Cuối 12/1997", zone: "Lều trốn chạy", gate: "Sách Rita Skeeter: thư Albus-Grindelwald 'For the Greater Good'" }
-  - { ch: "ch19.md", title: "The Silver Doe", date: "26/12/1997", zone: "Rừng Dean", gate: "Patronus Nai cái bạc, Gươm dưới hồ băng, Ron quay về nhờ Deluminator, phá Mề đay Slytherin!" }
-  - { ch: "ch20.md", title: "Xenophilius Lovegood", date: "30/12/1997", zone: "Nhà Lovegood", gate: "G_Y7_02 (ký hiệu Bảo bối Tử thần; Luna bị bắt cóc)" }
-  - { ch: "ch21.md", title: "The Tale of the Three Brothers", date: "30/12/1997", zone: "Nhà Lovegood", gate: "Hermione đọc Chuyện kể 3 anh em Peverell; 3 Bảo bối (Đũa, Đá, Áo)" }
-  - { ch: "ch22.md", title: "The Deathly Hallows", date: "30/12/1997 -> 03/1998", zone: "Nhà Lovegood -> Lều", gate: "G_Y7_03 MỞ (Potterwatch; Taboo tên Voldemort -> bị Snatchers bắt!)" }
-  - { ch: "ch23.md", title: "Malfoy Manor", date: "03/1998", zone: "Phủ Malfoy", gate: "Hermione bị tra tấn; Pettigrew bị bàn tay bạc siết chết; Dobby hy sinh; Harry đoạt đũa Táo gai Draco!" }
-  - { ch: "ch24.md", title: "The Wandmaker", date: "03/1998", zone: "Shell Cottage & Ngôi mộ trắng", gate: "Chôn Dobby tay không; thẩm vấn Griphook & Ollivander; Voldemort phá mộ lấy Đũa Cơm nguội" }
-  - { ch: "ch25.md", title: "Shell Cottage", date: "04/1998", zone: "Shell Cottage", gate: "Teddy Lupin chào đời (Harry làm cha đỡ đầu); lập kế hoạch đột nhập Gringotts" }
-  - { ch: "ch26.md", title: "Gringotts", date: "01/05/1998", zone: "Ngân hàng Gringotts", gate: "Đột nhập Hầm Lestrange (Gemino/Flagrante); cướp Cúp Hufflepuff; cưỡi rồng mù thoát!" }
-  - { ch: "ch27.md", title: "The Final Hiding Place", date: "01/05/1998", zone: "Bờ hồ & Hogsmeade", gate: "Voldemort giết sạch yêu tinh Gringotts; thị kiến địa điểm Horcrux cuối tại Hogwarts!" }
-  - { ch: "ch28.md", title: "The Missing Mirror", date: "01/05/1998 tối", zone: "Quán Đầu Heo", gate: "Aberforth Dumbledore lộ diện; sự thật Ariana; mở hầm chân dung tới Phòng Yêu Cầu" }
-  - { ch: "ch29.md", title: "The Lost Diadem", date: "01/05/1998 tối", zone: "Phòng Yêu Cầu & Tháp Ravenclaw", gate: "Hội ngộ D.A.; Luna dẫn Harry lên Tháp Ravenclaw tìm Bà Xám" }
-  - { ch: "ch30.md", title: "The Sacking of Severus Snape", date: "01 -> 02/05/1998", zone: "Tháp Ravenclaw & Hành lang", gate: "Hạ anh em Carrow; McGonagall đấu đuổi Snape; chuẩn bị phòng thủ lâu đài" }
-  - { ch: "ch31.md", title: "The Battle of Hogwarts", date: "Đêm 01 -> 02/05/1998", zone: "Toàn lâu đài & Phòng Yêu Cầu", gate: "Piertotum Locomotor; Percy quay về; Crabbe tự thiêu Fiendfyre (hủy Vương miện!); Fred hy sinh!" }
-  - { ch: "ch32.md", title: "The Elder Wand", date: "02/05/1998 sáng sớm", zone: "Nhà thuyền", gate: "Harry nghe Voldemort ra lệnh Nagini giết Snape; Snape hấp hối trao ký ức" }
-  - { ch: "ch33.md", title: "The Prince's Tale", date: "02/05/1998", zone: "VP HT (Chậu Tưởng Ký)", gate: "G_Y7_04 MỞ TOÀN BỘ (Lily Evans, Patronus Nai cái, thỏa thuận chết, Harry là mảnh hồn thứ 7!)" }
-  - { ch: "ch34.md", title: "The Forest Again", date: "02/05/1998", zone: "Rừng Cấm", gate: "Mở trái Snitch (Đá Phục sinh); gặp James, Lily, Sirius, Lupin; chịu Avada Kedavra tự nguyện!" }
-  - { ch: "ch35.md", title: "King's Cross", date: "02/05/1998 (Cõi Giữa)", zone: "Ga King's Cross trắng xóa", gate: "Đối thoại cuối với Dumbledore; sinh vật da lột dưới ghế; chọn quay lại sống" }
-  - { ch: "ch36.md", title: "The Flaw in the Plan", date: "02/05/1998 bình minh", zone: "Rừng Cấm -> Đại Sảnh Đường", gate: "G_Y7_05 (Narcissa nói dối, Neville chém Nagini, Molly hạ Bellatrix, Elder Wand qua Draco -> Harry!)" }
-  - { ch: "epilogue.md", title: "Nineteen Years Later", date: "01/09/2017", zone: "Sân ga 9 3/4", gate: "Albus Severus Potter, Scorpius Malfoy, Rose Granger-Weasley, Teddy x Victoire" }
+translator_vn: "Lý Lan (NXB Trẻ, 27/10/2007)"
+book_stats:
+  chapters: 36
+  epilogue: 1
+  words_en: 198227
+  pages_uk_us: "~607-759"
+  epigraphs:
+    - "Aeschylus (The Libation Bearers): bi kịch Hy Lạp đa thần — vết thương phát sinh từ bên trong gia tộc và phương thuốc chữa cũng ở ngay bên trong."
+    - "William Penn (More Fruits of Solitude): truyền thống Cơ Đốc giáo Quaker — cái chết chỉ là băng qua thế giới như bạn bè vượt biển."
+triggers: ["Q7", "B7", "DH", "Bảo bối Tử thần", "Deathly Hallows", "1997", "1998", "Bảy Potter", "Gringotts", "Godric's Hollow", "Phủ Malfoy", "Lều Hét", "Trận chiến Hogwarts", "Nineteen Years Later", "b7_dh"]
+timeline_locks:
+  - "27/07/1997: Chiến dịch Bảy Potter (Hedwig & Moody tử trận; đũa Lucius gãy vỡ; George mất tai trái)."
+  - "31/07/1997: Harry tròn 17 tuổi (hết The Trace); đọc di chúc đúng 31 ngày sau 30/06/1997."
+  - "01/08/1997: Đám cưới Bill-Fleur; Bộ sụp đổ, Scrimgeour chết; kích hoạt Taboo lần đầu ở quán cà phê."
+  - "02/09/1997: Đột nhập Bộ Pháp thuật; mất vĩnh viễn Grimmauld #12; Ron Splinched; Gregorovitch chết đêm cùng ngày."
+  - "24-27/12/1997: Thung lũng Godric (24/12, gãy đũa Nhựa ruồi) -> Giáng sinh đọc sách Skeeter (25/12) -> Rừng Dean phá Mề đay (26/12) -> Nhà Lovegood (27/12)."
+  - "03/1998: Bị Snatchers bắt -> Phủ Malfoy (Pettigrew, Grindelwald, Dobby chết; giật 3 đũa từ Draco!)."
+  - "01-02/05/1998: Gringotts (01/05) -> Trận chiến Hogwarts (01-02/05; Snape chết tại Lều Hét [T1], phim đổi Nhà thuyền [T4]; Voldemort chết bình minh 02/05)."
+hbo_t5_crossref: "Cập nhật 30/12/2026: HBO S1 Ep.1 (The Boy Who Lived, chiếu 25/12/2026) mở màn bằng hồi ức 31/10/1981 trích từ DH17 (có cậu bé hóa trang bộ xương)."
+vn_numbering_note: "Một số bản số hóa không chính thức trên mạng bị thiếu Ch.21 nên đánh số Căn nhà vỏ sò = 24, Gringotts = 25; chuẩn T1 và bản in NXB Trẻ = Ch.25 và Ch.26."
+horcrux_destruction_log:
+  - { item: "Mề đay Slytherin", destroyed: "1997-12-26", ch: "ch19.md", method: "Gươm Gryffindor (Ron Weasley)" }
+  - { item: "Cúp Helga Hufflepuff", destroyed: "1998-05-02 rạng sáng", ch: "ch31.md", method: "Nanh Tử xà Basilisk (Hermione Granger, Phòng chứa Bí mật)" }
+  - { item: "Vương miện Rowena Ravenclaw", destroyed: "1998-05-02 rạng sáng", ch: "ch31.md", method: "Lửa quỷ Fiendfyre (Vincent Crabbe gây ra, Phòng Yêu Cầu)" }
+  - { item: "Mảnh hồn thứ 7 trong Harry Potter", destroyed: "1998-05-02 trước bình minh", ch: "ch34.md -> ch35.md", method: "Avada Kedavra của chính Lord Voldemort (Rừng Cấm)" }
+  - { item: "Rắn Nagini", destroyed: "1998-05-02 bình minh", ch: "ch36.md", method: "Gươm Gryffindor (Neville Longbottom)" }
+elder_wand_chain_lock:
+  - "Gregorovitch -> Gellert Grindelwald (trộm, DH14/18) -> Albus Dumbledore (1945) -> Draco Malfoy (HBP27, 30/06/1997) -> Harry Potter (DH23, giật 3 đũa tại Phủ Malfoy 03/1998) -> trả về Ngôi mộ trắng (DH36, 02/05/1998; phim DH2 bẻ gãy ném vực!)."
+dead_lock_summary:
+  - { date: "1997-07", name: "Charity Burbage", ch: "ch01.md" }
+  - { date: "1997-07-27", name: "Hedwig", ch: "ch04.md" }
+  - { date: "1997-07-27", name: "Alastor 'Mad-Eye' Moody", ch: "ch05.md" }
+  - { date: "1997-08-01", name: "Rufus Scrimgeour", ch: "ch08.md / ch11.md" }
+  - { date: "1997-09-02 đêm", name: "Gregorovitch", ch: "ch14.md" }
+  - { date: "trước 1997-12-24", name: "Bathilda Bagshot", ch: "ch17.md" }
+  - { date: "1998-03", name: "Ted Tonks, Dirk Cresswell, Gornuk", ch: "ch22.md (báo qua Potterwatch)" }
+  - { date: "1998-03", name: "Peter Pettigrew, Gellert Grindelwald, Dobby", ch: "ch23.md" }
+  - { date: "1998-05-01 tối", name: "Bogrod & nhóm yêu tinh Gringotts báo tin", ch: "ch27.md" }
+  - { date: "1998-05-02 rạng sáng", name: "Vincent Crabbe, Fred Weasley", ch: "ch31.md" }
+  - { date: "1998-05-02 sáng sớm", name: "Severus Snape (tại Lều Hét [T1])", ch: "ch32.md" }
+  - { date: "1998-05-02 sáng sớm", name: "Remus Lupin, Nymphadora Tonks, Colin Creevey", ch: "ch33.md" }
+  - { date: "1998-05-02 bình minh", name: "Nagini, Bellatrix Lestrange, Lord Voldemort", ch: "ch36.md" }
+  - { note: "Lavender Brown trong T1 (ch32.md) chỉ ghi 'feebly stirring' (KHÔNG xác nhận chết); bản phim T4 DH2 xác nhận chết!" }
+chapters:
+  - ch: 1
+    file: "ch01.md"
+    title_en: "The Dark Lord Ascending"
+    title_vn: "Chúa tể Hắc Ám đang lên [cần đối chiếu bản in NXB Trẻ]"
+    date: "Cuối 07/1997 (ít ngày trước 27/07)"
+    zone: "Phủ Malfoy (Wiltshire)"
+    key_gate: "KG_DH01_01"
+    summary: "Snape vs Yaxley (Dawlish dính Confundus), Thicknesse bị Imperius, mượn đũa Du Lucius, chế giễu Tonks-Lupin, giết Charity Burbage cho Nagini, tù nhân hầm (Ollivander chưa lộ tên)."
+    film_part: "DH1 (rút gọn)"
+  - ch: 2
+    file: "ch02.md"
+    title_en: "In Memoriam"
+    title_vn: "Hoài niệm [cần đối chiếu bản in]"
+    date: "Cuối 07/1997 sáng"
+    zone: "Số 4 Privet Drive"
+    key_gate: "KG_DH02_01"
+    summary: "Đứt tay bởi mảnh gương Sirius (lóe mắt xanh Aberforth chưa lộ), tách trà nguội Dudley, tin giả Charity từ chức, điếu văn Elphias Doge vs bài phỏng vấn Rita Skeeter (900 trang)."
+    film_part: "DH1 (cắt gần sạch)"
+  - ch: 3
+    file: "ch03.md"
+    title_en: "The Dursleys Departing"
+    title_vn: "Cuộc ra đi của nhà Dursleys [cần đối chiếu bản in]"
+    date: "1997-07-27 (~20:30-20:55)"
+    zone: "Số 4 Privet Drive"
+    key_gate: "KG_DH03_01"
+    summary: "Dedalus Diggle & Hestia Jones hộ tống; Dudley làm lành ('waste of space', giải mã tách trà nguội); Petunia khóc ôm con rồi im lặng rời đi."
+    film_part: "DH1 (cắt bản rạp; Deleted Scenes giữ)"
+  - ch: 4
+    file: "ch04.md"
+    title_en: "The Seven Potters"
+    title_vn: "Bảy Potter (xác minh Tuổi Trẻ Online)"
+    date: "1997-07-27 (~21:00-21:50)"
+    zone: "Privet Drive -> Bầu trời Anh"
+    key_gate: "KG_DH04_01"
+    summary: "7 cặp hộ tống Đa Quả Dịch, mô-tô độ Arthur (tường gạch, lưới, lửa rồng), Hedwig chết + Firebolt nổ, Expelliarmus lên Stan Shunpike, Voldemort bay không chổi, lửa vàng bẻ gãy đũa Lucius."
+    film_part: "DH1 (Hedwig tự lao đỡ đòn)"
+  - ch: 5
+    file: "ch05.md"
+    title_en: "Fallen Warrior"
+    title_vn: "Chiến binh rơi rụng [cần đối chiếu bản in]"
+    date: "1997-07-27 đêm -> 28/07 rạng sáng"
+    zone: "Nhà Ted/Andromeda Tonks -> Hang Sóc"
+    key_gate: "KG_DH05_01"
+    summary: "Khóa Cảng bàn chải tóc; George mất tai trái (Sectumsempra, 'Saintlike/holey'); kiểm tra Grindylow của Lupin; Moody tử trận; thị kiến Voldemort tra khảo Ollivander."
+    film_part: "DH1 (cắt Ted/Andromeda)"
+  - ch: 6
+    file: "ch06.md"
+    title_en: "The Ghoul in Pyjamas"
+    title_vn: "Con ma xó mặc đồ ngủ [cần đối chiếu bản in]"
+    date: "1997-07-28 -> 30/07"
+    zone: "Hang Sóc"
+    key_gate: "KG_DH06_01"
+    summary: "Dời trụ sở về Hang Sóc; ma gác mái giả Ron bị spattergroit; Hermione sửa ký ức cha mẹ (Wendell & Monica Wilkins sang Úc); 12 Fail-Safe Ways; Secrets of the Darkest Art; nhà Delacour tới."
+    film_part: "DH1 (mở đầu câm Hermione Obliviate)"
+  - ch: 7
+    file: "ch07.md"
+    title_en: "The Will of Albus Dumbledore"
+    title_vn: "Di chúc của cụ Albus Dumbledore (xác minh NXB Trẻ)"
+    date: "1997-07-31"
+    zone: "Hang Sóc"
+    key_gate: "KG_DH07_01"
+    summary: "Giấc mơ Gregorovitch; sinh nhật 17t (đồng hồ Fabian Prewett, túi Mokeskin, nụ hôn Ginny); Scrimgeour đọc di chúc (31 ngày Decree; Deluminator, Beedle, Snitch 'I open at the close', giữ Gươm)."
+    film_part: "DH1 (cắt giấc mơ & quà)"
+  - ch: 8
+    file: "ch08.md"
+    title_en: "The Wedding"
+    title_vn: "Đám cưới (xác minh NXB Trẻ)"
+    date: "1997-08-01 (~15:00 -> tối)"
+    zone: "Lều cưới Hang Sóc"
+    key_gate: "KG_DH08_01"
+    summary: "Harry giả 'Barny Weasley', túi hạt cườm nặng; Krum nổi giận ký hiệu Grindelwald trên ngực Xenophilius; Muriel & Doge lộ nhà Dumbledore ở Godric's Hollow; Linh miêu Kingsley báo Bộ sụp đổ."
+    film_part: "DH1 (cắt Barny & Krum)"
+  - ch: 9
+    file: "ch09.md"
+    title_en: "A Place to Hide"
+    title_vn: "Một nơi để ẩn náu / Một nơi để trốn [cần đối chiếu bản in]"
+    date: "1997-08-01 đêm -> 02/08 sáng"
+    zone: "Tottenham Court Road -> Grimmauld #12"
+    key_gate: "KG_DH09_01"
+    summary: "Hermione nói tên Voldemort kích Taboo lần đầu; đánh Dolohov & Rowle; xóa ký ức quán cà phê; bẫy bụi Dumbledore & khóa lưỡi; tin Arthur; thị kiến Draco tra tấn Rowle."
+    film_part: "DH1 (đặt tên Luchino Caffé)"
+  - ch: 10
+    file: "ch10.md"
+    title_en: "Kreacher's Tale"
+    title_vn: "Câu chuyện của Kreacher (xác minh NXB Trẻ)"
+    date: "1997-08-02"
+    zone: "Số 12 Grimmauld Place"
+    key_gate: "KG_DH10_01"
+    summary: "Thư Lily 1981 & nửa ảnh rách (snitch trang 2 biến mất); giải mã R.A.B. = Regulus Arcturus Black; chuyện hang biển 1979 & Mundungus trộm Mề đay; tặng Mề đay giả cảm hóa Kreacher."
+    film_part: "DH1 (cắt sạch chuyện 1979)"
+  - ch: 11
+    file: "ch11.md"
+    title_en: "The Bribe"
+    title_vn: "Quà hối lộ [cần đối chiếu bản in]"
+    date: "1997-08-02 -> 04/08"
+    zone: "Số 12 Grimmauld Place"
+    key_gate: "KG_DH11_01"
+    summary: "Scrimgeour chết trong tra tấn; Ủy ban Đăng ký Gốc Muggle; Harry mắng Lupin 'kẻ hèn nhát' vụ Tonks mang thai; Kreacher vác chảo bắt Mundungus -> lộ Umbridge lấy Mề đay."
+    film_part: "DH1 (cắt sạch Lupin)"
+  - ch: 12
+    file: "ch12.md"
+    title_en: "Magic is Might"
+    title_vn: "Pháp thuật là quyền lực [cần đối chiếu bản in]"
+    date: "1997-08 -> 1997-09-02"
+    zone: "Whitehall -> Bộ Pháp thuật"
+    key_gate: "KG_DH12_01"
+    summary: "Snape làm Hiệu trưởng/Carrow Phó HT; cất tranh Phineas Nigellus; bẫy kẹo (Runcorn, Cattermole, Hopkirk) xả bồn cầu vào Bộ; tượng Magic is Might; Yaxley đòi dẹp mưa; tin Mary Cattermole."
+    film_part: "DH1 (cắt Phineas Nigellus)"
+  - ch: 13
+    file: "ch13.md"
+    title_en: "The Muggle-Born Registration Commission"
+    title_vn: "Ủy ban Đăng ký Phù thủy Gốc Muggle [cần đối chiếu bản in]"
+    date: "1997-09-02"
+    zone: "VP Umbridge & Phòng xử 10 -> Grimmauld"
+    key_gate: "KG_DH13_01"
+    summary: "Lấy mắt giả Moody trên cửa; Meteolojinx Recanto; mèo Patronus Umbridge & bịa nhà Selwyn; tráo Mề đay Geminio; cứu Mary Cattermole; Yaxley bám tay lộ Grimmauld; Ron Splinched."
+    film_part: "DH1 (giữ sát cao trào)"
+  - ch: 14
+    file: "ch14.md"
+    title_en: "The Thief"
+    title_vn: "Kẻ trộm [cần đối chiếu bản in]"
+    date: "1997-09-02 tối -> đêm"
+    zone: "Rừng cắm trại đầu tiên (+ xưởng Gregorovitch)"
+    key_gate: "KG_DH14_01"
+    summary: "3 giọt Bạch tiễn chữa Ron; lều Perkins & bộ 4 bùa (Salvio Hexia, Protego Totalum, Repello Muggletum, Muffliato); Harry đeo Mề đay; thị kiến Voldemort giết Gregorovitch thấy trộm tóc vàng."
+    film_part: "DH1 (giữ sát)"
+  - ch: 15
+    file: "ch15.md"
+    title_en: "The Goblin's Revenge"
+    title_vn: "Yêu tinh rửa hận [cần đối chiếu bản in]"
+    date: "1997-09-03 -> ~11/1997"
+    zone: "Rừng & bờ sông nước Anh"
+    key_gate: "KG_DH15_01"
+    summary: "Chôn mắt Moody dưới cây già; Mề đay làm yếu Patronus; Wool's Orphanage đã phá; nghe lỏm Ted Tonks, Dirk, Dean, Griphook, Gornuk (Gươm Gringotts giả!); Phineas bị bịt mắt; Ron bỏ đi."
+    film_part: "DH1 (cắt 5 người chạy trốn; thêm cảnh nhảy O Children)"
+  - ch: 16
+    file: "ch16.md"
+    title_en: "Godric's Hollow"
+    title_vn: "Thung lũng Godric (xác minh NXB Trẻ)"
+    date: "Cuối 11 -> 1997-12-24 tối"
+    zone: "Thung lũng Godric"
+    key_gate: "KG_DH16_01"
+    summary: "Polyjuice Muggle trung niên; bia chiến tranh biến tượng Potter; 3 mộ (Kendra/Ariana, Ignotus Peverell mang ký hiệu Tam Bảo, James/Lily); phế tích nhà Potter & gặp bà lão Bathilda."
+    film_part: "DH1 (cắt Polyjuice & tượng Potter)"
+  - ch: 17
+    file: "ch17.md"
+    title_en: "Bathilda's Secret"
+    title_vn: "Bí mật của bà Bathilda [cần đối chiếu bản in]"
+    date: "1997-12-24 đêm"
+    zone: "Nhà Bathilda Bagshot"
+    key_gate: "KG_DH17_01"
+    summary: "Khung ảnh bị trộm & ảnh Grindelwald trẻ; tiếng 'Come!' Xà ngữ; bẫy Nagini chui khỏi xác Bathilda; Confringo làm gãy đũa Nhựa ruồi; hồi ức 31/10/1981 (cậu bé hóa trang bộ xương)."
+    film_part: "DH1 (+ T5 HBO Ep.1 dùng hồi ức 1981!)"
+  - ch: 18
+    file: "ch18.md"
+    title_en: "The Life and Lies of Albus Dumbledore"
+    title_vn: "Chuyện đời và chuyện xạo của Albus Dumbledore [cần đối chiếu bản in]"
+    date: "1997-12-25"
+    zone: "Lều cắm trại rừng vắng"
+    key_gate: "KG_DH18_01"
+    summary: "Reparo đũa Nhựa ruồi thất bại -> mượn đũa gỗ Nho Hermione; nhận diện Grindelwald; đọc chương 'The Greater Good' (Veritaserum, Ivor Dillonsby, Nurmengard); cãi vã vỡ mộng Dumbledore."
+    film_part: "DH1 (cắt sạch lá thư 1899)"
+  - ch: 19
+    file: "ch19.md"
+    title_en: "The Silver Doe"
+    title_vn: "Con hươu bạc (xác minh NXB Trẻ)"
+    date: "1997-12-26"
+    zone: "Rừng Dean (Forest of Dean)"
+    key_gate: "KG_DH19_01"
+    summary: "Con hươu cái bạc dẫn tới hồ băng chứa Gươm; Ron cứu Harry (Deluminator cầu xanh!), tặng đũa Gai đen (blackthorn), đâm nát Mề đay Slytherin (mở bằng Xà ngữ); Protego chắn Hermione đánh Ron."
+    film_part: "DH1 (giữ cực ấn tượng)"
+  - ch: 20
+    file: "ch20.md"
+    title_en: "Xenophilius Lovegood"
+    title_vn: "Ông Xenophilius Lovegood [cần đối chiếu bản in]"
+    date: "1997-12-27 sáng -> chiều (đính chính HP Lexicon)"
+    zone: "Rừng Dean -> Nhà Lovegood"
+    key_gate: "KG_DH20_01"
+    summary: "Ron giải thích Bùa Taboo; ký hiệu Tam Bảo thay chữ A trong thư Dumbledore; nhà hình quân Xe, trà Gurdyroots, sừng Erumpent hạng B, tranh trần nhà 'friends' phòng Luna; lần đầu nghe Deathly Hallows."
+    film_part: "DH1 (cắt tranh 'friends' & Taboo sáng)"
+  - ch: 21
+    file: "ch21.md"
+    title_en: "The Tale of the Three Brothers"
+    title_vn: "Chuyện kể về Ba Anh Em (xác minh NXB Trẻ)"
+    date: "1997-12-27 chiều muộn"
+    zone: "Nhà Lovegood"
+    key_gate: "KG_DH21_01"
+    summary: "Đọc Beedle gốc Runes (3 Bảo bối Peverell); lộ Luna bị bắt trên tàu; nổ sừng Erumpent; Travers & Selwyn đột nhập; Hermione lộ thoáng mặt Harry, Deprimo, Obliviate Xenophilius thoát thân."
+    film_part: "DH1 (hoạt hình Ben Hibon kinh điển)"
+  - ch: 22
+    file: "ch22.md"
+    title_en: "The Deathly Hallows"
+    title_vn: "Những Bảo bối Tử thần (xác minh NXB Trẻ)"
+    date: "1997-12-27 đêm -> 03/1998"
+    zone: "Rừng vắng"
+    key_gate: "KG_DH22_01"
+    summary: "Harry ám ảnh Master of Death; đài Potterwatch (River, Royal, Romulus, Rapier/Rodent; báo chết Ted/Dirk/Gornuk); Harry lỡ gọi Voldemort phá Taboo; Stinging Jinx biến dạng mặt -> bị Snatchers bắt."
+    film_part: "DH1 (cắt Potterwatch & phạm Taboo)"
+  - ch: 23
+    file: "ch23.md"
+    title_en: "Malfoy Manor"
+    title_vn: "Thái ấp Malfoy (xác minh NXB Trẻ)"
+    date: "1998-03"
+    zone: "Phủ Malfoy & Nurmengard"
+    key_gate: "KG_DH23_01"
+    summary: "Tên giả (Vernon Dudley/Barny/Penelope); Draco do dự che Harry; Bellatrix tra tấn Hermione; Pettigrew bị tay bạc siết chết; Voldemort giết Grindelwald; Dobby hạ đèn chùm, Harry giật 3 đũa Draco; Dobby chết."
+    film_part: "DH1 kết (khác: Grindelwald sống, khắc chữ Mudblood)"
+  - ch: 24
+    file: "ch24.md"
+    title_en: "The Wandmaker"
+    title_vn: "Thợ làm đũa phép (xác minh NXB Trẻ)"
+    date: "1998-03"
+    zone: "Shell Cottage & Ngôi mộ trắng"
+    key_gate: "KG_DH24_01"
+    summary: "Đào mộ Dobby tay không ('a free elf', nỗi đau chặn Voldemort!); giao kèo mập mờ với Griphook về Cúp Hufflepuff; thẩm vấn Ollivander (Wandlore, đũa Nhựa ruồi không sửa được); Voldemort phá Ngôi mộ trắng."
+    film_part: "DH1 kết (mộ trắng) + DH2 mở (Dobby/Griphook/Ollivander)"
+  - ch: 25
+    file: "ch25.md"
+    title_en: "Shell Cottage"
+    title_vn: "Căn nhà vỏ sò (xác minh NXB Trẻ)"
+    date: "Cuối 03 -> 04/1998"
+    zone: "Shell Cottage"
+    key_gate: "KG_DH25_01"
+    summary: "Lập kế hoạch Gringotts, đũa Bellatrix của Hermione; Teddy Lupin chào đời (Harry làm cha đỡ đầu!); cảnh báo luật sở hữu Yêu tinh của Bill; Ollivander làm đũa mới tặng Luna."
+    film_part: "DH2 (cắt Teddy & cảnh báo Bill)"
+  - ch: 26
+    file: "ch26.md"
+    title_en: "Gringotts"
+    title_vn: "Gringotts"
+    date: "1998-05-01 sáng -> chiều"
+    zone: "Hẻm Xéo & Gringotts"
+    key_gate: "KG_DH26_01"
+    summary: "Dragomir Despard, Travers & Marius (Confundo); Imperio lên Bogrod/Travers; Thief's Downfall & Cushioning Charm; rồng mù Ironbelly + Clankers; Gemino/Flagrante; Griphook cướp Gươm; Defodio thoát."
+    film_part: "DH2 (đổi Cushioning -> Arresto Momentum)"
+  - ch: 27
+    file: "ch27.md"
+    title_en: "The Final Hiding Place"
+    title_vn: "Nơi ẩn náu cuối cùng [cần đối chiếu bản in]"
+    date: "1998-05-01 chiều -> tối"
+    zone: "Hồ núi & Phủ Malfoy (thị kiến)"
+    key_gate: "KG_DH27_01"
+    summary: "Rời lưng rồng xuống hồ; Voldemort giết sạch Bogrod & yêu tinh Gringotts; tự rà soát Horcrux (Gaunt, Hang động, Hogwarts/Ravenclaw, nhốt Nagini sát bên)."
+    film_part: "DH2 (giữ cực kịch tính)"
+  - ch: 28
+    file: "ch28.md"
+    title_en: "The Missing Mirror"
+    title_vn: "Tấm gương thất lạc [cần đối chiếu bản in]"
+    date: "1998-05-01 tối"
+    zone: "Hogsmeade & Quán Đầu Heo"
+    key_gate: "KG_DH28_01"
+    summary: "Caterwauling Charm, Accio Cloak thất bại; Dê Patronus của Aberforth; bi kịch thật về Ariana (1899), Percival & Kendra; hầm chân dung Ariana -> Neville Longbottom đầy sẹo đón vào trường."
+    film_part: "DH2 (cắt gần 90% chuyện Ariana)"
+  - ch: 29
+    file: "ch29.md"
+    title_en: "The Lost Diadem"
+    title_vn: "Chiếc mũ miện thất lạc [cần đối chiếu bản in]"
+    date: "1998-05-01 tối muộn"
+    zone: "Phòng Yêu Cầu & Tháp Ravenclaw"
+    key_gate: "KG_DH29_01"
+    summary: "Hội ngộ D.A., bà Augusta đánh Dawlish vào St. Mungo; 5 ngoại lệ Định luật Gamp; Luna & Terry Boot chỉ Vương miện; câu đố vòng gõ Đại bàng; Alecto Carrow phục kích bấm Dấu hiệu Hắc ám."
+    film_part: "DH2 (cắt sạch Tháp Ravenclaw)"
+  - ch: 30
+    file: "ch30.md"
+    title_en: "The Sacking of Severus Snape"
+    title_vn: "Tống cổ Severus Snape [cần đối chiếu bản in]"
+    date: "1998-05-01 đêm muộn"
+    zone: "Tháp Ravenclaw & Hành lang"
+    key_gate: "KG_DH30_01"
+    summary: "Câu đố 'nonbeing' của McGonagall; Amycus nhổ nước bọt -> Harry Crucio thành công lần đầu; đấu đỉnh cao McGonagall vs Snape (lửa->rắn->dao->giáp); Snape bay qua cửa sổ; 3 mèo Patronus & Filch."
+    film_part: "DH2 (dời xuống Đại Sảnh Đường, hất lệch Carrow)"
+  - ch: 31
+    file: "ch31.md"
+    title_en: "The Battle of Hogwarts"
+    title_vn: "Trận chiến ở Hogwarts (xác minh NXB Trẻ)"
+    date: "1998-05-02 rạng sáng"
+    zone: "Đại Sảnh, Phòng Yêu Cầu & Hành lang"
+    key_gate: "KG_DH31_01"
+    summary: "Pansy, 'done a bunk', Piertotum Locomotor; Percy xin lỗi; Helena Ravenclaw (Nam tước Đẫm máu, Albania, HBP24); Ron/Hermione phá Cúp dưới Phòng chứa; Fiendfyre giết Crabbe & hủy Vương miện; Fred chết."
+    film_part: "DH2 (đổi Goyle chết; Fred chết ngoài màn hình)"
+  - ch: 32
+    file: "ch32.md"
+    title_en: "The Elder Wand"
+    title_vn: "Đũa phép Cơm nguội (xác minh NXB Trẻ)"
+    date: "1998-05-02 sáng sớm"
+    zone: "Sân chiến trường & Lều Hét (Shrieking Shack!)"
+    key_gate: "KG_DH32_01"
+    summary: "Giấu xác Fred hốc giáp; nhện Acromantula; Lavender ('feebly stirring' [T1]); 3 Patronus Luna/Ernie/Seamus; Lều Hét: Voldemort sai Nagini giết Snape; 'Look... at... me...' & trao lọ ký ức bạc."
+    film_part: "DH2 (ĐỔI sang Nhà thuyền Boathouse & xác nhận Lavender chết)"
+  - ch: 33
+    file: "ch33.md"
+    title_en: "The Prince's Tale"
+    title_vn: "Câu chuyện của Hoàng tử (xác minh NXB Trẻ)"
+    date: "1998-05-02 gần bình minh (+ 1969->1998)"
+    zone: "Đại Sảnh & VP HT (Chậu Tưởng Ký)"
+    key_gate: "KG_DH33_01"
+    summary: "Lupin, Tonks & Colin Creevey tử trận; đình chiến 1 giờ; mật khẩu 'Dumbledore'; tuổi thơ Cokeworth, Lily cắt đứt 1976, 'Always', 'pig for slaughter', Bảy Potter/tai George/Con nai bạc, Harry là mảnh hồn 7!"
+    film_part: "DH2 (dời cảnh khóc 1981 về Godric; cắt Bảy Potter/tai George)"
+  - ch: 34
+    file: "ch34.md"
+    title_en: "The Forest Again"
+    title_vn: "Lại vào Rừng Cấm [cần đối chiếu bản in]"
+    date: "1998-05-02 trước bình minh"
+    zone: "Lâu đài -> Rừng Cấm"
+    key_gate: "KG_DH34_01"
+    summary: "Dặn riêng Neville giết rắn Nagini; lướt qua Ginny không chào; mở Snitch ('I am about to die'); Đá Phục sinh gọi James/Lily/Sirius/Lupin; buông Đá xuống rêu; tự nguyện trúng Avada Kedavra."
+    film_part: "DH2 (thêm cảnh chia tay Ron–Hermione)"
+  - ch: 35
+    file: "ch35.md"
+    title_en: "King's Cross"
+    title_vn: "Ngã tư Vua / Nhà ga King's Cross [cần đối chiếu bản in]"
+    date: "1998-05-02 (Cõi Giữa)"
+    zone: "Ga King's Cross trắng xóa"
+    key_gate: "KG_DH35_01"
+    summary: "Sinh vật da lột dưới ghế; máu Lily trong Voldemort (GF32) neo Harry sống; bí mật lửa vàng đũa Nhựa ruồi (DH4); Dumbledore thú tội trọn về 1899/Ariana/Grindelwald; 'inside your head... real?' -> quay lại sống."
+    film_part: "DH2 (cắt cơ chế máu GF32 & thú tội 1899)"
+  - ch: 36
+    file: "ch36.md"
+    title_en: "The Flaw in the Plan"
+    title_vn: "Lỗ hổng trong kế hoạch [cần đối chiếu bản in]"
+    date: "1998-05-02 bình minh -> sáng"
+    zone: "Rừng Cấm -> Sân trường -> Đại Sảnh -> VP HT"
+    key_gate: "KG_DH36_01"
+    summary: "Narcissa nói dối cứu Harry; Neville chém Nagini; Kreacher/Grawp/Nhân mã/Hogsmeade; Molly hạ Bellatrix; đối thoại 'Tom Riddle' & Elder Wand qua Draco -> Voldemort chết phàm tục; sửa đũa Nhựa ruồi."
+    film_part: "DH2 (đấu sân vắng, hóa tro, bẻ gãy Đũa Cơm nguội)"
+  - ch: 37
+    file: "epilogue.md"
+    title_en: "Nineteen Years Later"
+    title_vn: "Mười chín năm sau (xác minh NXB Trẻ)"
+    date: "2017-09-01 sáng"
+    zone: "Sân ga 9 3/4, King's Cross"
+    key_gate: "KG_DH_EPILOGUE"
+    summary: "Albus Severus, James Sirius, Lily Luna; Rose & Hugo (Ron Confundus thi bằng lái!); Scorpius Malfoy & gật đầu Draco; Teddy x Victoire; Neville GS Thảo dược; 19 năm sẹo không đau."
+    film_part: "DH2 (giữ rất sát nguyên tác)"
