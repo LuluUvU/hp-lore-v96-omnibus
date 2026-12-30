@@ -1,0 +1,74 @@
+```yaml
+shard_id: "b8_cc_act2_a"
+scope: "ON_DEMAND"
+format: "SCENE_BY_SCENE_SCRIPT_GRAPH"
+era_lock: "2020-09-02 đêm -> 1994-11-24 (Hồi 2, Cảnh 2.1 -> 2.7 — TL0_PRIME -> rẽ TL1)"
+source_layers: ["T3:PREQUEL-STAGE", "T1:CORE-BOOKS"]
+translator_vn: "Như Mai (NXB Trẻ, 2017)"
+triggers: ["CC2.1", "CC2.2", "CC2.3", "CC2.4", "CC2.5", "CC2.6", "CC2.7", "Cupboard Under the Stairs dream", "Durmstrang robes", "Bane hooves", "black cloud", "bulbous buildings", "First Task 1994", "Ludo Bagman Sonorus", "Expelliarmus Cedric"]
+```
+
+# B8_CC_ACT2_A: Hồi 2 · Cụm Cảnh `2.1 -> 2.7` (Ác mộng -> Rừng Cấm -> Vòng 1 năm 1994)
+
+## Cảnh 2.1 — Giấc mơ: Privet Drive, Tủ chén gầm cầu thang
+- Không gian & nhân vật: Không gian ác mộng hồi tưởng tuổi 10 của Harry; Dì Petunia và Harry nhỏ (Young Harry), chuyển tiếp tiếng Voldemort và bóng Albus mặc áo chùng Durmstrang.
+- Diễn biến: Petunia đánh thức Harry giữa đêm mắng chiếc nồi chưa rửa sạch và nhắc lại nỗi thất vọng khi nhận nuôi cậu ("cố cải thiện cháu nhưng vô vọng"); cơn ác mộng bỗng rẽ sang hình ảnh Albus Severus mặc áo đỏ–đen Durmstrang gào gọi giữa khói đen và tiếng rít của Voldemort!
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Nỗi tự ti bị chối bỏ từ tủ chén năm 10 tuổi cộng hưởng trực tiếp với nỗi sợ mất con trai Albus ở tuổi 40.
+  - Chi tiết đắt giá & ý nghĩa: Chi tiết Albus mặc áo chùng Durmstrang trong mơ là tín hiệu trực giác/thị kiến thực từ vết sẹo kéo thẳng Harry tới Rừng Cấm tìm con.
+  - Điềm báo & dấu mốc canon: Khởi động chuỗi giấc mơ nhắc lại sang chấn quá khứ (tiền đề cho quyết định sai lầm khi Harry gán "đám mây đen" cho Scorpius!).
+  - Đối chiếu chuyển thể: Giữ nguyên ở cả bản gốc 2 phần (2016) và bản rút gọn 1 phần (2021+), dàn dựng bằng ánh sáng tương phản lạnh.
+
+## Cảnh 2.2 — Cầu thang nhà Harry & Ginny Potter (`2020-09-02` đêm muộn)
+- Không gian & nhân vật: Cầu thang gỗ nhà Potter; Harry (vừa bật dậy hốt hoảng) và Ginny.
+- Diễn biến: Harry kể ngắn gọn cho Ginny về giấc mơ Albus mặc áo chùng Durmstrang kèm cơn đau sẹo và quả quyết rằng hai đứa đang ở gần hoặc ngay trong khuôn viên Hogwarts. Hai vợ chồng lập tức chuẩn bị khởi hành tới trường ngay trong đêm.
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Sự trực diện quyết đoán trở lại nơi Harry khi anh thoát khỏi sự bế tắc bàn giấy để lao vào hành động cứu con; Ginny đứng ngay cạnh làm điểm tựa lý trí vững chãi.
+  - Chi tiết đắt giá & ý nghĩa: Mở đầu mối nối trực tiếp sang cuộc họp khẩn tại phòng Hiệu trưởng McGonagall.
+  - Điềm báo & dấu mốc canon: Khẳng định lại việc vết sẹo đau gắn với mối nguy thực địa liên quan tới dòng máu Riddle (Delphi).
+  - Đối chiếu chuyển thể: Cảnh chuyển nhịp ngắn, giữ trọn ở cả 2 bản sân khấu.
+
+## Cảnh 2.3 — Hogwarts, Văn phòng Hiệu trưởng (`2020-09-02` khuya)
+- Không gian & nhân vật: Văn phòng Hiệu trưởng Minerva McGonagall; McGonagall, Harry, Ginny (cùng Ron/Hermione/Draco nhập đoàn tìm kiếm).
+- Diễn biến: Harry thông báo chắc chắn Albus và Scorpius đang quanh khu vực Hogwarts vì hình ảnh áo chùng Durmstrang. McGonagall lập tức huy động toàn bộ lực lượng tìm kiếm quanh khu đất trường và Rừng Cấm.
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Bầu không khí đoàn kết thời chiến 1998 tạm quay lại giữa các cựu chiến binh Hogwarts, dù nỗi nghi kỵ ngầm vẫn lơ lửng quanh Draco.
+  - Chi tiết đắt giá & ý nghĩa: Khẳng định rõ vị thế Hiệu trưởng đầy uy quyền của Minerva McGonagall vào năm 2020.
+  - Điềm báo & dấu mốc canon: Trực tiếp dẫn tới cảnh Harry một mình gặp Nhân mã Bane ở Cảnh 2.5.
+  - Đối chiếu chuyển thể: Rút ngắn thoại phụ ở bản 1 phần để đẩy nhanh sang Rừng Cấm.
+
+## Cảnh 2.4 — Bìa Rừng Cấm (dạy Expelliarmus & áo Durmstrang)
+- Không gian & nhân vật: Bìa Rừng Cấm tối tăm (`2020-09`); Albus, Scorpius, Delphi.
+- Diễn biến: Delphi hướng dẫn Albus tập luyện bùa giải giới Expelliarmus — lần đầu tiên Albus thực hiện thành công một bùa chiến đấu sắc bén! Cô trao hai bộ áo chùng Durmstrang để hai cậu trà trộn vào khán giả Vòng 1 Tam Pháp Thuật (1994) và viện cớ mình quá lớn tuổi dễ lộ nên đứng chờ ngoài bìa rừng. Albus và Scorpius chốt lời "làm thôi" rồi xoay Prototype Time-Turner.
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Sự tự tin mới nảy nở nơi Albus khi làm thành công đúng bùa tủ của cha — nhưng trớ trêu lại dùng nó để phá hỏng lịch sử dưới sự dẫn dắt của Delphi!
+  - Chi tiết đắt giá & ý nghĩa: Chi tiết Delphi kiên quyết từ chối đi cùng về 1994 vừa khớp vỏ bọc "tránh gây nghi ngờ" vừa ngầm che giấu kế hoạch thực sự là đẩy hai cậu gánh trọn rủi ro xoáy thời gian.
+  - Điềm báo & dấu mốc canon: Phục bút trực tiếp cho câu chuyện Hermione nghi ngờ Krum/Durmstrang -> bỏ Dạ vũ Krum ở nhánh TL1!
+  - Đối chiếu chuyển thể: Giữ nguyên ở cả bản 2 phần lẫn 1 phần.
+
+## Cảnh 2.5 — Bên trong Rừng Cấm: Cuộc gặp Nhân mã Bane
+- Không gian & nhân vật: Sâu trong Rừng Cấm (đoàn người tìm kiếm tan dần chỉ còn 1 mình Harry); Harry Potter và Nhân mã Bane (lần đầu gặp lại sau OP33/DH36!).
+- Diễn biến: Nghe tiếng vó ngựa dồn dập giữa rừng cây dày đặc, Harry bất ngờ chạm mặt Nhân mã Bane. Bane cảnh báo lạnh lẽo rằng các vì sao cho thấy có một "đám mây đen" (black cloud) đang lơ lửng ngay quanh Albus Severus — ám chỉ nguy cơ tai họa lớn nếu Harry không cảnh giác.
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Harry lại mắc đúng lỗi diễn giải mù quáng lời tiên tri giống cách Voldemort tự hiểu sai năm 1980 — anh lập tức gán "đám mây đen" cho Scorpius Malfoy thay vì Delphi!
+  - Chi tiết đắt giá & ý nghĩa: Bane giữ nguyên giọng nói xa cách kiêu hãnh không thay đổi từ PS15, tạo sợi dây liên kết nhất quán với T1.
+  - Điềm báo & dấu mốc canon: Chính câu cảnh báo của Bane đẩy Harry ra quyết định tàn nhẫn chia cắt Albus–Scorpius ở Cảnh 2.10!
+  - Đối chiếu chuyển thể: Hiệu ứng tiếng vó ngựa vây quanh khán giả trong nhà hát tạo áp lực cực chân thực.
+
+## Cảnh 2.6 — Bìa Rừng Cấm (nhìn thấy Hogwarts năm 1994!)
+- Không gian & nhân vật: Khoảng hở giữa tán cây mở thẳng tầm mắt ra lâu đài Hogwarts rực sáng; Albus và Scorpius (đã du hành thành công về ngày 24/11/1994!).
+- Diễn biến: Hai cậu bé đứng sững trước cảnh tòa lâu đài cổ lộng lẫy (kịch bản miêu tả "khối công trình và tháp phình tròn kỳ vĩ"). Scorpius xúc động nhớ lại hồi 10 tuổi ngày nào cũng đọc Daily Prophet mong có chuyện gì xảy ra để khỏi tới trường (vì cha Draco từng không thích Hogwarts — chi tiết gây tranh luận thú vị trong cộng đồng fan!), nhưng ngay khoảnh khắc nhìn thấy nó cậu vẫn rùng mình thích thú.
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Cho thấy sự mềm mại nhân văn và khao khát được thuộc về một mái nhà của Scorpius ngay cả khi cậu luôn sống trong mặc cảm bị xa lánh.
+  - Chi tiết đắt giá & ý nghĩa: Chi tiết "bố Draco vốn không thích Hogwarts lắm" (được diễn giải hợp lý là do dư chấn Y6–Y7 ở HBP/DH chứ không phải Y1–Y5!) tạo chiều sâu cho gia đình Malfoy hậu chiến.
+  - Điềm báo & dấu mốc canon: Xác lập khoảnh khắc chuyển thời gian thành công đầu tiên không bị giới hạn an toàn.
+  - Đối chiếu chuyển thể: Đèn sân khấu đổi từ tông lạnh u ám sang vàng rực cổ tích của năm 1994.
+
+## Cảnh 2.7 — Giải Tam Pháp Thuật, Bìa Rừng Cấm 1994 (Vòng 1!)
+- Không gian & nhân vật: Đấu trường Rồng Vòng 1 (ngày 24/11/1994); Ludo Bagman (dùng Sonorus làm bình luận viên hào hứng!), Cedric Diggory (cầm đũa chuẩn bị đối mặt Rồng), đám đông khán giả 1994, Albus & Scorpius (mặc áo chùng Durmstrang!).
+- Diễn biến: Giữa tiếng reo hò cuồng nhiệt giới thiệu cuộc thi của Ludo Bagman, Albus và Scorpius lách qua đám đông -> Albus tung bùa Expelliarmus giải giới thành công cây đũa của Cedric Diggory ngay trước mũi con Rồng Thụy Điển! Vừa hả hê chưa kịp tính đường lui, đồng hồ cát Prototype Time-Turner rung giật dữ dội đủ giới hạn 5 phút và kéo phắt hai cậu về lại năm 2020!
+- Tâm lý, bình luận & đối chiếu chuyển thể:
+  - Chuyển biến tâm lý: Niềm phấn khích ngây thơ khi tin mình vừa "sửa chữa được lỗi của lịch sử" chuẩn bị sụp đổ thê thảm ngay Cảnh 2.8.
+  - Chi tiết đắt giá & ý nghĩa: Đưa nhân vật Ludo Bagman (bị cắt sạch khỏi phim WB Q4!) trở lại sống động đúng chất "người dẫn chương trình hào nhoáng nhất trần đời" của nguyên tác T1!
+  - Điềm báo & dấu mốc canon: Một cú Expelliarmus tưởng nhỏ nhặt đã thay đổi phản ứng tình cảm của Hermione Granger năm 1994 -> kích hoạt nhánh TL1_ALT_RON_PADMA!
+  - Đối chiếu chuyển thể: Giữ nguyên ở cả 2 bản sân khấu; âm thanh giật lùi thời gian chốt thẳng sang Bệnh thất TL1.
