@@ -1,19 +1,25 @@
----
-shard_id: "b8_cc_00_b8_cc_index"
+```yaml
+shard_id: "b8_cc_00_index"
 scope: "ON_DEMAND"
-format: "PLAYSCRIPT_BRANCH_INDEX"
-era_lock: "2017-2021 (+ 1981/1994/1995 Time-Turner Incursions)"
-source_layers: ["T3:PREQUEL-STAGE"]
-canon_policy: "ENABLED_FULL_CANON (Dual Time-Travel Rules isolated to ERA_2020+)"
----
-timeline_branches: ["TL0_PRIME", "TL1_ALT_RON_PADMA", "TL2_ALT_VOLDEMORT_WINS", "1981_INCURSION"]
-acts: []
-   - { file: "act1_a_scenes_01_06.md", act: "Hồi 1A", scenes: "1.1 -> 1.6 (6 cảnh FULL)", branch: "TL0_PRIME", date: "01/09/2017 -> 08/2020" }
-   - { file: "act1_b_scenes_07_13.md", act: "Hồi 1B", scenes: "1.7 -> 1.13 (7 cảnh FULL)", branch: "TL0_PRIME", date: "31/08 -> 01/09/2020" }
-   - { file: "act1_c_scenes_14_19.md", act: "Hồi 1C", scenes: "1.14 -> 1.19 (6 cảnh FULL)", branch: "TL0_PRIME", date: "01/09 -> 02/09/2020" }
-   - { file: "act2_a_scenes_01_07.md", act: "Hồi 2A", scenes: "2.1 -> 2.7 (7 cảnh FULL)", branch: "TL0 -> Vòng 1 (1994)", date: "09/2020 (+ 24/11/1994)" }
-   - { file: "act2_b_scenes_08_14.md", act: "Hồi 2B", scenes: "2.8 -> 2.14 (7 cảnh FULL)", branch: "TL1_ALT_RON_PADMA", date: "09/2020" }
-   - { file: "act2_c_scenes_15_20.md", act: "Hồi 2C", scenes: "2.15 -> 2.20 (6 cảnh FULL)", branch: "TL1 -> Vòng 2 (1995) -> TL2", date: "09/2020 (+ 24/02/1995)" }
+era_lock: "2017-09-01 -> 2021 (Cursed Child [T3:Q8] — Opt-in tách biệt 4 nhánh thời gian!)"
+source_layers: ["T3:PREQUEL-STAGE", "T1:CORE-BOOKS"]
+translator_vn: "Như Mai (NXB Trẻ, 2017)"
+triggers: ["Q8", "Cursed Child", "Đứa trẻ bị nguyền rủa", "b8_cc", "TL0", "TL1", "TL2", "1981_INCURSION", "Delphini"]
+contains: "Chỉ mục đầy đủ 4 Hồi / 75 cảnh tách lẻ thành 11 tệp (act1_a/b/c, act2_a/b/c, act3_a/b/c, act4_a/b) theo đúng đánh số kịch bản gốc in 2016!"
+branch_isolation_lock: "TUYỆT ĐỐI cách ly 4 nhánh TL0_PRIME | TL1_ALT_RON_PADMA | TL2_ALT_VOLDEMORT_WINS | 1981_INCURSION theo gate_knowledge_secrets_other_eras.yaml."
+files_11:
+  - { file: "act1_a_scenes_01_06.md", act: "Hồi 1A", scenes: "1.1 -> 1.6 (6 cảnh)", branch: "TL0_PRIME", date: "01/09/2017 -> 08/2020" }
+  - { file: "act1_b_scenes_07_13.md", act: "Hồi 1B", scenes: "1.7 -> 1.13 (7 cảnh)", branch: "TL0_PRIME", date: "31/08 -> 01/09/2020" }
+  - { file: "act1_c_scenes_14_19.md", act: "Hồi 1C", scenes: "1.14 -> 1.19 (6 cảnh)", branch: "TL0_PRIME", date: "01/09 -> 02/09/2020" }
+  - { file: "act2_a_scenes_01_07.md", act: "Hồi 2A", scenes: "2.1 -> 2.7 (7 cảnh)", branch: "TL0 -> Vòng 1 (1994)", date: "09/2020 (+ 24/11/1994)" }
+  - { file: "act2_b_scenes_08_14.md", act: "Hồi 2B", scenes: "2.8 -> 2.14 (7 cảnh)", branch: "TL1_ALT_RON_PADMA", date: "09/2020" }
+  - { file: "act2_c_scenes_15_20.md", act: "Hồi 2C", scenes: "2.15 -> 2.20 (6 cảnh)", branch: "TL1 -> Vòng 2 (1995) -> TL2", date: "09/2020 (+ 24/02/1995)" }
+  - { file: "act3_a_scenes_01_07.md", act: "Hồi 3A", scenes: "3.1 -> 3.7 (7 cảnh)", branch: "TL2_ALT_VOLDEMORT_WINS", date: "09/2020" }
+  - { file: "act3_b_scenes_08_14.md", act: "Hồi 3B", scenes: "3.8 -> 3.14 (7 cảnh)", branch: "TL2 -> TL0_PRIME", date: "1994/1995 -> 09/2020" }
+  - { file: "act3_c_scenes_15_21.md", act: "Hồi 3C", scenes: "3.15 -> 3.21 (7 cảnh)", branch: "TL0 -> 1995 -> 30/10/1981", date: "10/2020 (+ 24/06/1995)" }
+  - { file: "act4_a_scenes_01_08.md", act: "Hồi 4A", scenes: "4.1 -> 4.8 (8 cảnh)", branch: "TL0 + 1981_INCURSION", date: "10/2020 (+ 30–31/10/1981)" }
+  - { file: "act4_b_scenes_09_15.md", act: "Hồi 4B", scenes: "4.9 -> 4.15 (7 cảnh)", branch: "1981_INCURSION -> 2021", date: "31/10/1981 -> Hè 2021" }
+```
 
 ### [Bảng từ khóa Như Mai & Dấu vân tay thoại — tổng hợp Hồi 1 (`1.1 -> 1.19`)]
 
@@ -33,3 +39,21 @@ acts: []
 | "never had kids" | chưa từng có con [cần đối chiếu bản in] | `2.10` — Câu xúc phạm nặng nề của Harry với McGonagall |
 | "didn't matter whether the Malfoy line died with me" | chẳng hề gì dù dòng họ Malfoy chấm dứt ở tôi [cần đối chiếu bản in] | `2.15` — Điểm sáng nhân tính lớn nhất của Draco Malfoy! |
 | "Engorgio!" | Engorgio (Bùa Phóng to) | `2.20` — Trò phá Vòng 2 gây ra thế giới TL2 |
+
+### [Bảng từ khóa Như Mai & Dấu vân tay thoại — tổng hợp Hồi 3 (`3.1 -> 3.21`)]
+
+| Từ / cụm gốc (EN) | Bản dịch Như Mai (NXB Trẻ, 2017) | Cảnh & ghi chú nhận dạng thoại |
+| :--- | :--- | :--- |
+| "Head Boy potential" | tố chất Thủ lĩnh Nam sinh [cần đối chiếu bản in Như Mai] | `3.1` — Lời khen ngọt độc của Hiệu trưởng Umbridge |
+| "Did no one teach you to knock, boy?" | Không ai dạy trò gõ cửa à? [cần đối chiếu bản in] | `3.5` — Vân tay giọng thoại sắc lạnh không lẫn vào đâu của Snape |
+| "Cancel the goblins." | Hủy cuộc hẹn với đám yêu tinh đi [cần đối chiếu bản in] | `3.17` — Quyết đoán kiểu Bộ trưởng Hermione |
+| "I am the answer this world has been looking for" | Ta là câu trả lời thế giới này tìm kiếm [cần đối chiếu bản in] | `3.16` — Giọng cuồng tín lột mặt nạ của Delphini Riddle |
+
+### [Bảng từ khóa Như Mai & Dấu vân tay thoại — tổng hợp Hồi 4 (`4.1 -> 4.15`)]
+
+| Từ / cụm gốc (EN) | Bản dịch Như Mai (NXB Trẻ, 2017) | Cảnh & ghi chú nhận dạng thoại |
+| :--- | :--- | :--- |
+| "Shame on you, Hermione Granger." | Đáng xấu hổ thay, Hermione Granger [cần đối chiếu bản in Như Mai] | `4.1` — Uy nghiêm thẳng thắn của Hiệu trưởng McGonagall |
+| "fighting to protect Voldemort?" | đang chiến đấu để bảo vệ Voldemort à? [cần đối chiếu bản in] | `4.10` — Hài kịch nghịch lý đặc trưng của Ron Weasley |
+| "That's heroic." | Đó là sự anh hùng [cần đối chiếu bản in] | `4.12` — Draco khâm phục sự hy sinh lặng lẽ của Harry |
+| "great men, with huge flaws" | những người vĩ đại, mang nhiều khiếm khuyết lớn [cần đối chiếu bản in] | `4.15` — Câu khép di sản Albus & Severus! |
