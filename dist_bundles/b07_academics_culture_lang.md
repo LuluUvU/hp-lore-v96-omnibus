@@ -1,7 +1,7 @@
 # BUNDLE: B07 (`b07_academics_culture_lang.md`) | SCOPE: ON_DEMAND
-# BUILD_VERSION: 2026-12-30_1755 | CANARY_TOKEN: HP-OMNI-B07-CD9522
+# BUILD_VERSION: 2026-12-30_1837 | CANARY_TOKEN: HP-OMNI-B07-904EDC
 # BUNDLE_TRIGGERS: /inv, /dev, 12 môn học, phòng học, O.W.L., N.E.W.T., W.O.M.B.A.T., lịch học, giá cả, nghề nghiệp, bệnh lý, đồng phục, cấm túc, Quidditch, chổi bay, Beedle, báo chí, WWW, Honeydukes, Runes, Arithmancy, tiếng lóng Lý Lan
-# INCLUDED_SHARDS: 10/10 | PENDING_STUBS: 0
+# INCLUDED_SHARDS: 13/13 | PENDING_STUBS: 0
 
 ## TABLE OF CONTENTS
 | # | Shard | Triggers | Contains | ~Tok |
@@ -14,8 +14,11 @@
 | [`06`](#s06) | `08_culture_econ/cul_media_music_books.md` | Daily Prophet, Nhật báo Tiên tri, The Quibbler, Kẻ Lý Sự, Witch Weekly, New York Ghost, Rita Skeeter, WWN, Potterwatch, Weird Sisters, Celestina Warbeck, Beedle, Khu Vực Cấm, Restricted Section, nhà… | I. BÁO CHÍ, TẠP CHÍ & 4 NHÀ XUẤT BẢN PHÙ THỦY (HP LEXICON) \| II. ĐÀI PHÁT THANH (WIRELESS) & ÂM NHẠC PHÙ THỦY \| III. TỔNG QUAN 5 TRUYỆN BEEDLE NGƯỜI HÁT RONG (TK 15, BẢN DỊCH HERMIONE & CHÚ GIẢI DUMBLEDORE) \| IV. 17… | `~3,978` |
 | [`07`](#s07) | `08_culture_econ/cul_quidditch_brooms_games.md` | Quidditch, chổi bay, Firebolt, Nimbus, Cleansweep, Comet, Snitch, Quaffle, Bludger, Wronski Feint, World Cup, 2014, 1994, 13 đội, Quodpot, Cờ phù thủy (+2) | I. LUẬT CHƠI, 4 TRÁI BÓNG, 10 LỖI PHỔ BIẾN & 13 KỸ THUẬT HIỆN ĐẠI \| II. 13 ĐỘI GIẢI LIÊN ĐOÀN ANH & IRELAND (LẬP 1674) + 6 CHÂU LỤC \| III. LỊCH SỬ CHỔI ĐUA (962 → 2014) & CÁC TRÒ CHƠI PHỤ | `~3,496` |
 | [`08`](#s08) | `08_culture_econ/cul_shops_food_objects.yaml` | Weasleys' Wizard Wheezes, WWW, Skiving Snackbox, WonderWitch, Pygmy Puff, Extendable Ears, Shield Hat, Zonko, Honeydukes, Bertie Bott, Bia bơ, Butterbeer, Firewhisky, rượu mật ong, ẩm thực, /inv | DANH MỤC SẢN PHẨM WEASLEYS' WIZARD WHEEZES · ZONKO'S · HONEYDUKES & ẨM THỰC PHÙ THỦY · keys: weasleys_wizard_wheezes_93_diagon_alley, zonkos_joke_shop_hogsmeade, honeydukes_and_sweets, food_and_drinks · 40 mục | `~3,002` |
-| [`09`](#s09) | `03_systems/sys_runes_arithmancy_dialects.md` | Rune, Elder Futhark, Ehwaz, Eihwaz, Số học, Arithmancy, số 7, Gobbledegook, Bladvak, Mermish, Troll, Giant, ngôn ngữ | I. BẢNG 24 CỔ NGỮ ELDER FUTHARK (3 ÆTTIR × 8) \| II. 10 CHỮ SỐ CỔ NGỮ (0–9) & ĐỊNH LÝ SỐ 7 (ARITHMANCY) \| III. HỆ NGÔN NGỮ CHỦNG TỘC & PHÁP THUẬT (Category:Languages) | `~1,769` |
-| [`10`](#s10) | `03_systems/sys_folklore_rhymes_lylan_lexicon.md` | ca dao, đũa phép, Queerditch, Kwidditch, Cuaditch, Beatrix Bloxam, Erised, câu vè, Peeves, tiếng lóng, Merlin, Mudblood, Lý Lan, xưng hô | CA DAO, VĂN BẢN CỔ, ĐẢO CHỮ, TIẾNG LÓNG & CHUẨN NGÔN NGỮ LÝ LAN (ANH 1990s) \| YAML: wandlore_proverbs_beedle, historical_texts_and_quidditch_etymology, anagrams_rhymes_and_censorship, idioms_slurs_and_terms… | `~1,995` |
+| [`09`](#s09) | `08_culture_econ/lore_daily_life_ceremonies_customs.md` | clothing, fashion, robes, pinstriped, Statute of Secrecy 1692, electricity, television, radio, camera, Muggle tech, butterbeer, firewhisky, Ogden, gillywater, elf-made wine, treacle tart (+12) | Trang phục & luật ngụy trang sau 1692, ranh giới công nghệ Muggle-phép thuật (điện/camera/radio/xe cơ khí), ẩm thực & đồ uống đời thường, nghi lễ vòng đời (tuổi 17 đồng hồ vàng, đám cưới, tang lễ) và các cuộc thi/hội… | `~2,235` |
+| [`10`](#s10) | `08_culture_econ/lore_literature_press_addenda.md` | Martin Miggs, Mad Muggle, Argo Pyrites, Alchemy Ancient Art, Appraisal of Magical Education, Beaters Bible, Brutus Scrimgeour, Beating the Bludgers, Kennilworthy Whisp, Emeric Switch, Basic Hexes… | Bổ sung tủ sách giải trí/truyện tranh (Martin Miggs), sách chuyên khảo học thuật/Quidditch, danh mục sách Gilderoy Lockhart, quy tắc/hệ sinh thái thư viện & đặt sách qua cú, cộng 8 mồi cảnh RP đời thường. | `~1,997` |
+| [`11`](#s11) | `08_culture_econ/lore_media_music_sports_deep.md` | Daily Prophet, Evening Prophet, Sunday Prophet, Hocus Tokens, Magic Lottery, Transfiguration Today, Challenges in Charming, The Practical Potioneer, Seeker Weekly, Witch Weekly, WWN, Witching Hour… | Cấu trúc trang báo Daily Prophet (tr.1-8), tạp chí học thuật/thể thao, đài WWN (Hogsmeade) & Potterwatch (mật khẩu + bí danh chữ R), đủ 8 thành viên Weird Sisters, 8 ca khúc Celestina Warbeck, ban nhạc phụ & 6 môn thể… | `~2,953` |
+| [`12`](#s12) | `03_systems/sys_runes_arithmancy_dialects.md` | Rune, Elder Futhark, Ehwaz, Eihwaz, Số học, Arithmancy, số 7, Gobbledegook, Bladvak, Mermish, Troll, Giant, ngôn ngữ | I. BẢNG 24 CỔ NGỮ ELDER FUTHARK (3 ÆTTIR × 8) \| II. 10 CHỮ SỐ CỔ NGỮ (0–9) & ĐỊNH LÝ SỐ 7 (ARITHMANCY) \| III. HỆ NGÔN NGỮ CHỦNG TỘC & PHÁP THUẬT (Category:Languages) | `~1,769` |
+| [`13`](#s13) | `03_systems/sys_folklore_rhymes_lylan_lexicon.md` | ca dao, đũa phép, Queerditch, Kwidditch, Cuaditch, Beatrix Bloxam, Erised, câu vè, Peeves, tiếng lóng, Merlin, Mudblood, Lý Lan, xưng hô | CA DAO, VĂN BẢN CỔ, ĐẢO CHỮ, TIẾNG LÓNG & CHUẨN NGÔN NGỮ LÝ LAN (ANH 1990s) \| YAML: wandlore_proverbs_beedle, historical_texts_and_quidditch_etymology, anagrams_rhymes_and_censorship, idioms_slurs_and_terms… | `~1,995` |
 > **Pending stubs (0):** Đã điền đủ 100%.
 
 ---
@@ -663,7 +666,168 @@ food_and_drinks:
 ---
 
 <a id="s09"></a>
-<!-- ==================== [09] SOURCE: 03_systems/sys_runes_arithmancy_dialects.md ==================== -->
+<!-- ==================== [09] SOURCE: 08_culture_econ/lore_daily_life_ceremonies_customs.md ==================== -->
+---
+shard_id: "lore_daily_life_ceremonies_customs"
+scope: "ON_DEMAND"
+era_lock: "ALL_ERAS (lưu ý tách rõ thời trước/sau Đạo luật Bảo mật 1692 & thập niên 1990s)"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE"]
+triggers: ["clothing", "fashion", "robes", "pinstriped", "Statute of Secrecy 1692", "electricity", "television", "radio", "camera", "Muggle tech", "butterbeer", "firewhisky", "Ogden", "gillywater", "elf-made wine", "treacle tart", "bouillabaisse", "coming of age 17", "gold watch", "wedding", "Millamant", "funeral", "white tomb", "crop circles", "gardening competition", "lawn competition", "Headless Hunt", "Gobstones League"]
+contains: "Trang phục & luật ngụy trang sau 1692, ranh giới công nghệ Muggle-phép thuật (điện/camera/radio/xe cơ khí), ẩm thực & đồ uống đời thường, nghi lễ vòng đời (tuổi 17 đồng hồ vàng, đám cưới, tang lễ) và các cuộc thi/hội nhóm cộng đồng."
+timeline_locks:
+  - "Trước 1692: phù thủy hòa nhập cộng đồng Muggle rộng hơn; sau Đạo luật Bảo mật 1692 mới tách hẳn thời trang & lối sống."
+  - "Không đưa smartphone/internet vào thập niên 1990s."
+---
+
+# ĐỜI SỐNG THƯỜNG NHẬT, TRANG PHỤC, ẨM THỰC & NGHI LỄ PHÙ THỦY
+
+## 1. Thời trang & khoảng cách văn hóa với Muggle
+- Nguyên tắc tách biệt: phù thủy trưởng thành mặc áo chùng dài (robes), mũ chóp, áo choàng cài khuy bạc; giới quý tộc ưa hàng may đo ở Twilfitt and Tattings thay vì tiệm phổ thông Madam Malkin's.
+- Bất cập ngụy trang (khi tiếp xúc Muggle): nhiều phù thủy thuần chủng hiểu sai hoàn toàn trang phục Muggle (điển hình: váy kẻ kilt phối áo poncho, quần tweed mang ủng cao su tới đùi ở bãi trại GF7; ông lão Archie Aymslowe thà mặc váy ngủ hoa còn hơn quần tây sọc vì "thích gió thoáng"!). Người làm lâu trong Bộ như Barty Crouch Sr. hay Arthur khi công tác thường cố mặc vest nhưng vẫn dễ lộ chi tiết vụng.
+- Phản ứng tuổi trẻ: học sinh gốc Muggle/nửa máu và một số thuần chủng nổi loạn (như Sirius Black dán poster mô-tô và nhạc rock Muggle trong phòng ngủ Grimmauld) quen đồ thường Muggle nhanh hơn nhiều.
+
+## 2. Điện, công nghệ Muggle & tiện nghi trong nhà
+- Ranh giới cốt lõi: phép thuật dày đặc (như ở Hogwarts) làm nhiễu thiết bị chạy bằng điện (tivi, máy tính, điện thoại di động sẽ trục trặc/tê liệt), trong khi phù thủy không cần điện vì dùng phép thuật cấp năng lượng trực tiếp.
+- Thiết bị cơ khí & cải biên phép thuật: máy ảnh cơ học dùng phim (kiểu Colin Creevey — rửa bằng thuốc phép cho ảnh động!), xe ô tô cơ khí cũ không máy tính động cơ (Ford Anglia đời 1959-1967), đài radio ống chân không WWN bắt sóng phép thuật, đồng hồ kim gia đình theo dõi vị trí/nguy hiểm (đồng hồ 9 kim nhà Weasley), và lều bạt/vali mở rộng không gian (Capacious Extremis).
+- Hệ thống nước & vệ sinh: Hogwarts tiếp thu dần đường ống nước Muggle (cửa Phòng chứa Bí mật từ cửa sập cổ được cải tạo giấu sau bồn rửa tay ở nhà vệ sinh nữ thế kỷ 18!).
+
+## 3. Ẩm thực, đồ uống & văn hóa quán xá theo tầng lớp
+- Đồ ăn đặc trưng trường & gia đình: bánh mật đường (treacle tart — món khoái khẩu của Harry), bánh pudding Spotted Dick, thịt nướng kiểu Anh cổ điển, súp hành tây, bánh mì nướng bơ sáng, và súp cá Bouillabaisse của Pháp (tiệc Tam Pháp Thuật 1994).
+- Đồ uống phổ biến: Butterbeer (Bia bơ — nhẹ cồn, say mạnh với gia tinh như Winky), Pumpkin Juice (nước bí ngô), Gillywater (nước cỏ mang cá), Cherry Syrup and Soda (xirô anh đào pha sô-đa có đá dù), Mulled Mead / Rosmerta's oak-matured mead (rượu mật ong ủ thùng gỗ sồi), Elf-made wine (rượu vang gia tinh thượng hạng), và Ogden's Old Firewhisky (rượu mạnh cho người trưởng thành).
+- Ba kiểu không gian quán xá tiêu biểu: Quán Ba Cây Chổi (ấm cúng dân dã, tụ họp học sinh/công chức) · Tiệm trà Madam Puddifoot (tông hồng diêm dúa ren rủ, chuyên các cặp đôi) · Quán Đầu Heo (u tối hôi mùi dê, nơi tụ tập dân buôn chợ đen và họp kín). Ở London, Cái Vạc Lủng phục vụ trọ dài ngày và ăn sáng kèm Daily Prophet.
+
+## 4. Nghi lễ vòng đời & tập quán xã hội
+- Tuổi thơ (0-11t): đa phần trẻ phù thủy được gia đình tự dạy chữ/tính cơ bản tại nhà hoặc học trường tiểu học Muggle (không có hệ thống tiểu học phù thủy bắt buộc ở Anh).
+- Trưởng thành tuổi 17 (Coming of Age): đủ quyền dùng phép ngoài trường (dỡ The Trace). Phong tục truyền thống của gia đình phù thủy là tặng một chiếc đồng hồ đeo tay (thường là đồng hồ vàng — như Ron nhận đồng hồ mới, Harry nhận đồng hồ cũ của Fabian Prewett từ Molly & Arthur!).
+- Đám cưới truyền thống: dựng lều lụa lớn (vd. thuê từ công ty Millamant's Magic Marquees), khách mặc lễ phục rực rỡ (tránh đen u ám), thường có nghi thức gắn kết trước người chủ lễ (bonding), băng rôn/bóng bay nổ ra hiệu ứng phép thuật (DH8), khiêu vũ sống và bánh cưới lớn.
+- Tang lễ phù thủy: quan tài/huyệt mộ trắng trang trọng (như Ngôi mộ Trắng ven Hồ Đen của Dumbledore), phù thủy đồng loạt giơ cao đũa phép tỏa tia sáng/tưởng niệm trong im lặng (HBP29-30); cáo phó đăng ở mục Birth & Death Notices của Daily Prophet.
+- Lưu ý khác biệt với Muggle: người phù thủy vẫn ăn mừng Giáng sinh, Lễ Phục sinh (tặng trứng sô-cô-la lớn!) và Halloween, nhưng phần lớn phù thủy thuần chủng không quen khái niệm ngày nghỉ cuối tuần phức tạp kiểu văn phòng Muggle hay điện hoa công nghiệp.
+
+## 5. Cuộc thi kỳ quặc, giải trí cộng đồng & hội nhóm
+- Annual International Wizard Gardening Competition: có hạng mục Contorting Cereals (tạo hình ngũ cốc — thực chất chính là nguồn gốc "vòng tròn đồng ruộng / Crop Circles" khiến Muggle bối rối!).
+- National Gobstones League: giải đấu bi phun nước hôi chuyên nghiệp dành cho người lớn (có câu lạc bộ tại Hogwarts).
+- Headless Hunt (Cuộc săn Không đầu): hội cưỡi ngựa săn bắn của giới bóng ma mất đầu hoàn toàn (thủ lĩnh Sir Patrick Delaney-Podmore; loại thẳng Nick Suýt Mất Đầu).
+- All-England Best Kept Suburban Lawn Competition: cuộc thi sân cỏ Muggle thật/giả mà Tonks dùng làm mồi nhử kéo nhà Dursley rời Privet Drive (OP3).
+- Trò chơi thường ngày: Wizard's Chess (cờ vua biết di chuyển/la mắng chủ), Exploding Snap (bài nổ cháy lông mày), Gobstones, và thu thập Thẻ Sô-cô-la Nhái (Chocolate Frog Cards — trao đổi lấy thẻ hiếm như Agrippa, Ptolemy!).
+
+---
+
+<a id="s10"></a>
+<!-- ==================== [10] SOURCE: 08_culture_econ/lore_literature_press_addenda.md ==================== -->
+---
+shard_id: "lore_literature_press_addenda"
+scope: "ON_DEMAND"
+era_lock: "ALL_ERAS"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE"]
+triggers: ["Martin Miggs", "Mad Muggle", "Argo Pyrites", "Alchemy Ancient Art", "Appraisal of Magical Education", "Beaters Bible", "Brutus Scrimgeour", "Beating the Bludgers", "Kennilworthy Whisp", "Emeric Switch", "Basic Hexes", "Asiatic Anti-Venoms", "Armando Dippet", "Blood Brothers", "Eldred Worple", "Healer's Helpmate", "Gilderoy Lockhart books", "Magick Moste Evile", "Secrets of the Darkest Art", "Madam Pince", "Owl-Order", "Quick-Quotes Quill"]
+contains: "Bổ sung tủ sách giải trí/truyện tranh (Martin Miggs), sách chuyên khảo học thuật/Quidditch, danh mục sách Gilderoy Lockhart, quy tắc/hệ sinh thái thư viện & đặt sách qua cú, cộng 8 mồi cảnh RP đời thường."
+timeline_locks:
+  - "Blood Brothers (Eldred Worple) xuất hiện HBP15 (1996); The Life and Lies of Albus Dumbledore & Armando Dippet: Master or Moron? thuộc chiến dịch viết bẩn của Rita Skeeter năm 1997 (DH)."
+  - "Secrets of the Darkest Art chỉ bị Dumbledore cất khỏi thư viện sau thập niên 1940-1980 (DH6)."
+---
+
+# BỔ SUNG VĂN HỌC, TRUYỆN TRANH, THƯ VIỆN & MỒI CẢNH ĐỜI THƯỜNG
+
+## 1. Truyện tranh, tiểu sử giật gân & sách phổ thông
+- The Adventures of Martin Miggs, the Mad Muggle: bộ truyện tranh phiêu lưu hài hước nổi tiếng (Ron Weasley mê đọc trên giường CS3 — thể hiện góc nhìn ngây ngô kỳ thị nhẹ nhưng vô hại của trẻ thuần chủng về Muggle).
+- Blood Brothers: My Life Amongst the Vampires (Eldred Worple): sách phi hư cấu/kỳ thú viết về đời sống cùng ma cà rồng Sanguini (HBP15).
+- Tiểu sử giật gân của Rita Skeeter: The Life and Lies of Albus Dumbledore (2 tuần hoàn thành sau khi cụ mất, DH!) và Armando Dippet: Master or Moron? (gợi ý phong cách bôi nhọ bằng Bút Lông Ngỗng Nhanh Mồm Quick-Quotes Quill!).
+- Sách y khoa & gia dụng: The Healer's Helpmate (có chương Bruises, Cuts, and Abrasions — Molly tra chữa mắt bầm Hermione ở HBP5); Basic Hexes for the Busy and Vexed (bùa cơ bản thực dụng); loạt sách công thức nấu ăn và mẹo gia đình cắt từ Witch Weekly.
+- Bộ sách thương mại Gilderoy Lockhart (7+ cuốn — vừa làm giáo trình bắt buộc Q2 vừa bán chạy như tiểu thuyết!): Magical Me · Break with a Banshee · Gadding with Ghouls · Holidays with Hags · Travels with Trolls · Voyages with Vampires · Wanderings with Werewolves · Year with the Yeti.
+
+## 2. Chuyên khảo học thuật, Quidditch & Khu Vực Cấm bổ sung
+- Cổ thuật, Độc dược & Thảo dược: Alchemy, Ancient Art and Science (Argo Pyrites) · Ancient Runes Made Easy · Asiatic Anti-Venoms · Numerology and Grammatica.
+- Bùa chú, Biến hình & Giáo dục quốc tế: An Anthology of Eighteenth Century Charms · A Beginner's Guide to Transfiguration (Emeric Switch) · An Appraisal of Magical Education in Europe (so sánh các trường châu Âu, nhắc tên các trường đối thủ).
+- Văn học Quidditch chuyên sâu: The Beaters' Bible (Brutus Scrimgeour) · Beating the Bludgers (Kennilworthy Whisp) · Quidditch Through the Ages (Kennilworthy Whisp — sách mượn nhiều nhất tại thư viện Hogwarts!).
+- Khu Vực Cấm & Hắc thuật cổ: Magick Moste Evile (Godelot — nguồn tra cứu Horcrux đầu tiên bị giấu) · Secrets of the Darkest Art (sách giải thích chi tiết Horcrux, bị Dumbledore rút khỏi kệ cất vào văn phòng Hiệu trưởng trước thời Bộ Ba).
+
+## 3. Văn hóa thư viện Hogwarts & đặt mua sách đời thường
+- Kỷ luật Madam Irma Pince: cấm tuyệt đối ăn uống, gấp góc, viết vẽ lên sách (bùa cảnh báo khiến sách tự đánh/hét hoặc Madam Pince quát đuổi khỏi thư viện!).
+- Sách "sống" & nguy hiểm: sách Khu Vực Cấm có thể gào rú kinh dị khi mở (PS12); sách sinh vật như The Monster Book of Monsters phải vuốt nhẹ gáy mới chịu nằm im (PA1/6).
+- Truy cập hạn chế: học sinh muốn mượn sách Khu Vực Cấm phải có giấy phép ký tay của giáo sư bộ môn nêu rõ lý do học thuật.
+- Mua bán sách ngoài trường: đặt hàng qua cú (Owl-Order) tại Flourish & Blotts; giá giáo trình N.E.W.T. khá đắt (vd. Advanced Potion-Making mới giá 9 Galleons — đắt hơn cả 1 cây đũa phép 7G!), dẫn tới văn hóa dùng lại sách cũ của anh chị hoặc mượn từ tủ trường.
+
+## 4. Tám mồi cảnh RP đời thường (Slice-of-Life Seeds — dùng cho mọi Era)
+1. Tòa soạn Evening Prophet lúc 16:00: tin nóng vỡ ra ngay sát giờ chót, phóng viên cãi nhau với tổng biên tập xem có nên che tin theo áp lực Bộ Pháp thuật không.
+2. Phòng thu WWN ở Hogsmeade: sự cố kỹ thuật khi khách mời ma cà rồng (như Blodwyn Bludd) hát vỡ cốc thủy tinh, hoặc MC Toots nhận cú gọi khiếu nại cây ăn thịt người.
+3. Buổi ký tặng tại Flourish & Blotts: nhà văn mới nổi cạnh tranh chỗ đứng với sách Lockhart/Worple; đám đông làm sập kệ sách bay.
+4. Quán rượu nghe Weird Sisters / Celestina: tranh luận thế hệ giữa phụ huynh mê Celestina và học sinh mặc áo tím Weird Sisters; xô xát nhẹ sau vài ly Ogden's Old Firewhisky.
+5. Lễ trưởng thành tuổi 17 tại nhà riêng: nghi thức trao đồng hồ vàng, lần đầu được phép làm phép ở nhà không bị The Trace báo động — và rủi ro họ hàng rò tin.
+6. Đám cưới dựng lều Millamant: khách mời lỡ mặc sai đồ Muggle, ban nhạc quậy tung bạt, hoặc rò rỉ thông tin mật giữa bàn tiệc rượu sâm panh.
+7. Giải đấu Gobstones / Cờ Vua Phù Thủy liên phòng: cá cược vài Sickle và thẻ Sô-cô-la Nhái hiếm (Agrippa/Ptolemy), trọng tài tranh cãi vì con cờ tự từ chối nước đi.
+8. Tối dò sóng Potterwatch (chỉ 1997-98): cả nhóm tụ quanh chiếc đài gỗ cũ, đoán mật khẩu Hội Phượng hoàng giữa tiếng gió rừng và mối lo phát sóng bị lần dấu.
+
+---
+
+<a id="s11"></a>
+<!-- ==================== [11] SOURCE: 08_culture_econ/lore_media_music_sports_deep.md ==================== -->
+---
+shard_id: "lore_media_music_sports_deep"
+scope: "ON_DEMAND"
+era_lock: "ALL_ERAS (bổ sung chi tiết WWN, Potterwatch 1997-98 & âm nhạc Full-Cast 2025-26)"
+source_layers: ["T1:CORE-BOOKS", "T2:JKR-ARCHIVE", "T4:WB-FILMS"]
+triggers: ["Daily Prophet", "Evening Prophet", "Sunday Prophet", "Hocus Tokens", "Magic Lottery", "Transfiguration Today", "Challenges in Charming", "The Practical Potioneer", "Seeker Weekly", "Witch Weekly", "WWN", "Witching Hour", "Glenda Chittock", "Toots Shoots Roots", "Potterwatch", "River", "Royal", "Romulus", "Rapier", "Weird Sisters", "Myron Wagtail", "Celestina Warbeck", "Stubby Boardman", "The Hobgoblins", "Blodwyn Bludd", "Lorcan d'Eath", "Spellbound", "Aingingein", "Creaothceann", "Stichstock", "Shuntbumps", "Swivenhodge", "Quodpot"]
+contains: "Cấu trúc trang báo Daily Prophet (tr.1-8), tạp chí học thuật/thể thao, đài WWN (Hogsmeade) & Potterwatch (mật khẩu + bí danh chữ R), đủ 8 thành viên Weird Sisters, 8 ca khúc Celestina Warbeck, ban nhạc phụ & 6 môn thể thao chổi bay ngoài Quidditch."
+timeline_locks:
+  - "Potterwatch CHỈ tồn tại 1997-1998 (Era Y7 / chiến tranh ngầm)."
+  - "Đám cưới tay bass Donaghan Tremlett (Weird Sisters) lên trang nhất Daily Prophet năm 1995 (OP14)."
+  - "Album You Stole My Cauldron But You Can't Have My Heart của Celestina là hit toàn cầu đầu thế kỷ 21; trong T2/1992-97 ca khúc từng được nhắc ở bản tin DP4/HBP16."
+---
+
+# TRUYỀN THÔNG, ÂM NHẠC & THỂ THAO CHỔI BAY MỞ RỘNG (CHUYÊN SÂU)
+
+## 1. Cấu trúc tờ Daily Prophet & hệ thống ấn bản
+
+| Hạng mục | Chi tiết canon |
+| :--- | :--- |
+| Ba ấn bản chính | Daily Prophet (bản sáng) · Evening Prophet (bản chiều — phát hỏa tốc khi có tin chấn động, vd. vụ Ford Anglia) · Sunday Prophet (bản cuối tuần). Tin nóng có thể tự đổi chữ ngay trong ngày (nghi dùng Bùa Biến hóa Protean Charm). |
+| Giá & phát hành | Đặt báo qua cú: 1 Knut/tờ (ngoại lệ Hagrid từng bảo Harry trả 5 Knuts ở PS); tặng miễn phí kèm bữa sáng tại Cái Vạc Lủng (Leaky Cauldron). Có chuyên mục Best-Seller List. |
+| Bố cục trang định kỳ | Tr.1: Index · Tr.2: Good News, Bad News, Forecast (thời tiết hay sai kỳ quặc) · Tr.3: Potions · Tr.4: Magic Lottery · Tr.5: E. Limus · Tr.6: Astro News · Tr.7: Spells · Tr.8: International, Abracadabra, Hocus-Pocus. |
+| Chuyên mục bạn đọc & quảng cáo | Star Letter (thư hay nhất) · Classified Ads (JOBS, FOR SALE, LONELY HEARTS) · Cáo phó & tin sinh · Mục tư vấn (y tế, tình cảm, pháp lý, phép thuật đời thường) · Ô chữ cực khó · Trò Magical Symbols Game · Thẻ cắt Hocus Tokens. |
+
+## 2. Tạp chí chuyên ngành, phụ nữ & thể thao
+
+| Ấn phẩm | Đối tượng & đặc trưng |
+| :--- | :--- |
+| Transfiguration Today | Tạp chí học thuật nghiên cứu Biến hình bậc cao; Albus Dumbledore từng đăng nhiều bài thời trẻ. |
+| Challenges in Charming | Tập san chuyên sâu về Bùa chú học thuật. |
+| The Practical Potioneer | Tập san thực hành & nghiên cứu Độc dược. |
+| Seeker Weekly | Tạp chí thể thao chuyên về Quidditch/Tầm thủ. |
+| Witch Weekly | Tạp chí phụ nữ phổ biến (bà Weasley đặt mua vì công thức nấu ăn; đặt ở phòng chờ St. Mungo). Tổ chức giải Most Charming Smile thường niên (Gilderoy Lockhart thắng 5 lần). |
+| The Quibbler | Báo lá cải/kỳ bí của Xenophilius Lovegood (phát hành ngoài luồng, từng đăng bài phỏng vấn thật về đêm nghĩa trang tháng 02/1996 khi Prophet bị Bộ ép). |
+
+## 3. Đài phát thanh WWN & Đài mật Potterwatch (1997-1998)
+
+- Wizarding Wireless Network (WWN): đài phát thanh phổ cập nhất, đặt trụ sở tại làng Hogsmeade. Chương trình tiêu biểu: Witching Hour (chương trình âm nhạc của MC Glenda Chittock, thường phát Celestina Warbeck), Toots, Shoots 'n' Roots (chương trình thảo dược tương tác của Tilden Toots), và WWN News (bị Bộ Pháp thuật kiểm soát tin tức sau 01/08/1997). Năm 1995, Cornelius Fudge từng lên WWN phủ nhận Voldemort trở lại và đổ tội Sirius Black.
+- Potterwatch (phát sóng lưu động bí mật 1997-1998): không phát cố định hằng đêm, đổi địa điểm liên tục; dò bằng cách gõ đũa lên đài và đọc mật khẩu. Mật khẩu luôn gắn với Hội Phượng hoàng (đã xác nhận: Albus, Dearborn, Dumbledore, Fawkes, Longbottom, Mad-Eye, Meadowes, Moody, Padfoot, Phoenix, Prewett, Sirius, Vance, Weasley, Wulfric). Chuyên mục: mặc niệm các ca tử vong bị Prophet giấu nhẹm, cập nhật ảnh hưởng lên Muggle, Pals of Potter và tin về "Thủ lĩnh Tử thần Thực tử".
+- Bốn bí danh chữ R trên Potterwatch: River (Lee Jordan — người dẫn) · Royal (Kingsley Shacklebolt) · Romulus (Remus Lupin) · Rapier (Fred Weasley; bí danh đề xuất ban đầu là Rodent).
+
+## 4. Bản đồ Âm nhạc & Nhạc sĩ thế giới phù thủy
+
+### The Weird Sisters (ban nhạc rock 8 thành viên nam — nổi tiếng nhất giới trẻ)
+- Đội hình & nhạc cụ (T1/FW): Myron Wagtail (hát chính) · Kirley McCormack Duke (guitar lead) · Heathcote Barbary (guitar đệm) · Donaghan Tremlett (bass — cưới vợ lên trang nhất Prophet 1995; có mặt ở đám tang Dumbledore!) · Orsino Thruston (trống) · Gideon Crumb (kèn túi bagpipes; phim thêm phím đàn) · Merton Graves (cello) · Herman Wintringham (đàn lute).
+- Phong cách & sản phẩm: áo choàng đen xé rách nghệ thuật, tóc rậm; áo thun tím sáng in tên ban nhạc (OP38); poster dán đầy phòng ngủ Ginny (DH7); ít nhất 2 thành viên dự tiệc Noel Slughorn (HBP15). Lưu ý phân tầng T4: 3 ca khúc Do the Hippogriff, Magic Works, This Is the Night thuộc bản phim GF (thành viên đóng từ Pulp, Radiohead, All Seeing I, Add N to (X)).
+
+### Celestina Warbeck & các nghệ sĩ khác
+- Celestina Warbeck ("The Singing Sorceress", gốc Wales, lai, cựu Gryffindor, lấy hình mẫu Dame Shirley Bassey): đũa gỗ Larch lõi lông phượng hoàng, trình diễn cùng dàn hợp xướng ma nữ Banshees; nổi tiếng với khán giả lớn tuổi và gây quỹ từ thiện cho St. Mungo.
+- 8 ca khúc canon của Celestina: A Cauldron Full of Hot, Strong Love · You Stole My Cauldron But You Can't Have My Heart (bản DP4 dài hơn: You Went and Stole My Cauldron...) · You Charmed the Heart Right Out of Me · Beat Back Those Bludgers, Boys, and Chuck That Quaffle Here · Accio Christmas · My Baby Gave Me a Hippogriff for Christmas · Nothing Like a Holiday Spell · A Witch and Wizard's Wintry Wondrous Land. *(Ghi chú chuyển thể audio 2025-2026: Dame Shirley Bassey chính thức lồng tiếng & thu 3 ca khúc cùng dàn nhạc 17 người cho bản Full-Cast Audio Editions.)*
+- Nghệ sĩ & ban nhạc khác: Stubby Boardman & The Hobgoblins (ban nhạc nổi tiếng) · Blodwyn Bludd (nửa ma cà rồng giọng bass-baritone, "Vampire from the Valleys") · Lorcan d'Eath (ca sĩ nửa ma cà rồng cực hút fan) · Madame Bletchley (nhạc sĩ từng nhận giải năm 1940) · Spellbound (ban nhạc toàn nữ hay dính bê bối bi kịch) · The Bent-Winged Snitches (ban nhạc Mỹ gây tranh cãi). *(Tài liệu Muggle từng xuất hiện ở nền văn hóa phụ: Coldplay, Gorillaz — chỉ Muggle/nửa máu nghe biết.)*
+
+## 5. Sáu môn thể thao chổi bay ngoài Quidditch (từ Quidditch Through the Ages)
+
+| Môn / Nguồn gốc | Thể thức cốt lõi & trạng thái |
+| :--- | :--- |
+| Aingingein (Ireland) | Cưỡi chổi ôm bóng bong bóng dê (Dom) lao xuyên qua dãy thùng lửa trên cọc cao rồi ném vào thùng cuối dừng giờ; gắn với truyền thuyết Fingal the Fearless và nhiều bản ballad. |
+| Creaothceann (Scotland, Trung cổ) | Đeo vạc sắt lên đầu hứng hàng trăm tảng đá rơi trên không; bị đánh giá là môn chổi bay nguy hiểm nhất lịch sử và bị cấm vĩnh viễn. |
+| Stichstock (Đức, ~1105) | Dùng đầu nhọn cán chổi đâm thủng bong bóng rồng trên cột cao 20ft trước người bảo vệ được phép dùng đũa ếm bùa; minh họa trong tranh Günther der Gewalttätige ist der Gewinner. |
+| Shuntbumps (Devon, Anh) | Dạng đấu thương (jousting) trên không nhằm hất đối thủ khỏi chổi; hiện chủ yếu còn tồn tại như trò chơi trẻ em. |
+| Swivenhodge (Herefordshire, Anh) | Ngồi ngược trên chổi, dùng chùm lông chổi đánh bóng bong bóng lợn qua lại hàng rào; thắng khi đối phương trượt bóng đạt 50 điểm. |
+| Quodpot (Mỹ, thế kỷ 18) | Do Abraham Peasegood sáng tạo; 11 người/đội, ném bóng Quod phát nổ vào vạc dung dịch vô hiệu hóa trước khi bóng nổ trên tay (ai để nổ bị loại khỏi trận). Đua chổi 300 dặm hằng năm tại Thụy Điển (Annual Broom Race of Sweden). |
+
+---
+
+<a id="s12"></a>
+<!-- ==================== [12] SOURCE: 03_systems/sys_runes_arithmancy_dialects.md ==================== -->
 ---
 shard_id: "sys_runes_arithmancy_dialects"
 scope: "ON_DEMAND"
@@ -725,8 +889,8 @@ runic_numerals_0_to_9: # Ancient Runes Made Easy / Spellman's Syllabary
 
 ---
 
-<a id="s10"></a>
-<!-- ==================== [10] SOURCE: 03_systems/sys_folklore_rhymes_lylan_lexicon.md ==================== -->
+<a id="s13"></a>
+<!-- ==================== [13] SOURCE: 03_systems/sys_folklore_rhymes_lylan_lexicon.md ==================== -->
 ---
 shard_id: "sys_folklore_rhymes_lylan_lexicon"
 scope: "ON_DEMAND"
